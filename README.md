@@ -7,7 +7,7 @@
 
 ## Website
 
-The book is published with GitHub Pages at <https://framey666.github.io/DCC-Field-Guide/> (once switched on). The chapter files in `chapters/` are the source; the site is built from them with MkDocs Material.
+The book is published with GitHub Pages at <https://framey666.github.io/DCC-Field-Guide/>. The chapter files in `chapters/` are the source; the site is built from them with MkDocs Material.
 
 Diagrams stay as Mermaid text in the chapters. At build time `npm run diagrams` draws each one to a static SVG under `chapters/assets/diagrams/` (not committed), and `hooks/static_diagrams.py` swaps each Mermaid block for its picture. The published site loads no outside scripts or fonts.
 
