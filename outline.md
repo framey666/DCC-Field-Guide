@@ -32,7 +32,7 @@ Each chapter maps requirements to the evidence an assessor accepts, not just the
 7. [Scoping](chapters/07-scoping.md). Draw the boundary first. Includes the parent-company problem: shared HR, payroll, finance, service desk and identity. If the group service desk can reset a defence engineer's password, it is in scope.
 8. [Building the evidence pack](chapters/08-building-the-evidence-pack.md). What good looks like, what gets marked down, how to keep it current.
 9. [Assessment day](chapters/09-assessment-day.md). Preparation, interviews, sampling, handling findings.
-10. [The last mile to Level 3](chapters/10-the-last-mile-to-level-3.md). The hardest controls, why they bite, and the evidence that closes them. The case that Level 3 is harder rests on control count in 05-138 issue 4 (101 controls at Level 2, 139 at Level 3), not on pass rates, which are not published. Link to Secure by Design chapter 5 for the level table rather than repeating it.
+10. [The last mile to Level 3](chapters/10-the-last-mile-to-level-3.md). The hardest controls, why they bite, and the evidence that closes them. The case that Level 3 is harder rests on control count in 05-138 issue 4 (139 controls at Level 2, 144 at Level 3), not on pass rates, which are not published. Link to Secure by Design chapter 5 for the level table rather than repeating it.
 11. [Flowing down to subcontractors](chapters/11-flowing-down-to-subcontractors.md). Matching their level to the risk they carry.
 12. [Keeping it](chapters/12-keeping-it.md). Change control, renewal, and what breaks certification between assessments.
 
@@ -126,7 +126,7 @@ Optional third company on a different cloud, for example a small software house,
 | 800-171 Rev 3 is tailored from the 800-53B Moderate baseline | Established | [NIST FAQ](https://csrc.nist.gov/files/projects/protecting-controlled-unclassified-information/documents/FAQ/FAQ-SP800-171R3-171AR3.pdf) |
 | 800-171 Rev 3 has 97 requirements, down from 110 in Rev 2 | Established | [Crowell client alert](https://www.crowell.com/en/insights/client-alerts/nist-releases-final-version-of-nist-sp-800-171-revision-3) |
 | CMMC currently assesses against 800-171 Rev 2 | Established, check before print | [DARPA CMMC training](https://www.darpa.mil/sites/default/files/attachment/2026-01/cmmc-20-tech-office-training.pdf) |
-| Level 3 carries more controls than Level 2 (139 versus 101) | Established | Def Stan 05-138 issue 4; level table in [Secure by Design chapter 5](https://github.com/framey666/sbd-minus-smoke-and-mirrors) |
+| Level 3 carries more controls than Level 2 (144 versus 139) | Established | Def Stan 05-138 issue 4; level table in [Secure by Design chapter 5](https://github.com/framey666/sbd-minus-smoke-and-mirrors) |
 | Level 3 is harder to achieve than Level 2 | Author's view, argued from control count | No pass rates by level published by IASME as at 2026-12-18 ([IASME DCC FAQ](https://iasme.co.uk/defence-cyber-certification/?p=89) and DCC pages checked) |
 | 800-53 presumes the RMF: system categorisation, then baseline selection and tailoring | Established | [NIST SP 800-37 Rev 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final), [FIPS 199](https://csrc.nist.gov/pubs/fips/199/final), [SP 800-53B](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final) |
 | 800-171 is a fixed requirement set with no categorisation step for the supplier | Established | [NIST SP 800-171 Rev 3](https://csrc.nist.gov/pubs/sp/800/171/r3/final) |
@@ -140,7 +140,7 @@ Optional third company on a different cloud, for example a small software house,
 |---|---|
 | 2026-12-17 | No employer publication review needed |
 | 2026-12-17 | Worked-example firm renamed Aces High Precision (Halyard Precision clashed with real UK firms; no match found for the new name) |
-| 2026-12-18 | Chapter 10 argues Level 3 is harder from control count (101 versus 139), not pass rates |
+| 2026-12-18 | Chapter 10 argues Level 3 is harder from control count (139 versus 144), not pass rates |
 | 2026-12-18 | 800-53 chapters worded firmly as author's view: resist 800-53 unless genuinely needed and properly tailored; it presumes the RMF |
 | 2026-12-18 | Keep the 800-53 crosswalk appendix, with migration advice: tailored 800-53B baseline, or 800-171 |
 | 2026-12-18 | Middle layer: present both 800-171 and CIS Controls with pros and cons; no winner for now |
