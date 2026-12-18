@@ -8,7 +8,7 @@ It's a natural reading and it's wrong in two directions. Wrong because Level 3 i
 
 This chapter is the author's argument about where the hard parts are, built on the counts in the standard and the scoring rules in IASME's guidance. The line, which is a view rather than a fact:
 
-> **Level 2 is the wall: breadth. Level 3 is the cliff edge: one partial control and you fall back to Level 2, then pay for a SOC to stay there.**
+> **Level 2 is the wall: breadth. Level 3 is the cliff edge: one partial control and you fall back to Level 2, then pay someone to watch at 3 a.m. to stay there.**
 
 The rest of the chapter explains each clause, and where the evidence supports it and where it doesn't.
 
@@ -65,7 +65,7 @@ The six controls Level 3 adds are few, and most of them are things you operate r
 
 Sources: [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), Table 1; [DCC Applicant Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf), Expected Evidence for each control. Paraphrases are the author's.
 
-3102 is the big one, and it's worth being precise, because "pay for a SOC" is shorthand. The control text needs 24x7x365 monitoring and correlation. IASME's guidance says that doesn't necessarily mean a staffed 24x7 Security Operations Centre: automatic alerting and quarantine, with an on-call analyst or next-working-day investigation, may be proportionate for some applicants. So the established requirement is continuous detection and response. In practice, for a firm without its own round-the-clock team, that usually means buying a managed detection and response service, and its subscription is the single biggest line in the Level 3 running cost. (Assumption: the usual route for small and medium suppliers. A firm with automated quarantine and a willing on-call rota may get there without one.)
+3102 is the big one, and it's worth being precise about who watches at 3 a.m. It doesn't have to be you, and it doesn't have to be a SOC. The control text needs 24x7x365 monitoring and correlation. IASME's guidance says that doesn't necessarily mean a staffed 24x7 Security Operations Centre: automatic alerting and quarantine, with an on-call analyst or next-working-day investigation, may be proportionate for some applicants. So the established requirement is continuous detection and response. In practice, for most suppliers, that means outsourced managed detection and response (MDR), not an in-house SOC, and its subscription is the single biggest line in the Level 3 running cost. (Assumption: the usual route for small and medium suppliers. A firm with automated quarantine and a willing on-call rota may get there without one.)
 
 Add up the six and a pattern appears. Threat intelligence, automated discovery, integrity monitoring and 24x7 detection are mostly subscriptions or services. Redundant telecoms is a monthly bill. Only 2209 looks like a one-off project, and even that needs someone to watch it. The cost of Level 3 is mostly the cost of operating it, every year, for as long as you hold the certificate. (Assumption, by inspection of the controls. Your mix of build and buy will vary.)
 
