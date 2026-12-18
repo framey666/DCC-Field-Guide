@@ -1,0 +1,14 @@
+{
+  "name": "dcc-field-guide-site",
+  "private": true,
+  "description": "Build-time tools for the website version of the book. Not needed to read it.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "diagrams": "node tools/render-diagrams.mjs"
+  },
+  "devDependencies": {
+    "@mermaid-js/mermaid-cli": "12.2.0",
+    "puppeteer": "25.19.0"
+  }
+}

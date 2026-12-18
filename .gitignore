@@ -1,0 +1,8 @@
+# Website build output (mkdocs build)
+site/
+
+# Website build: Node tools and generated diagram pictures (npm run diagrams)
+node_modules/
+chapters/assets/diagrams/
+
+__pycache__/
