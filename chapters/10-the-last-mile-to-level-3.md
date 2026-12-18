@@ -168,7 +168,7 @@ Step 4 is the six new controls. Aces High already pays for managed monitoring, s
 | Dai retrofit | £38,000 | £2,500 |
 | Total | £48,200 | £44,600 |
 
-The finding nobody expected was in the totals. The one partial that cost Aces High Level 3, Dai, turned out to be the largest one-off item but less than a tenth of the running cost over the certificate's three years. The things that make Level 3 expensive are the services that keep it true, not the machine that stopped it. The board approves the retrofit in five minutes. The £44,600 a year takes an hour, and a phone call to Prime A about the Mk 3 Pony.
+The finding nobody expected was in the totals. The one partial that cost Aces High Level 3, Dai, turned out to be the largest one-off item but less than a third of the running cost over the certificate's three years (£38,000 against £133,800). The things that make Level 3 expensive are the services that keep it true, not the machine that stopped it. The board approves the retrofit in five minutes. The £44,600 a year takes an hour, and a phone call to Prime A about the Mk 3 Pony.
 
 How the year goes, and whether the retrofit survives contact with Dai, is [Example C](25-example-c-level-2-to-level-3.md).
 
