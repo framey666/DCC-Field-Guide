@@ -6,6 +6,14 @@
 
 This appendix is for one reader: an organisation already running NIST SP 800-53 that now needs DCC. You want to know roughly where you stand. You also, in my view, want to move off 800-53 as your working framework ([Chapter 20](20-why-we-follow-800-53-says-nothing.md)). This gives you a starting orientation and a migration route.
 
+The bands are rough on purpose. A control-by-control crosswalk would be more precise, take months, and sit unused. If it's difficult, it won't get done. So start with the quick wins, each a week or less:
+
+| Quick win | Why it pays first |
+|---|---|
+| Build the 148-row 05-138 register and drop your existing 800-53 control IDs into it where they obviously fit | Shows you most of what you already have, in DCC's language |
+| Check that your Cyber Essentials Plus scope matches your DCC scope | Often the cheapest gap to close, and a condition at Levels 2 and 3 |
+| Check the scope of the evidence you already hold | 800-53 evidence is scoped to a system boundary; DCC wants the business |
+
 ## Why it can only be rough
 
 The two systems answer different questions.
