@@ -32,7 +32,7 @@ Each chapter maps requirements to the evidence an assessor accepts, not just the
 7. [Scoping](chapters/07-scoping.md). Draw the boundary first. Includes the parent-company problem: shared HR, payroll, finance, service desk and identity. If the group service desk can reset a defence engineer's password, it is in scope.
 8. [Building the evidence pack](chapters/08-building-the-evidence-pack.md). What good looks like, what gets marked down, how to keep it current.
 9. [Assessment day](chapters/09-assessment-day.md). Preparation, interviews, sampling, handling findings.
-10. [The last mile to Level 3](chapters/10-the-last-mile-to-level-3.md). The hardest controls, why they bite, and the evidence that closes them.
+10. [The last mile to Level 3](chapters/10-the-last-mile-to-level-3.md). The hardest controls, why they bite, and the evidence that closes them. The case that Level 3 is harder rests on control count in 05-138 issue 4 (101 controls at Level 2, 139 at Level 3), not on pass rates, which are not published. Link to Secure by Design chapter 5 for the level table rather than repeating it.
 11. [Flowing down to subcontractors](chapters/11-flowing-down-to-subcontractors.md). Matching their level to the risk they carry.
 12. [Keeping it](chapters/12-keeping-it.md). Change control, renewal, and what breaks certification between assessments.
 
@@ -71,23 +71,33 @@ flowchart TB
     end
     subgraph S2["Strand 2: solution security"]
         REC["Framework of record: 05-138 issue 4<br/>The contract maps everything else to this"]
-        NIST["NIST layer, optional: SP 800-171<br/>Tailored from 800-53 Moderate; needed for CMMC"]
-        CIS["Platform baselines: CIS benchmarks<br/>Testable settings for each platform in the estate"]
-        CIS -- traces to --> NIST -- traces to --> REC
+        subgraph MID["Middle layer: pick one (no winner yet)"]
+            NIST["NIST SP 800-171<br/>Use where NIST is mandated; no RMF needed"]
+            CISC["CIS Controls<br/>Threat-ranked; sized by Implementation Group"]
+        end
+        BEN["Platform baselines: CIS Benchmarks<br/>Testable settings for each platform in the estate"]
+        BEN -- traces to --> MID -- traces to --> REC
     end
 ```
 
-800-53 has no layer of its own: 800-171 covers the NIST need, and CIS covers the configuration detail buyers are really after.
+800-53 has no layer of its own. The middle layer is either 800-171 or CIS Controls, and the book presents both with honest pros and cons rather than picking one (author's decision, 2026-12-18; may be revisited). CIS Benchmarks are configuration baselines, not the CIS Controls: keep the two distinct in the text. Benchmarks sit underneath either choice (CIS Safeguard 4.1; 800-171 3.4.1 and 3.4.2).
 
 Using US frameworks is not a weakness. The UK has no equivalent with this technical depth: the NCSC Cyber Assessment Framework is outcome-based, Cyber Essentials covers five controls, and ISO 27002 is guidance rather than configuration. Germany's IT-Grundschutz is the nearest European match, but it is heavy and rarely used in UK defence. NIST and CIS fill a genuine gap, so readers should use them without fear, mapped back to 05-138, ISO 27001 and Cyber Essentials.
 
 18. [Two strands](chapters/18-two-strands.md). Supplier assurance asks whether the organisation has its house in order: certification, vetting, processes. Solution security asks whether the thing delivered to the customer is secure. Different evidence, different owners. Solution security hands off to Secure by Design rather than repeating it.
 19. [One framework of record](chapters/19-one-framework-of-record.md). For defence, that is 05-138 issue 4, because DCC certifies against it. Everything else is a reference, mapped once. The contract wording should say "mapped to", never "adopted".
-20. [Why "we follow 800-53" says nothing](chapters/20-why-we-follow-800-53-says-nothing.md). Over 1,000 controls and enhancements, with no focus until a baseline is named. Even then it is a catalogue, not configuration. Diagnosis: buyers reach for it because the Cyber Security Model is organisational and they want technical detail. The need is real; the tool is wrong.
-21. [If you want NIST, use 800-171](chapters/21-if-you-want-nist-use-800-171.md). It is already tailored from the 800-53 Moderate baseline for contractors protecting government data, at 97 requirements in Rev 3. It is unavoidable anyway where US work brings in CMMC, which still assesses against Rev 2. Two caveats: it is weighted to confidentiality, so thin on availability and resilience, and it is still not configuration-level.
-22. [Building the canonical technical control set](chapters/22-building-the-canonical-technical-control-set.md). A method, not a fixed list: 05-138 as the record, optional 800-171 as the NIST layer, and platform benchmarks such as CIS for the actual estate. Each benchmark setting traces to the 05-138 control it evidences.
+20. [Why "we follow 800-53" says nothing](chapters/20-why-we-follow-800-53-says-nothing.md). Over 1,000 controls and enhancements, with no focus until a baseline is named. Even then it is a catalogue, not configuration. Diagnosis: buyers reach for it because the Cyber Security Model is organisational and they want technical detail. The need is real; the tool is wrong. Author's view, stated plainly: 800-53 is a hammer to crack a nut. People adopt it because it feels safe and everyone has heard of it, not because they know how to use it. Resist it unless you genuinely need a vast global control framework and have the resources to build a custom control set from a real threat and risk posture. Otherwise it is untraceable and a poor compliance tax (house rule: no requirement, no threat, no control). Key point: 800-53 presumes the Risk Management Framework work has been done (SP 800-37, FIPS 199 categorisation, baseline selection from 800-53B). Without that, adopting it has no clear point.
+21. [If you want NIST, use 800-171](chapters/21-if-you-want-nist-use-800-171.md). It is already tailored from the 800-53 Moderate baseline for contractors protecting government data, at 97 requirements in Rev 3. It is unavoidable anyway where US work brings in CMMC, which still assesses against Rev 2. Two caveats: it is weighted to confidentiality, so thin on availability and resilience, and it is still not configuration-level. Why it suits suppliers: it is a fixed set with no categorisation step for the supplier to run, so it carries none of the RMF overhead 800-53 assumes. If NIST is genuinely mandated, use 171. Recommending 171 here does not settle the wider 800-171 versus CIS Controls choice, which chapter 22 sets out.
+22. [Building the canonical technical control set](chapters/22-building-the-canonical-technical-control-set.md). A method, not a fixed list: 05-138 as the record, a middle layer of either 800-171 or CIS Controls, and platform benchmarks such as CIS Benchmarks for the actual estate. Each benchmark setting traces to the 05-138 control it evidences. Presents both middle-layer options side by side, no winner:
 
-[Appendix](chapters/28-appendix-800-53-crosswalk.md): the author's rough crosswalk of 800-53 baselines (Low, Moderate, High, privacy) to CSM v3 risk profiles and CSM v4 levels. Clearly labelled as unofficial. NIST baselines rate the impact of one system; the Cyber Security Model rates the supplier and the contract, so it can only ever be an approximate fit.
+    | Option | For | Against |
+    |---|---|---|
+    | NIST SP 800-171 | Use where NIST is contractually mandated; no RMF needed; already tailored for contractors; CMMC uses it | Scoped to CUI and weighted to confidentiality; not configuration-level; Benchmarks only arrive via 3.4.1 and 3.4.2 |
+    | CIS Controls | Ranked by threat (Community Defense Model, mapped to ATT&CK); sized by Implementation Groups 1 to 3; CIS publishes an 800-53 mapping, giving a migration path; one ecosystem with CIS Benchmarks (Safeguard 4.1) | Not mandated anywhere in UK defence; less familiar to US-facing buyers |
+
+    Worked-example hook: Dai, the Windows XP CNC machine, has no benchmark to apply, so he gets a documented exception plus network segmentation.
+
+[Appendix](chapters/28-appendix-800-53-crosswalk.md): the author's rough crosswalk of 800-53 baselines (Low, Moderate, High, privacy) to CSM v3 risk profiles and CSM v4 levels. Clearly labelled as unofficial. NIST baselines rate the impact of one system; the Cyber Security Model rates the supplier and the contract, so it can only ever be an approximate fit. Kept for organisations already on 800-53. For them, the advice is to make every effort to migrate: either to a custom baseline taken from 800-53B Low, Moderate or High and then tailored, or to 800-171 as the more focused fit. If NIST is genuinely mandated, migrate to 171.
 
 ## Part 5: Worked examples
 
@@ -116,13 +126,29 @@ Optional third company on a different cloud, for example a small software house,
 | 800-171 Rev 3 is tailored from the 800-53B Moderate baseline | Established | [NIST FAQ](https://csrc.nist.gov/files/projects/protecting-controlled-unclassified-information/documents/FAQ/FAQ-SP800-171R3-171AR3.pdf) |
 | 800-171 Rev 3 has 97 requirements, down from 110 in Rev 2 | Established | [Crowell client alert](https://www.crowell.com/en/insights/client-alerts/nist-releases-final-version-of-nist-sp-800-171-revision-3) |
 | CMMC currently assesses against 800-171 Rev 2 | Established, check before print | [DARPA CMMC training](https://www.darpa.mil/sites/default/files/attachment/2026-01/cmmc-20-tech-office-training.pdf) |
-| Level 3 is harder to achieve than Level 2 | Assumption (anecdotal) | Needs pass-rate data by level |
+| Level 3 carries more controls than Level 2 (139 versus 101) | Established | Def Stan 05-138 issue 4; level table in [Secure by Design chapter 5](https://github.com/framey666/sbd-minus-smoke-and-mirrors) |
+| Level 3 is harder to achieve than Level 2 | Author's view, argued from control count | No pass rates by level published by IASME as at 2026-12-18 ([IASME DCC FAQ](https://iasme.co.uk/defence-cyber-certification/?p=89) and DCC pages checked) |
+| 800-53 presumes the RMF: system categorisation, then baseline selection and tailoring | Established | [NIST SP 800-37 Rev 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final), [FIPS 199](https://csrc.nist.gov/pubs/fips/199/final), [SP 800-53B](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final) |
+| 800-171 is a fixed requirement set with no categorisation step for the supplier | Established | [NIST SP 800-171 Rev 3](https://csrc.nist.gov/pubs/sp/800/171/r3/final) |
+| CIS Controls are prioritised by threat and sized by Implementation Group | Established | [CIS Controls](https://www.cisecurity.org/controls), [CIS Community Defense Model](https://www.cisecurity.org/insights/white-papers/cis-community-defense-model-2-0) |
+| Resist 800-53 unless you need a global framework and can tailor it from real threats | Author's view | Chapter 20 |
 | 800-53 baselines map roughly to CSM levels | Author's view | Appendix crosswalk, labelled unofficial |
+
+### Decisions
+
+| Date | Decision |
+|---|---|
+| 2026-12-17 | No employer publication review needed |
+| 2026-12-17 | Worked-example firm renamed Aces High Precision (Halyard Precision clashed with real UK firms; no match found for the new name) |
+| 2026-12-18 | Chapter 10 argues Level 3 is harder from control count (101 versus 139), not pass rates |
+| 2026-12-18 | 800-53 chapters worded firmly as author's view: resist 800-53 unless genuinely needed and properly tailored; it presumes the RMF |
+| 2026-12-18 | Keep the 800-53 crosswalk appendix, with migration advice: tailored 800-53B baseline, or 800-171 |
+| 2026-12-18 | Middle layer: present both 800-171 and CIS Controls with pros and cons; no winner for now |
 
 ### Open questions
 
-- [x] Does the employer require publication review before writing starts?
-- [x] Check "Aces High Precision" is not a registered company name (renamed from Halyard Precision, which clashed with real UK firms; no match found).
-- [ ] Find published DCC pass rates by level to support chapter 10.
-- [ ] Decide how strongly to word the author's-view chapters on 800-53.
-- [ ] Decide later in the book: NIST 800-171 versus CIS Controls as the middle layer. Set out pros and cons, and reassure readers that choosing CIS drops nothing fundamental.
+- [ ] Middle layer: the author may later pick 800-171 or CIS Controls. Until then, present both. Test in chapter 22 whether choosing CIS Controls drops anything fundamental.
+
+### Before publication
+
+- [ ] If IASME still publishes no DCC pass rates by level, request them from IASME and update chapter 10 and the evidence table.
