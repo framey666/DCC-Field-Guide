@@ -1,7 +1,7 @@
 site_name: "DCC Field Guide"
 site_description: "An unofficial, supplier-side field guide to getting and keeping Defence Cyber Certification. Not MOD or IASME endorsed."
 site_author: Iain Frame
-site_url: https://framey666.github.io/dcc-field-guide/
+site_url: https://framey666.github.io/DCC-Field-Guide/
 repo_url: https://github.com/framey666/dcc-field-guide
 # Shown in the header next to the search box. It's a plain link: the theme's
 # usual star and fork counter is switched off in overrides/partials/source.html.
