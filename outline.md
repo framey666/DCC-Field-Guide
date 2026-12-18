@@ -32,7 +32,7 @@ Each chapter maps requirements to the evidence an assessor accepts, not just the
 7. [Scoping](chapters/07-scoping.md). Draw the boundary first. Includes the parent-company problem: shared HR, payroll, finance, service desk and identity. If the group service desk can reset a defence engineer's password, it is in scope.
 8. [Building the evidence pack](chapters/08-building-the-evidence-pack.md). What good looks like, what gets marked down, how to keep it current.
 9. [Assessment day](chapters/09-assessment-day.md). Preparation, interviews, sampling, handling findings.
-10. [The last mile to Level 3](chapters/10-the-last-mile-to-level-3.md). The hardest controls, why they bite, and the evidence that closes them. Framing line (author's view): "Level 2 is the wall, Level 3 is the running cost." Level 1 to Level 2 adds 41 controls plus Cyber Essentials Plus. Level 2 to Level 3 adds 6 controls and replaces 1, a net 5 (139 to 144), but the replacement, 3102 for 3101, moves from periodic to continuous monitoring, which in practice means a SOC or managed detection service. The cost of Level 3 is ongoing operation, not a one-off build. Not argued from pass rates, which are not published. Link to Secure by Design chapter 5 for the level table rather than repeating it.
+10. [The last mile to Level 3](chapters/10-the-last-mile-to-level-3.md). The hardest controls, why they bite, and the evidence that closes them. Framing line (author's view): "Level 2 is the wall, Level 3 is the running cost." Level 1 to Level 2 adds 41 controls, Cyber Essentials Plus among them, and swaps 3 for stronger versions, a net 38 (101 to 139). Level 2 to Level 3 adds 6 controls and drops 1, a net 5 (139 to 144), but the swap, 3102 for 3101, moves to continuous monitoring, which in practice means a SOC or managed detection service. The cost of Level 3 is ongoing operation, not a one-off build. Not argued from pass rates, which are not published. Link to Secure by Design chapter 5 for the level table rather than repeating it.
 11. [Flowing down to subcontractors](chapters/11-flowing-down-to-subcontractors.md). Matching their level to the risk they carry.
 12. [Keeping it](chapters/12-keeping-it.md). Change control, renewal, and what breaks certification between assessments.
 
@@ -127,7 +127,7 @@ Optional third company on a different cloud, for example a small software house,
 | 800-171 Rev 3 has 97 requirements, down from 110 in Rev 2 | Established | [Crowell client alert](https://www.crowell.com/en/insights/client-alerts/nist-releases-final-version-of-nist-sp-800-171-revision-3) |
 | CMMC currently assesses against 800-171 Rev 2 | Established, check before print | [DARPA CMMC training](https://www.darpa.mil/sites/default/files/attachment/2026-01/cmmc-20-tech-office-training.pdf) |
 | Level 3 carries more controls than Level 2 (144 versus 139) | Established | Def Stan 05-138 issue 4; level table in [Secure by Design chapter 5](https://github.com/framey666/sbd-minus-smoke-and-mirrors) |
-| Level 1 to Level 2 adds 41 controls plus Cyber Essentials Plus; Level 2 to Level 3 adds 1204, 2209, 2415, 2425, 3102 and 4202, with 3102 replacing 3101 (net +5) | Assumption until checked against the Def Stan 05-138 issue 4 text | Secondary source (per-level lists on oneclickcomply.com); verify before citing |
+| Level 1 to Level 2 adds 41 controls (including 0002, Cyber Essentials Plus) and drops 2300, 2502 and 2504, which give way to stronger versions such as 2503 and 2505 (net +38). Level 2 to Level 3 adds 1204, 2209, 2415, 2425, 3102 and 4202, and drops 3101, which 3102 supersedes (net +5) | Established (checked 2026-12-18) | [Def Stan 05-138 issue 4, Table 1](https://assets.publishing.service.gov.uk/media/664f42a7993111924d9d3ad8/Def_Stan_05_138_issue_4.pdf) |
 | IASME uses the same assessment method and sampling at every level | Established | [IASME DCC FAQ](https://iasme.co.uk/defence-cyber-certification/?p=89) |
 | 3102 in practice means a SOC or managed detection service | Assumption | Chapter 10 |
 | Relative cost of reaching Level 2 versus running Level 3 | Assumption | Chapter 10 |
@@ -155,5 +155,5 @@ Optional third company on a different cloud, for example a small software house,
 
 ### Before publication
 
-- [ ] Verify the per-level control lists (Level 1 to 2 and Level 2 to 3 deltas) against the Def Stan 05-138 issue 4 text. The current lists come from a secondary source and must not be cited as-is.
+- [x] Verify the per-level control lists against the Def Stan 05-138 issue 4 text (done 2026-12-18: counts 3 / 101 / 139 / 144 reproduce exactly from Table 1).
 - [ ] If IASME still publishes no DCC pass rates by level, request them from IASME and update chapter 10 and the evidence table.
