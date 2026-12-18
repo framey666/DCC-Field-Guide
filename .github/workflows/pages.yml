@@ -1,0 +1,59 @@
+# Builds the website version of the book and publishes it with GitHub Pages.
+#
+# On a pull request it only builds (strict), so a broken link or a missing
+# diagram shows up before merge. Nothing is published from a pull request.
+#
+# Publishing only happens when someone presses "Run workflow" on the Actions
+# tab, so nothing goes live by accident.
+# Before the first run: Settings > Pages > Build and deployment > Source: GitHub Actions.
+
+name: Publish website
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-docs.txt
+      # Diagrams are drawn to static SVG here, so the published site needs
+      # no diagram script and makes no outside requests. Versions are pinned
+      # in package.json and package-lock.json.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm run diagrams
+      - run: mkdocs build --strict
+      - if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    if: github.event_name == 'workflow_dispatch'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

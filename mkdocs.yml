@@ -1,0 +1,86 @@
+site_name: "DCC Field Guide"
+site_description: "An unofficial, supplier-side field guide to getting and keeping Defence Cyber Certification. Not MOD or IASME endorsed."
+site_author: Iain Frame
+site_url: https://framey666.github.io/dcc-field-guide/
+repo_url: https://github.com/framey666/dcc-field-guide
+# Shown in the header next to the search box. It's a plain link: the theme's
+# usual star and fork counter is switched off in overrides/partials/source.html.
+repo_name: "Source on GitHub"
+copyright: "Unofficial. Not MOD or IASME endorsed. Text CC BY 4.0, code MIT. Iain Frame, 2026."
+# The chapter files stay where they are (chapters/NN-slug.md). The home page,
+# About page, stylesheet and generated diagrams sit alongside them.
+# outline.md is working notes and is deliberately not published.
+docs_dir: chapters
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  # No web fonts: the site must not call out to Google Fonts (or anyone else).
+  font: false
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+
+# Diagrams are drawn to SVG at build time (npm run diagrams), and this hook
+# swaps each ```mermaid block for its picture. No diagram script in the browser.
+hooks:
+  - hooks/static_diagrams.py
+
+extra_css:
+  - assets/css/site.css
+
+nav:
+  - Home: index.md
+  - "Part 1: Theory":
+      - "1. Why DCC exists": 01-why-dcc-exists.md
+      - "2. Translating MOD language": 02-translating-mod-language.md
+      - "3. How the level is set": 03-how-the-level-is-set.md
+      - "4. Def Stan 05-138 issue 4 underneath": 04-def-stan-05-138-issue-4.md
+      - "5. Issue 3 to issue 4": 05-issue-3-to-issue-4.md
+      - "6. Who assesses you": 06-who-assesses-you.md
+  - "Part 2: Practice":
+      - "7. Scoping": 07-scoping.md
+      - "8. Building the evidence pack": 08-building-the-evidence-pack.md
+      - "9. Assessment day": 09-assessment-day.md
+      - "10. The last mile to Level 3": 10-the-last-mile-to-level-3.md
+      - "11. Flowing down to subcontractors": 11-flowing-down-to-subcontractors.md
+      - "12. Keeping it": 12-keeping-it.md
+  - "Part 3: For bid managers":
+      - "13. The hierarchy of requirements": 13-the-hierarchy-of-requirements.md
+      - "14. Issue 3 versus issue 4 in a bid": 14-issue-3-versus-issue-4-in-a-bid.md
+      - "15. Measurable, not bland": 15-measurable-not-bland.md
+      - "16. Choosing the level": 16-choosing-the-level.md
+      - "17. The handover": 17-the-handover.md
+  - "Part 4: Frameworks (author's view)":
+      - "18. Two strands": 18-two-strands.md
+      - "19. One framework of record": 19-one-framework-of-record.md
+      - "20. Why \"we follow 800-53\" says nothing": 20-why-we-follow-800-53-says-nothing.md
+      - "21. If you want NIST, use 800-171": 21-if-you-want-nist-use-800-171.md
+      - "22. The canonical technical control set": 22-building-the-canonical-technical-control-set.md
+  - "Part 5: Worked examples":
+      - "A. The lost bid": 23-example-a-the-lost-bid.md
+      - "B. Standalone certification": 24-example-b-standalone-certification.md
+      - "C. Level 2 to Level 3": 25-example-c-level-2-to-level-3.md
+      - "D. After the takeover": 26-example-d-after-the-takeover.md
+      - "E. The winning bid": 27-example-e-the-winning-bid.md
+  - Appendix:
+      - "800-53 crosswalk": 28-appendix-800-53-crosswalk.md
+  - About: about.md
