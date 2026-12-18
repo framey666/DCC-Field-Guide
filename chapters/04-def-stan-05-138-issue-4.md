@@ -40,7 +40,7 @@ flowchart LR
     ID --> C["Last two digits: control<br/>00 = the headline principle<br/>01 onwards = specific controls"]
 ```
 
-The objectives and most of the principles follow the NCSC [Cyber Assessment Framework](https://www.ncsc.gov.uk/collection/cyber-assessment-framework) (CAF), with two principles added and Cyber Essentials bolted on the front. The standard doesn't say so; the structure does. (Author's observation. Compare the two side by side and it's hard to miss.)
+The objectives and most of the principles follow the NCSC [Cyber Assessment Framework](https://www.ncsc.gov.uk/collection/cyber-assessment-framework) (CAF), with two principles added and Cyber Essentials bolted on the front. The standard doesn't say so; the structure does. MOD's own [mapping document](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4) includes a CAF v3.1 column, which supports the reading, although it maps only 46 of the 148 rows to a CAF outcome directly. (The lineage is the author's observation; the mapping column is established.)
 
 | ID range | Objective or principle | Nearest CAF principle |
 |---|---|---|
