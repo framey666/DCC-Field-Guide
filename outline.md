@@ -150,7 +150,7 @@ Optional third company on a different cloud, for example a small software house,
 | 2026-12-18 | Keep the 800-53 crosswalk appendix, with migration advice: tailored 800-53B baseline, or 800-171 |
 | 2026-12-18 | Chapter 10 framing revised after reading the IASME Applicant Guide v2.2 scoring rules: Level 2 is the wall: breadth. Level 3 is the cliff edge: one partial control and you fall back to Level 2, then pay someone to watch at 3 a.m. to stay there. Combines the breadth argument with the Level 3 pass bar |
 | 2026-12-18 | Middle layer: present both 800-171 and CIS Controls with pros and cons; no winner for now |
-| 2026-12-18 | Chapter 10 line softened: "...then pay someone to watch at 3 a.m. to stay there." IASME says 3102 does not necessarily need a staffed 24x7 SOC; the body says most suppliers will buy outsourced MDR, not build a SOC. | Author |
+| 2026-12-18 | Chapter 10 line softened: "...then pay someone to watch at 3 a.m. to stay there." IASME says 3102 does not necessarily need a staffed 24x7 SOC; the body says most suppliers will buy outsourced MDR, not build a SOC. |
 
 ### Open questions
 
