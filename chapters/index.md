@@ -18,6 +18,7 @@ The short version: the contract sets the level, evidence wins bids, and scope is
 | Write bids | [Part 3](13-the-hierarchy-of-requirements.md). It stands on its own |
 | Have been told to "follow 800-53" | [Part 4](18-two-strands.md). It's the author's view, and says so |
 | Learn best from a story | [Part 5](23-example-a-the-lost-bid.md): five worked examples |
+| Have just met an acronym | The [Glossary](29-glossary.md) |
 
 ## The parts
 
