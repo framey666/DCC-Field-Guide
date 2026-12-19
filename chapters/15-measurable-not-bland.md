@@ -8,7 +8,7 @@ They're also risky. If your tender response becomes part of the contract ([Chapt
 
 This chapter takes ten common bid phrases and rewrites each one with a named control, a metric and an owner. Like the rest of Part 3, it stands on its own.
 
-> **If you've come straight here.** The MOD's cyber standard for suppliers is Def Stan 05-138 issue 4. Its controls have four-digit IDs, such as 2405 for patch management, and Defence Cyber Certification (DCC) is the independent certificate that shows you meet them at a level from 0 to 3. Naming a control ID in a bid tells the evaluator exactly which requirement you mean.
+> **If you've come straight here.** The MOD's cyber standard for suppliers is Def Stan 05-138 issue 4. Its controls have four-digit IDs, such as 2405 for patch management, and Defence Cyber Certification (DCC) is the independent certificate that shows you meet them at a level from 0 to 3. Naming a control ID in a bid tells the evaluator exactly which requirement you mean. Any unfamiliar term is in the [Glossary](29-glossary.md).
 
 ## What the policy says
 

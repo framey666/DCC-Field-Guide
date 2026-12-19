@@ -8,7 +8,7 @@ Eighteen months later, someone from the customer asks to see the evidence that a
 
 This chapter is for bid managers, and it's written to make sense without the rest of the book. It's not about security telling sales what they can't say. It's about protecting your margin from promises that cost money to keep, and your win rate from answers that experienced evaluators can see through.
 
-> **If you've come straight here.** Defence Cyber Certification (DCC) is an independent certificate, run by IASME for the MOD, that shows a supplier meets the controls in [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4) at one of four levels (0 to 3). The contract tells you which level you need. Your security lead will know whether you have it. Everything in Part 3 assumes no more than that.
+> **If you've come straight here.** Defence Cyber Certification (DCC) is an independent certificate, run by IASME for the MOD, that shows a supplier meets the controls in [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4) at one of four levels (0 to 3). The contract tells you which level you need. Your security lead will know whether you have it. Everything in Part 3 assumes no more than that. Any unfamiliar term is in the [Glossary](29-glossary.md).
 
 ## What the policy says
 

@@ -8,7 +8,7 @@ Under issue 4, that afternoon is gone. The question is whether you hold a certif
 
 This chapter takes the same bid and runs it under each issue, so you can see where the effort moves. Like the rest of Part 3, it's written to stand on its own.
 
-> **If you've come straight here.** Def Stan 05-138 is the MOD's cyber standard for suppliers, applied through contract condition DEFCON 658. Issue 3 was the old version, with five risk profiles from "Not Applicable" to "High", checked by self-assessment questionnaire. Issue 4 has four levels (0 to 3), and the main way to show you meet one is a Defence Cyber Certification (DCC) certificate. Your security lead will know which you hold.
+> **If you've come straight here.** Def Stan 05-138 is the MOD's cyber standard for suppliers, applied through contract condition DEFCON 658. Issue 3 was the old version, with five risk profiles from "Not Applicable" to "High", checked by self-assessment questionnaire. Issue 4 has four levels (0 to 3), and the main way to show you meet one is a Defence Cyber Certification (DCC) certificate. Your security lead will know which you hold. Any unfamiliar term is in the [Glossary](29-glossary.md).
 
 ## What the policy says
 

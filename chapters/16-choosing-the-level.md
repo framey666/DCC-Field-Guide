@@ -8,7 +8,7 @@ That's a legitimate commercial choice. A higher level can open doors, reassure a
 
 Like the rest of Part 3, it's written to stand alone.
 
-> **If you've come straight here.** Defence Cyber Certification (DCC) has four levels, 0 to 3. Each defence contract has a required level, set by the buyer's risk assessment. A certificate at that level or higher satisfies the requirement. Level 3 is the highest and has the hardest pass mark: every control must be fully met.
+> **If you've come straight here.** Defence Cyber Certification (DCC) has four levels, 0 to 3. Each defence contract has a required level, set by the buyer's risk assessment. A certificate at that level or higher satisfies the requirement. Level 3 is the highest and has the hardest pass mark: every control must be fully met. Any unfamiliar term is in the [Glossary](29-glossary.md).
 
 ## What the policy says
 

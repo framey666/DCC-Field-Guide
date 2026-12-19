@@ -8,7 +8,7 @@ Somewhere in the 300 pages are the sentences the bid team wrote at eleven at nig
 
 This chapter is about the handover: turning what you promised into a plan the security team can run and evidence. It's the last chapter of Part 3 and, like the others, it stands on its own.
 
-> **If you've come straight here.** Defence contracts apply the MOD's cyber standard, Def Stan 05-138 issue 4, through contract condition DEFCON 658, usually evidenced by a Defence Cyber Certification (DCC) certificate. Contracts also carry a Security Aspects Letter (SAL) saying what's sensitive, and often incorporate your tender response. Everything in the bid's security section may now be a commitment.
+> **If you've come straight here.** Defence contracts apply the MOD's cyber standard, Def Stan 05-138 issue 4, through contract condition DEFCON 658, usually evidenced by a Defence Cyber Certification (DCC) certificate. Contracts also carry a Security Aspects Letter (SAL) saying what's sensitive, and often incorporate your tender response. Everything in the bid's security section may now be a commitment. Any unfamiliar term is in the [Glossary](29-glossary.md).
 
 ## What the policy says
 
