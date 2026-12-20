@@ -153,6 +153,8 @@ For seven of them, there's a CIS Benchmark. For the firewalls and the NAS, the v
 
 The CMM PC runs Windows XP, like Dai, because the measuring machine's software does. There's no maintained benchmark for it. Dai has none either: his controller software isn't covered by any baseline, and XP's own benchmarks were archived long ago. Both go on the exception register, with segmentation, one-way transfer and physical restriction as compensating controls, each traced to the same 05-138 rows a baseline would have evidenced.
 
+(On a factory floor like this one, [IEC 62443](https://syc-se.iec.ch/deliveries/cybersecurity-guidelines/security-standards-and-best-practices/iec-62443/), the industrial control systems series, may also apply, with its zones and conduits. It's not a middle-layer option, and its security levels are not DCC levels. Author's view.)
+
 Then Rhys runs the first drift report on the Windows 11 laptops. All but two match the baseline. The two that don't are the finance director's laptop and his own.
 
 The finding nobody expected was not the legacy kit. Everyone knew about Dai, and now about the CMM PC. It was that the people with the most authority to approve exceptions were the ones whose machines had quietly drifted. The finance director had asked for screen lock to be relaxed for presentations. Rhys had disabled a setting to test something in 2025 and forgotten.
