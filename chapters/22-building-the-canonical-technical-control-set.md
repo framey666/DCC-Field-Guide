@@ -88,6 +88,32 @@ The last row is the book's cut-off. Below Level 2 the 05-138 control list is sho
 
 On the first row, at the time of writing: the US Department of War has suspended CMMC Phase 2, the planned November 2026 move to required third-party (C3PAO) assessments. Its [implementing memo](https://dodcio.defense.gov/Portals/0/Documents/Library/ImplementingSuspensionCMMC-PhaseII.pdf) says DFARS 252.204-7012 stays in effect and 800-171 Rev 2 is still enforced through CMMC Level 1 and Level 2 self-assessment. So the suspension changes who checks, not what you implement. Established, at the time of writing. Check the current position before you rely on this.
 
+### The whole decision, in one picture
+
+The same choice as a flowchart, with the step before it added: which issue of 05-138 your contract binds you to. Each diamond is one "if", each box one "then". The order matches the table, so a NIST mandate wins before the level is asked.
+
+```mermaid
+flowchart TD
+    A["Contract security requirement"] --> B{"Which issue of 05-138<br/>does it name?"}
+    B -- "Issue 4 level" --> C["Record: 05-138 issue 4<br/>at your DCC level"]
+    B -- "Issue 3 profile only" --> D["Record: issue 4 as the target<br/>plus an issue 3 mapping column"]
+    D -.-> N["Expect your v4 level and RAR<br/>before the contract anniversary<br/>ISN 2025/07 para 9. If not, ask"]
+    C --> E{"Contract mandates NIST?<br/>DFARS 7012, CMMC"}
+    D --> E
+    E -- "Yes" --> F["NIST SP 800-171<br/>Rev 2 where CMMC applies<br/>Rev 3 for the MOD mapping"]
+    E -- "No" --> G{"DCC level?"}
+    G -- "Level 0" --> H["No middle layer<br/>Work from 05-138 directly"]
+    G -- "Level 1" --> I["Cyber Essentials plus 05-138<br/>CIS IG1 only if you want one"]
+    G -- "Level 2 or 3" --> J{"Want threat-ranked priorities<br/>and configuration evidence?"}
+    J -- "Yes" --> K["CIS Controls<br/>IG1 and IG2 at Level 2<br/>plus IG3 by control at Level 3<br/>such as 13.11 for 3102"]
+    J -- "Either is fine" --> L["800-171 or CIS Controls<br/>Pick one, write down why<br/>Map once"]
+    F --> M["Baseline layer<br/>CIS Benchmarks or vendor baselines<br/>per platform"]
+    K --> M
+    L --> M
+```
+
+Three notes on reading it. The issue 3 branch is the short version of [Chapter 8](08-building-the-evidence-pack.md): issue 4 stays the record, issue 3 is one extra column, and the evidence is the same. "Either is fine" is a real answer, not a cop-out. If nothing mandates NIST and you have no strong preference, the worst choice is spending a quarter deciding. Pick, write it down, move on. And every path that ends in a middle layer runs on into the baseline layer, because whichever middle layer you choose, settings come from somewhere. The routes and the flowchart are my view. The ISN and contract facts are established.
+
 ## What a CIS middle layer looks like
 
 If you land on the CIS row, the stack looks like this. 05-138 stays the record. CIS Controls is the working control set you map to it.
@@ -116,7 +142,7 @@ The cost nobody advertises: the MOD mapping has no CIS column, so you build and 
 
 1. **Start from 05-138.** Your control register already exists ([Chapter 19](19-one-framework-of-record.md)). Every technical control in the set must trace to a row on it. No row, no control.
 
-2. **Choose the middle layer, once.** Run down the if-this-then-that table and stop at the first row that fits. Write down which row and why, so the next security lead knows.
+2. **Choose the middle layer, once.** Run down the if-this-then-that table, or [the flowchart](#the-whole-decision-in-one-picture), and stop at the first row that fits. Write down which row and why, so the next security lead knows.
 
 3. **List your platforms.** Every operating system, cloud tenancy, network device family and business application that's in your DCC scope. This is your layer 3 to-do list.
 
