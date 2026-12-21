@@ -1,7 +1,497 @@
-/* Pre-drawn diagrams: centred, never wider than the text column. */
+/* DCC Field Guide: site styles.
+ *
+ * A practitioner's book, not a product page. Warm paper, ink-teal links, one
+ * ochre accent for the things you should notice. System fonts only: the site
+ * makes no outside calls. Every text colour below is checked at 4.5:1 or
+ * better against the background it sits on, in light and dark mode.
+ */
+
+/* ------------------------------------------------------------------ */
+/* Tokens                                                              */
+/* ------------------------------------------------------------------ */
+
+:root {
+  /* Book type: a serif for headings, the system sans for reading. */
+  --dcc-serif: "Iowan Old Style", "Charter", "Bitstream Charter",
+    "Sitka Text", Cambria, Georgia, serif;
+  --md-text-font-family: system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --md-code-font-family: ui-monospace, "SF Mono", "Cascadia Mono", Menlo,
+    Consolas, "Liberation Mono", monospace;
+  --dcc-radius: 6px;
+  --dcc-measure: 42rem;
+}
+
+/* Light ("paper") */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #1f3d48;          /* header: ink teal */
+  --md-primary-fg-color--light: #2f5966;
+  --md-primary-fg-color--dark: #16303a;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #a3520f;           /* ochre, 5.3:1 on paper */
+  --md-accent-fg-color--transparent: #a3520f1a;
+
+  --md-default-bg-color: #fbfaf7;          /* warm paper */
+  --md-default-fg-color: #1b2328;
+  --md-default-fg-color--light: #4a565c;   /* 7.3:1 */
+  --md-default-fg-color--lighter: #646e73; /* 5.0:1, small meta */
+  --md-default-fg-color--lightest: #1b232814;
+  --md-typeset-color: #1b2328;
+  --md-typeset-a-color: #1f6275;           /* 6.6:1 on paper */
+  --md-code-bg-color: #f1efe9;
+  --md-code-fg-color: #2a3236;
+  --md-footer-bg-color: #1f3d48;
+  --md-footer-bg-color--dark: #16303a;
+
+  --dcc-surface: #ffffff;
+  --dcc-tint: #f3f1eb;
+  --dcc-rule: #e2ded4;
+  --dcc-teal-tint: #ecf3f4;
+  --dcc-teal-edge: #2f6473;
+  --dcc-ochre-tint: #fbf3e8;
+  --dcc-ochre-edge: #b7651c;
+  --dcc-myth-tint: #f9eeec;
+  --dcc-myth-edge: #a23b2c;
+  --dcc-myth-ink: #8a2e21;                 /* 7.4:1 on its tint */
+  --dcc-diagram-bg: #ffffff;
+}
+
+/* Dark ("slate", warmed slightly) */
+[data-md-color-scheme="slate"] {
+  --md-hue: 200;
+  --md-primary-fg-color: #18272d;
+  --md-primary-fg-color--light: #22353c;
+  --md-primary-fg-color--dark: #101b20;
+  --md-primary-bg-color: #e8e6e1;
+  --md-primary-bg-color--light: #e8e6e1b3;
+  --md-accent-fg-color: #f0ae62;           /* 9.0:1 on bg */
+  --md-accent-fg-color--transparent: #f0ae621a;
+
+  --md-default-bg-color: #141b1f;
+  --md-default-fg-color: #e6e3dc;
+  --md-default-fg-color--light: #bfc4c4;   /* 10:1 on bg */
+  --md-default-fg-color--lighter: #98a1a3; /* 6.5:1 */
+  --md-default-fg-color--lightest: #e6e3dc17;
+  --md-typeset-color: #e6e3dc;
+  --md-typeset-a-color: #7cc6d8;           /* 9.1:1 */
+  --md-code-bg-color: #1d272c;
+  --md-code-fg-color: #e0ddd6;
+  --md-footer-bg-color: #101b20;
+  --md-footer-bg-color--dark: #0b1316;
+
+  --dcc-surface: #1a2328;
+  --dcc-tint: #1d272c;
+  --dcc-rule: #2c393f;
+  --dcc-teal-tint: #18292f;
+  --dcc-teal-edge: #5fa9bb;
+  --dcc-ochre-tint: #2a2219;
+  --dcc-ochre-edge: #d28c3f;
+  --dcc-myth-tint: #2c1d1b;
+  --dcc-myth-edge: #d9776a;
+  --dcc-myth-ink: #f1a79c;                 /* 8.3:1 on its tint */
+  --dcc-diagram-bg: #ffffff;           /* matches the drawing */
+}
+
+/* ------------------------------------------------------------------ */
+/* Header and announce bar                                             */
+/* ------------------------------------------------------------------ */
+
+/* The unofficial notice stays on every page: quieter, but not hidden. */
+.md-banner {
+  background-color: var(--dcc-ochre-tint);
+  color: var(--md-default-fg-color);
+  border-bottom: 1px solid var(--dcc-rule);
+}
+.md-banner .md-banner__inner.md-typeset,
+.md-banner__inner {
+  font-size: 0.68rem;
+  margin-top: 0.45rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.01em;
+}
+.md-banner__inner::before {
+  content: "";
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: var(--dcc-ochre-edge);
+  vertical-align: 0.05rem;
+}
+
+.md-header {
+  box-shadow: none;
+  border-bottom: 3px solid var(--dcc-ochre-edge);
+}
+.md-header--shadow {
+  box-shadow: 0 1px 6px #0000001f;
+}
+.md-header__topic:first-child {
+  font-family: var(--dcc-serif);
+  font-weight: 700;
+  letter-spacing: 0.005em;
+}
+
+/* ------------------------------------------------------------------ */
+/* Reading column                                                      */
+/* ------------------------------------------------------------------ */
+
+.md-main {
+  background-color: var(--md-default-bg-color);
+}
+
+.md-typeset {
+  font-size: 0.86rem;            /* ~17px: comfortable for long reading */
+  line-height: 1.65;
+}
+
+/* Keep lines to a readable length on wide screens. */
+.md-content__inner {
+  max-width: var(--dcc-measure);
+}
+@media screen and (min-width: 76.25em) {
+  .md-content__inner {
+    margin-left: 1.6rem;
+  }
+}
+
+.md-typeset p,
+.md-typeset ul,
+.md-typeset ol {
+  hyphens: manual;
+}
+
+/* Headings: serif, ink, tight; a book rather than a dashboard. */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--dcc-serif);
+  color: var(--md-default-fg-color);
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+.md-typeset h1 {
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0.4em 0 0.9em;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset h1 {
+    font-size: 1.5rem;
+  }
+}
+.md-typeset h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 2.2em;
+  padding-top: 0.9em;
+  border-top: 1px solid var(--dcc-rule);
+}
+.md-typeset h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 1.8em;
+}
+.md-typeset h4 {
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.md-typeset strong {
+  font-weight: 650;
+}
+
+/* Links: underlined so they're findable without colour. */
+.md-typeset a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+.md-typeset a:hover {
+  color: var(--md-accent-fg-color);
+  text-decoration-color: currentColor;
+}
+.md-typeset .headerlink {
+  text-decoration: none;
+}
+
+/* Visible keyboard focus everywhere. */
+:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.md-typeset hr {
+  border-bottom-color: var(--dcc-rule);
+}
+
+.md-typeset code {
+  font-size: 0.88em;
+  border-radius: 3px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Quote boxes (classes added by hooks/callouts.py)                    */
+/* ------------------------------------------------------------------ */
+
+/* Anything not recognised: a plain, quiet quote. */
+.md-typeset blockquote {
+  color: var(--md-default-fg-color--light);
+  border-left: 3px solid var(--dcc-rule);
+  padding: 0 0 0 1rem;
+}
+
+/* Shared box shape. */
+.md-typeset blockquote.dcc-notional,
+.md-typeset blockquote.dcc-view,
+.md-typeset blockquote.dcc-myth,
+.md-typeset blockquote.dcc-orient {
+  color: var(--md-default-fg-color);
+  border-radius: 0 var(--dcc-radius) var(--dcc-radius) 0;
+  border-left-width: 4px;
+  padding: 0.7rem 1rem 0.7rem 1rem;
+  margin: 1.4em 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+.md-typeset blockquote.dcc-notional > :first-child,
+.md-typeset blockquote.dcc-view > :first-child,
+.md-typeset blockquote.dcc-myth > :first-child,
+.md-typeset blockquote.dcc-orient > :first-child,
+.md-typeset blockquote.dcc-banner > :first-child {
+  margin-top: 0;
+}
+.md-typeset blockquote.dcc-notional > :last-child,
+.md-typeset blockquote.dcc-view > :last-child,
+.md-typeset blockquote.dcc-myth > :last-child,
+.md-typeset blockquote.dcc-orient > :last-child,
+.md-typeset blockquote.dcc-banner > :last-child {
+  margin-bottom: 0;
+}
+
+/* The per-page "Unofficial" line: a small rubber stamp above the title. */
+.md-typeset blockquote.dcc-banner {
+  display: inline-block;
+  margin: 0 0 0.6rem;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--dcc-rule);
+  border-radius: 1rem;
+  background: var(--dcc-tint);
+  color: var(--md-default-fg-color--light);
+  font-size: 0.66rem;
+  line-height: 1.5;
+}
+.md-typeset blockquote.dcc-banner strong {
+  color: var(--md-default-fg-color);
+  font-weight: 600;
+}
+/* Two stacked boxes (banner then author's view) shouldn't sit side by side. */
+.md-typeset blockquote.dcc-banner + * {
+  clear: both;
+}
+
+/* Notional example: a case-file card, ochre edge. */
+.md-typeset blockquote.dcc-notional {
+  background: var(--dcc-ochre-tint);
+  border-left-color: var(--dcc-ochre-edge);
+}
+
+/* Author's view: teal edge, dashed, to read as opinion not fact. */
+.md-typeset blockquote.dcc-view {
+  background: var(--dcc-teal-tint);
+  border: 1px dashed var(--dcc-teal-edge);
+  border-left: 4px solid var(--dcc-teal-edge);
+}
+
+/* "If you've come straight here": orientation for bid managers. */
+.md-typeset blockquote.dcc-orient {
+  background: var(--dcc-teal-tint);
+  border-left-color: var(--dcc-teal-edge);
+}
+
+/* Myth: rust edge, the myth itself in rust ink. */
+.md-typeset blockquote.dcc-myth {
+  background: var(--dcc-myth-tint);
+  border-left-color: var(--dcc-myth-edge);
+}
+.md-typeset blockquote.dcc-myth strong:first-child {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--dcc-myth-ink);
+  font-family: var(--dcc-serif);
+  font-size: 0.92rem;
+}
+
+/* A one-line rule of thumb: set as a pull quote. */
+.md-typeset blockquote.dcc-line {
+  margin: 1.8em 0;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  border-left: 4px solid var(--md-accent-fg-color);
+  color: var(--md-default-fg-color);
+}
+.md-typeset blockquote.dcc-line p {
+  margin: 0;
+  font-family: var(--dcc-serif);
+  font-size: 1.08rem;
+  line-height: 1.45;
+}
+.md-typeset blockquote.dcc-line strong {
+  font-weight: 700;
+}
+
+/* Material's own admonitions, if any appear, follow the same shape. */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: var(--dcc-radius);
+  font-size: 0.8rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* Tables                                                              */
+/* ------------------------------------------------------------------ */
+
+.md-typeset table:not([class]) {
+  font-size: 0.74rem;            /* Material's default is smaller */
+  line-height: 1.5;
+  border: 1px solid var(--dcc-rule);
+  border-radius: var(--dcc-radius);
+  background: var(--dcc-surface);
+  box-shadow: none;
+}
+.md-typeset table:not([class]) th {
+  background: var(--dcc-tint);
+  color: var(--md-default-fg-color);
+  font-weight: 650;
+  font-size: 0.7rem;
+  letter-spacing: 0.01em;
+  border-bottom: 2px solid var(--dcc-rule);
+  vertical-align: bottom;
+}
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  padding: 0.6em 0.9em;
+}
+.md-typeset table:not([class]) td {
+  border-top: 1px solid var(--dcc-rule);
+  vertical-align: top;
+}
+.md-typeset table:not([class]) tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--dcc-tint) 55%, transparent);
+}
+.md-typeset table:not([class]) tbody tr:hover {
+  box-shadow: none;
+}
+.md-typeset table:not([class]) tbody tr:hover td {
+  background: var(--dcc-teal-tint);
+}
+/* First column usually names the thing; give it a little weight. */
+.md-typeset table:not([class]) td:first-child {
+  color: var(--md-default-fg-color);
+}
+
+/* Tables fill the column; wide ones still scroll inside their box on
+   small screens (Material's wrapper does the scrolling). */
+.md-typeset__table {
+  width: 100%;
+}
+.md-typeset__table table:not([class]) {
+  display: table;
+  width: 100%;
+}
+
+/* ------------------------------------------------------------------ */
+/* Diagrams (pre-drawn SVG, see tools/render-diagrams.mjs)             */
+/* ------------------------------------------------------------------ */
+
+/* Centred, never wider than the text column, on a white card so the
+   picture reads the same in light and dark mode. */
 .md-typeset img.dcc-diagram {
   display: block;
   max-width: 100%;
   height: auto;
-  margin: 1.2em auto;
+  margin: 1.4em auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  background: var(--dcc-diagram-bg);
+  border: 1px solid var(--dcc-rule);
+  border-radius: var(--dcc-radius);
+}
+
+/* ------------------------------------------------------------------ */
+/* Navigation                                                          */
+/* ------------------------------------------------------------------ */
+
+.md-nav {
+  font-size: 0.7rem;
+}
+.md-nav__item--section > .md-nav__link {
+  font-family: var(--dcc-serif);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+.md-nav__link--active,
+.md-nav__item .md-nav__link--active {
+  color: var(--md-typeset-a-color);
+  font-weight: 650;
+}
+.md-nav__link:hover,
+.md-nav__link:focus {
+  color: var(--md-accent-fg-color);
+}
+.md-nav--secondary .md-nav__title {
+  font-family: var(--dcc-serif);
+}
+
+/* Footer previous/next */
+.md-footer__title {
+  font-family: var(--dcc-serif);
+}
+
+/* ------------------------------------------------------------------ */
+/* Opening paragraph                                                   */
+/* ------------------------------------------------------------------ */
+
+/* The paragraph straight after a page title (the opening scene in a
+   chapter, the pitch on the home page) is set a touch larger. */
+.md-typeset h1 + p {
+  font-size: 1.04em;
+  line-height: 1.6;
+  color: var(--md-default-fg-color);
+}
+
+/* ------------------------------------------------------------------ */
+/* Motion and print                                                    */
+/* ------------------------------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .md-typeset blockquote.dcc-notional,
+  .md-typeset blockquote.dcc-view,
+  .md-typeset blockquote.dcc-myth,
+  .md-typeset blockquote.dcc-orient {
+    background: none;
+  }
+  .md-typeset img.dcc-diagram {
+    border: 0;
+    padding: 0;
+  }
 }
