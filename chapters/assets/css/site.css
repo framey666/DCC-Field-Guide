@@ -739,16 +739,168 @@
   }
 }
 
-@media print {
-  .md-typeset blockquote.dcc-notional,
-  .md-typeset blockquote.dcc-view,
-  .md-typeset blockquote.dcc-myth,
-  .md-typeset blockquote.dcc-orient {
-    background: none;
+/* Print: for bid teams who print a chapter or save it as PDF. Black text
+   on white whatever the screen mode, no site furniture, link addresses
+   written out, and tables, diagrams and boxes kept whole where they fit.
+   The unofficial notice and page numbers go in the page footer. */
+@page {
+  size: A4;
+  margin: 16mm 15mm 18mm;
+  @bottom-left {
+    content: "DCC Field Guide. Unofficial. Not MOD or IASME endorsed.";
+    font: 8pt system-ui, sans-serif;
+    color: #555;
   }
+  @bottom-right {
+    content: counter(page);
+    font: 8pt system-ui, sans-serif;
+    color: #555;
+  }
+}
+
+@media print {
+  /* Light colours, even if the reader was in dark mode. */
+  :root,
+  [data-md-color-scheme] {
+    color-scheme: light;
+  }
+  [data-md-color-scheme] {
+    --md-default-bg-color: #ffffff;
+    --md-default-fg-color: #000000;
+    --md-default-fg-color--light: #333333;
+    --md-default-fg-color--lighter: #555555;
+    --md-default-fg-color--lightest: #00000014;
+    --md-typeset-color: #000000;
+    --md-typeset-a-color: #000000;
+    --md-accent-fg-color: #8a4510;
+    --md-code-bg-color: #f3f3f0;
+    --md-code-fg-color: #000000;
+    --dcc-surface: #ffffff;
+    --dcc-tint: #ffffff;
+    --dcc-rule: #999999;
+    --dcc-green-tint: #ffffff;
+    --dcc-green-edge: #1d4a37;
+    --dcc-ochre-tint: #ffffff;
+    --dcc-ochre-edge: #8a4510;
+    --dcc-myth-tint: #ffffff;
+    --dcc-myth-edge: #8a2e21;
+    --dcc-myth-ink: #8a2e21;
+    --dcc-art-ink: #1d4a37;
+    --dcc-art-accent: #b7651c;
+    --dcc-art-wash: #e3eedf;
+    --dcc-art-paper: #ffffff;
+  }
+  html,
+  body,
+  .md-container,
+  .md-main,
+  .md-content {
+    background: #ffffff !important;
+    color: #000000;
+  }
+  html {
+    font-size: 125%;   /* body text prints at about 10.5pt */
+  }
+
+  /* No site furniture: menus, header, search, footer, buttons. */
+  .md-banner,
+  .md-header,
+  .md-tabs,
+  .md-sidebar,
+  .md-search,
+  .md-footer,
+  .md-top,
+  .md-dialog,
+  .md-source,
+  .md-content__button,
+  .md-typeset .headerlink {
+    display: none !important;
+  }
+  .md-main__inner,
+  .md-content,
+  .md-content__inner {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none;
+  }
+  .md-grid {
+    max-width: none;
+  }
+  .md-typeset {
+    font-size: 0.7rem;
+    line-height: 1.5;
+  }
+
+  /* Write out where outside links go; internal links stay as text. */
+  .md-typeset a {
+    text-decoration: none;
+  }
+  .md-typeset a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    color: #444444;
+    word-break: break-all;
+  }
+
+  /* Keep things whole where they fit on a page. */
+  .md-typeset h1,
+  .md-typeset h2,
+  .md-typeset h3,
+  .md-typeset h4 {
+    break-after: avoid;
+  }
+  .md-typeset p,
+  .md-typeset li {
+    orphans: 3;
+    widows: 3;
+  }
+  .md-typeset table,
+  .md-typeset blockquote,
+  .md-typeset pre,
+  .md-typeset img.dcc-diagram,
+  .md-typeset .dcc-art,
+  .md-typeset .dcc-part-opener,
+  .md-typeset .dcc-routes > ul > li {
+    break-inside: avoid;
+  }
+  .md-typeset tr {
+    break-inside: avoid;
+  }
+  .md-typeset thead {
+    display: table-header-group;   /* repeat headers if a long table splits */
+  }
+  .md-typeset__scrollwrap,
+  .md-typeset__table {
+    overflow: visible !important;
+    margin: 0 !important;
+  }
+  .md-typeset table:not([class]) {
+    font-size: 0.85em;
+    box-shadow: none;
+    border: 1px solid #999999;
+  }
+
+  /* Boxes: a rule and plain text, no fills. */
+  .md-typeset blockquote {
+    background: none !important;
+    box-shadow: none !important;
+  }
+  .md-typeset blockquote.dcc-banner {
+    border: 1px solid #000000;
+  }
+  /* Diagrams fit on one page with the heading above them. */
   .md-typeset img.dcc-diagram {
     border: 0;
     padding: 0;
+    width: auto;
+    max-width: 100%;
+    max-height: 190mm;
+  }
+  .md-typeset .dcc-spot {
+    width: 11rem;
+  }
+  .md-typeset .dcc-hero {
+    max-width: 80%;
   }
 }
 
