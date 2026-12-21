@@ -26,17 +26,43 @@ const OUT = path.join(DOCS, "assets", "diagrams");
 
 // Plain SVG text labels (not HTML inside the SVG), so the pictures display
 // the same as an <img>, in any browser, and in print.
+// Colours match the site palette (chapters/assets/css/site.css): ink-teal
+// borders and lines on pale tinted boxes, dark text. The picture keeps a
+// white background so it reads the same in light and dark mode.
 const mermaidConfig = {
-  theme: "neutral",
+  theme: "base",
+  themeVariables: {
+    background: "#ffffff",
+    primaryColor: "#eef4f5",
+    primaryBorderColor: "#2f6473",
+    primaryTextColor: "#1b2328",
+    secondaryColor: "#fbf3e8",
+    secondaryBorderColor: "#9a5a18",
+    tertiaryColor: "#f6f5f2",
+    tertiaryBorderColor: "#8a9499",
+    lineColor: "#4f6168",
+    textColor: "#1b2328",
+    edgeLabelBackground: "#ffffff",
+    clusterBkg: "#f6f5f2",
+    clusterBorder: "#b9c3c7",
+    fontSize: "15px",
+  },
   securityLevel: "strict",
   htmlLabels: false,
   flowchart: { htmlLabels: false },
 };
 
+// Bump when mermaidConfig changes, so every picture is drawn again.
+// Must match DRAWING_STYLE in hooks/static_diagrams.py.
+const DRAWING_STYLE = "style-2";
+
 // Must match fingerprint() in hooks/static_diagrams.py.
 export function fingerprint(source) {
   const text = source.replace(/\r\n/g, "\n").trim();
-  return createHash("sha256").update(text, "utf8").digest("hex").slice(0, 16);
+  return createHash("sha256")
+    .update(`${DRAWING_STYLE}\n${text}`, "utf8")
+    .digest("hex")
+    .slice(0, 16);
 }
 
 // Same rule as the hook: a fence line of ```mermaid, the diagram, then ```.

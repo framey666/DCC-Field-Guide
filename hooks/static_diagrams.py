@@ -22,10 +22,15 @@ DIAGRAM_DIR = "assets/diagrams"  # relative to chapters/ (the docs_dir)
 FENCE = re.compile(r"^```mermaid[ \t]*\n(.*?)\n```[ \t]*$", re.MULTILINE | re.DOTALL)
 
 
+# Bump when the drawing colours change. Must match render-diagrams.mjs.
+DRAWING_STYLE = "style-2"
+
+
 def fingerprint(source):
     """Short SHA-256 of the diagram text. Must match render-diagrams.mjs."""
     text = source.replace("\r\n", "\n").strip()
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
+    salted = DRAWING_STYLE + "\n" + text
+    return hashlib.sha256(salted.encode("utf-8")).hexdigest()[:16]
 
 
 def on_page_markdown(markdown, page, config, files):

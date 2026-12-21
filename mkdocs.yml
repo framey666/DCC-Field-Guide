@@ -26,10 +26,23 @@ theme:
     - navigation.footer
     - search.highlight
     - content.tabs.link
+  # Light and dark, following the reader's system setting, with a toggle.
+  # "custom" hands the colours to assets/css/site.css.
   palette:
-    - scheme: default
-      primary: indigo
-      accent: amber
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
 
 markdown_extensions:
   - admonition
@@ -43,6 +56,9 @@ markdown_extensions:
 # swaps each ```mermaid block for its picture. No diagram script in the browser.
 hooks:
   - hooks/static_diagrams.py
+  # Tags each kind of quote box (banner, notional example, myth, author's
+  # view, pull quote) with a class, so the stylesheet can tell them apart.
+  - hooks/callouts.py
 
 extra_css:
   - assets/css/site.css
