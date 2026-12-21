@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" class="dcc-art-svg">
+  <!-- DCC Field Guide, spot drawing: the Mk 2 Mechanical Pony, with its titanium fetlock joints picked out. Notional, like everything at Aces High.
+       Hand-drawn line art, CC BY 4.0. Colours come from the site's CSS
+       (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--dcc-art-accent,#b7651c);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--dcc-art-wash,#e3eedf)}
+    .art-pf{fill:var(--dcc-art-paper,#fafaf5)}
+    .art-af{fill:var(--dcc-art-accent,#b7651c)}
+    .art-if{fill:var(--dcc-art-ink,#1d4a37)}
+    .art-tx{fill:var(--dcc-art-ink,#1d4a37);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+  <ellipse class="art-wf" cx="170" cy="210" rx="118" ry="7"/>
+  <path class="art-ln" d="M30 210 H300"/>
+  <g style="opacity:.55">
+  <path class="art-ln" style="stroke-width:7" d="M124 122 L118 160 L126 190 L132 202"/>
+  <path class="art-pf" d="M124 201 h15 l2 9 h-19 Z"/><path class="art-ln" d="M124 201 h15 l2 9 h-19 Z"/>
+  <circle class="art-pf" cx="118" cy="160" r="5"/><circle class="art-ln" cx="118" cy="160" r="5"/>
+  <circle class="art-pf" cx="126" cy="190" r="6.5"/><circle class="art-ac" cx="126" cy="190" r="6.5"/><circle class="art-af" cx="126" cy="190" r="2.5"/>
+  </g>
+  <g style="opacity:.55">
+  <path class="art-ln" style="stroke-width:7" d="M230 120 L238 158 L236 190 L242 202"/>
+  <path class="art-pf" d="M234 201 h15 l2 9 h-19 Z"/><path class="art-ln" d="M234 201 h15 l2 9 h-19 Z"/>
+  <circle class="art-pf" cx="238" cy="158" r="5"/><circle class="art-ln" cx="238" cy="158" r="5"/>
+  <circle class="art-pf" cx="236" cy="190" r="6.5"/><circle class="art-ac" cx="236" cy="190" r="6.5"/><circle class="art-af" cx="236" cy="190" r="2.5"/>
+  </g>
+  <path class="art-ln" style="stroke-width:2" d="M88 92 C70 94 60 106 66 126 M66 126 l-7 10 M66 126 l0 12 M66 126 l7 10"/>
+  <path class="art-pf" d="M214 76 L244 30 L264 36 L240 100 Z"/>
+  <path class="art-ln" d="M214 76 L244 30 L264 36 L240 100 Z"/>
+  <path class="art-ln" style="stroke-width:2" d="M244 30 l-8 2 M238 40 l-8 2 M232 50 l-8 2 M226 60 l-8 2 M220 70 l-8 2"/>
+  <path class="art-pf" d="M240 32 L256 16 L272 18 L300 40 L296 52 L270 52 L262 44 Z"/>
+  <path class="art-ln" d="M240 32 L256 16 L272 18 L300 40 L296 52 L270 52 L262 44 Z"/>
+  <path class="art-pf" d="M256 16 L254 4 L265 15"/>
+  <path class="art-ln" d="M256 16 L254 4 L265 15"/>
+  <path class="art-ac" style="stroke-width:3" d="M271 27 L285 33"/>
+  <circle class="art-if" cx="291" cy="46" r="1.8"/>
+  <path class="art-pf" d="M88 88 C88 76 98 70 112 70 H206 C222 70 234 78 236 92 L238 110 C238 122 228 128 214 128 H110 C96 128 86 120 86 108 Z"/>
+  <path class="art-ln" d="M88 88 C88 76 98 70 112 70 H206 C222 70 234 78 236 92 L238 110 C238 122 228 128 214 128 H110 C96 128 86 120 86 108 Z"/>
+  <path class="art-fn" d="M130 72 V126 M196 72 V126 M88 100 H236"/>
+  <path class="art-if" d="M100 78 m-1.6 0 a1.6 1.6 0 1 0 3.2 0 a1.6 1.6 0 1 0 -3.2 0 M100 118 m-1.6 0 a1.6 1.6 0 1 0 3.2 0 a1.6 1.6 0 1 0 -3.2 0 M224 82 m-1.6 0 a1.6 1.6 0 1 0 3.2 0 a1.6 1.6 0 1 0 -3.2 0 M224 118 m-1.6 0 a1.6 1.6 0 1 0 3.2 0 a1.6 1.6 0 1 0 -3.2 0"/>
+  <path class="art-wf" d="M138 72 C144 56 180 56 188 72 Z"/>
+  <path class="art-ln" d="M138 72 C144 56 180 56 188 72 Z"/>
+  <path class="art-ln" style="stroke-width:2" d="M163 72 V100 M157 100 h12 l-2 6 h-8 Z"/>
+  <rect class="art-pf" x="203" y="104" width="26" height="15" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="203" y="104" width="26" height="15" rx="2"/>
+  <text class="art-tx" style="font-size:9px" x="216" y="115">Mk 2</text>
+  <g>
+  <path class="art-ln" style="stroke-width:7" d="M106 120 L98 160 L104 190 L110 202"/>
+  <path class="art-pf" d="M102 201 h15 l2 9 h-19 Z"/><path class="art-ln" d="M102 201 h15 l2 9 h-19 Z"/>
+  <circle class="art-pf" cx="98" cy="160" r="5"/><circle class="art-ln" cx="98" cy="160" r="5"/>
+  <circle class="art-pf" cx="104" cy="190" r="6.5"/><circle class="art-ac" cx="104" cy="190" r="6.5"/><circle class="art-af" cx="104" cy="190" r="2.5"/>
+  </g>
+  <g>
+  <path class="art-ln" style="stroke-width:7" d="M218 124 L222 160 L218 190 L224 202"/>
+  <path class="art-pf" d="M216 201 h15 l2 9 h-19 Z"/><path class="art-ln" d="M216 201 h15 l2 9 h-19 Z"/>
+  <circle class="art-pf" cx="222" cy="160" r="5"/><circle class="art-ln" cx="222" cy="160" r="5"/>
+  <circle class="art-pf" cx="218" cy="190" r="6.5"/><circle class="art-ac" cx="218" cy="190" r="6.5"/><circle class="art-af" cx="218" cy="190" r="2.5"/>
+  </g>
+</svg>

@@ -186,6 +186,8 @@ The prime comes back within a week with a v4 RAR at Level 2. That bit is routine
 
 Step 4 is where it gets interesting. Bethan asks where the fetlock geometry and tolerances live. The drawings sit in the AWS customer portal, which everybody expected. They are also in Google Drive, in a folder called "Pony stuff FINAL (2)". And they are in the CNC programs, because a CNC program is, among other things, a very precise list of the part's geometry and tolerances.
 
+![Line drawing of Dai: a boxy CNC machine with a nameplate, a cobweb in one corner and a USB stick on top. His old monitor wears a sticky note that says "DO NOT REBOOT".](assets/art/dai.svg){ .dcc-spot }
+
 The CNC programs for the fetlock joints run on Dai, the Windows XP machine that hasn't been rebooted since 2014. They're loaded onto him by USB stick from a shared PC on the shop floor.
 
 So the most sensitive aspect of the contract, by the Contracting Authority's own grading, lives on an unsupported operating system, arrives by removable media and sits on a factory network with no multi-factor authentication. None of the previous SAQs mentioned it, because none of them asked about the factory. The SAL made Bethan ask, because it was about the information rather than the systems.

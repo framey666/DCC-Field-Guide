@@ -642,6 +642,22 @@
   margin: 0.4rem 0 1.2rem;
 }
 
+/* Aces High spot drawings (Dai, the Pony): beside the text on wide
+   screens, on their own line on phones. */
+.md-typeset .dcc-spot {
+  float: right;
+  width: 15rem;
+  margin: 0.3rem 0 0.8rem 1.2rem;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .dcc-spot {
+    float: none;
+    width: auto;
+    max-width: 17rem;
+    margin: 0.6rem auto 1rem;
+  }
+}
+
 /* Part opener: the Part's drawing and name, above its first chapter. */
 .md-typeset .dcc-part-opener {
   display: flex;
