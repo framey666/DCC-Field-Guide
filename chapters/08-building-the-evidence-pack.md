@@ -127,7 +127,7 @@ That doesn't mean running two programmes. The approach in this book holds. What 
 | Build and evidence | One evidence index keyed to issue 4 IDs | The same index, the same evidence |
 | Output | DCC certificate and a CSM v4 response | Whatever the contract asks for against the issue 3 profile, plus a DCC readiness view kept ready for the next amendment, anniversary or bid |
 
-The table is the author's view. The reasoning is simple: the evidence is the expensive part, and it doesn't care which issue it's mapped to.
+The table is the author's view. The reasoning is simple: the evidence is the expensive part, and it doesn't care which issue it's mapped to. The whole choice, issue 3 branch included, is drawn as a flowchart in [Chapter 22](22-building-the-canonical-technical-control-set.md#the-whole-decision-in-one-picture).
 
 Keep issue 4 as the record for two reasons. Every new Risk Assessment and every anniversary review is heading there ([ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), paras 7 to 10, established). And issue 4's scope is wider. Issue 3 in practice looked at the systems holding MOD Identifiable Information; issue 4 looks at business-critical operations across the legal entity ([Chapter 5](05-issue-3-to-issue-4.md)). Evidence built for the wider scope usually covers the narrower one. The reverse isn't true. (Author's view.)
 
