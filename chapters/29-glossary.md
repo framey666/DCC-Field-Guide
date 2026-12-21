@@ -72,6 +72,14 @@ The activities, systems, assets and processes whose loss would materially hurt y
 
 The NCSC's outcome-based framework. Def Stan 05-138 issue 4 follows its four objectives and most of its principles, with physical and personnel security added. That lineage is the author's observation; the standard doesn't state it. [Chapter 4](04-def-stan-05-138-issue-4.md). Source: [NCSC CAF](https://www.ncsc.gov.uk/collection/cyber-assessment-framework).
 
+### Canonical technical control set
+
+Author's view, and this book's term: the three-layer stack that turns 05-138 into settings. 05-138 issue 4 on top, a middle layer (NIST SP 800-171 or the CIS Controls) in the middle, and platform baselines such as CIS Benchmarks underneath. [Chapter 22](22-building-the-canonical-technical-control-set.md).
+
+### Capability assurance
+
+See [Organisational assurance and capability assurance](#organisational-assurance-and-capability-assurance).
+
 ### Certification Body (CB)
 
 The firm, licensed by IASME, that assesses you for DCC. It can explain the scheme and check your scope. It can't implement controls, write answers or prepare evidence it then assesses. [Chapter 6](06-who-assesses-you.md). Source: [DCC Applicant Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf); [find a CB](https://iasme.co.uk/defence-cyber-certification/defence-cyber-certification/find-a-certification-body/).
@@ -164,9 +172,17 @@ Handling rules for OFFICIAL and OFFICIAL-SENSITIVE material, usually alongside a
 
 The MOD team running a contract. Your first port of call for the RAR, the reasoning behind a level, or SAL questions. [Chapter 2](02-translating-mod-language.md).
 
+### Deviation register
+
+This book's name for the list of baseline settings you've chosen not to apply, one line each, with the reason and who accepted it. Not an official term. [Chapter 22](22-building-the-canonical-technical-control-set.md).
+
 ### Evidence pack
 
 The documents, records and screenshots behind your ASR, hosted by you, sealed with a SHA-256 hash at submission and kept unchanged for three and a half years. [Chapter 8](08-building-the-evidence-pack.md). Source: [DCC Applicant Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf).
+
+### Exception register
+
+This book's name for the list of platforms that have no usable baseline at all, such as an unsupported machine controller, with the compensating controls that stand in for one. Not an official term. [Chapter 22](22-building-the-canonical-technical-control-set.md).
 
 ### Expected Evidence
 
@@ -196,9 +212,21 @@ A single DCC assessment covering two levels at once. At the time of writing, it 
 
 The company that runs the DCC scheme for MOD, licenses the CBs and publishes the process, applicant and scoping guides. It also runs Cyber Essentials. [Chapter 6](06-who-assesses-you.md). Source: [IASME DCC pages](https://iasme.co.uk/defence-cyber-certification/help-resources/).
 
+### IEC 62443
+
+The international series of standards for industrial automation and control systems, built around zones and conduits. It may apply on a factory floor. In this book it is a passing reference only: not a middle-layer option, and its security levels are not DCC levels. [Chapter 22](22-building-the-canonical-technical-control-set.md). Source: [IEC 62443 background (IEC)](https://syc-se.iec.ch/deliveries/cybersecurity-guidelines/security-standards-and-best-practices/iec-62443/).
+
 ### Industry Security Notice (ISN)
 
 A numbered MOD notice to industry, such as ISN 2026/04. ISNs are how MOD changes or clarifies supplier security rules between issues of a standard, so check for new ones before you rely on old ones. [Chapter 2](02-translating-mod-language.md). Source: [gov.uk ISN collection](https://www.gov.uk/government/publications/industry-security-notices-isns).
+
+### Invitation to tender (ITT)
+
+The buyer's request for bids: the documents that set out what is wanted, the contract terms, the SAL and the required DCC level, and how responses will be marked. Read it with the marking scheme open beside it. [Chapter 2](02-translating-mod-language.md), [Chapter 13](13-the-hierarchy-of-requirements.md).
+
+### ISO/IEC 27001
+
+The international standard for an information security management system. Certificates cover a stated scope, which is often narrower than a DCC scope. MOD's mapping document maps it to 05-138, so its evidence can be reused where the scopes overlap. [Chapter 5](05-issue-3-to-issue-4.md). Source: [MOD mapping document](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4).
 
 ### Levels 0 to 3
 
@@ -221,9 +249,17 @@ MOD's spreadsheet mapping each 05-138 issue 4 control to other frameworks, inclu
 
 This book's phrase for another framework, such as NIST SP 800-171 or the CIS Controls, that you map to 05-138 and use for ideas or evidence, without adopting it as the framework of record. [Chapter 19](19-one-framework-of-record.md).
 
+### Marking scheme
+
+The part of an ITT that says how bids are scored. It tells you whether cyber is a pass-or-fail gateway or a scored question, and how much each answer is worth. Read it first. [Chapter 16](16-choosing-the-level.md), [Example A](23-example-a-the-lost-bid.md), [Example E](27-example-e-the-winning-bid.md).
+
 ### MDR (managed detection and response)
 
 An outsourced service that watches your systems around the clock and acts on alerts. Not a scheme term, but the usual way small and medium suppliers meet Level 3 control 3102 (continuous monitoring). That control doesn't necessarily need a staffed 24x7 SOC. That MDR is the usual route is an assumption. [Chapter 10](10-the-last-mile-to-level-3.md). Source for 3102: [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4); [DCC Applicant Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf).
+
+### Middle layer
+
+This book's term for the technical framework between 05-138 and your platform baselines, which says how to meet each control in technical terms. The book presents NIST SP 800-171 and the CIS Controls as the two options and doesn't pick between them. Either is a mapped reference, never the framework of record. [Chapter 22](22-building-the-canonical-technical-control-set.md).
 
 ### MODII (MOD Identifiable Information)
 
@@ -241,13 +277,25 @@ A fixed set of requirements for protecting CUI in non-federal systems. Rev 3 (Ma
 
 OFFICIAL is the lowest tier of UK government classification. The SENSITIVE marking flags OFFICIAL material that needs extra care. Most defence supply chain material that is classified at all is OFFICIAL-SENSITIVE. It is a handling marking set by the SAL, not a DCC level: "OFFICIAL-SENSITIVE, so Level 2" is a category error. [Chapter 2](02-translating-mod-language.md). Source: [Government Security Classifications](https://www.gov.uk/government/publications/government-security-classifications); [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf).
 
+### Operational technology (OT)
+
+The systems that run physical processes: machine controllers, industrial control systems, building and environmental controls. IASME's Scoping Guide lists it as likely to be in scope, so a factory floor usually is. [Chapter 5](05-issue-3-to-issue-4.md), [Chapter 7](07-scoping.md). Source: [DCC Scoping Guidance](https://iasme.co.uk/defence-cyber-certification/DCC-Scoping-Guidance.pdf).
+
 ### Order of precedence
 
 The contract clause that says which document wins when two disagree, and whether your tender response is part of the contract. It varies by contract, so read yours. [Chapter 13](13-the-hierarchy-of-requirements.md).
 
+### Organisational assurance and capability assurance
+
+Organisational assurance asks whether the supplier runs a well-defended, resilient business; DCC is organisational assurance. Capability assurance asks whether the thing being built or delivered is secure, and it still happens contract by contract. Two strands, and one doesn't stand in for the other. [Chapter 1](01-why-dcc-exists.md), [Chapter 18](18-two-strands.md), and [Secure by Design chapter 5](https://framey666.github.io/sbd-minus-smoke-and-mirrors/manual/05-supply-chain/).
+
 ### Partial (score)
 
 A score of 1 out of 2 on a control: partly met. Survivable at Levels 1 and 2 if the objective still reaches 80% and nothing scores zero. Fatal to Level 3. [Chapter 6](06-who-assesses-you.md), [Chapter 9](09-assessment-day.md). Source: [DCC Applicant Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf).
+
+### Practical assessment
+
+The second phase of DCC scoring, after the assessor has marked your written answers: normally a remote session where you show the controls working live, plus a site visit if scoping called for one. Controls not reached in the time are marked not met. Level 0 has no practical phase. [Chapter 6](06-who-assesses-you.md). Source: [DCC Process Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Process-Guide.pdf).
 
 ### Risk Assessment (RA)
 
@@ -256,6 +304,10 @@ The buyer's questionnaire about a contract, completed in MOD's online tool. Its 
 ### Risk Assessment Reference (RAR)
 
 The unique ID of a Risk Assessment. Quote it in your response. If you only have one from before CSM v4, ask for a new one. [Chapter 2](02-translating-mod-language.md). Source: [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), para 9.
+
+### Risk Management Framework (RMF)
+
+The US federal process in NIST SP 800-37 that gives SP 800-53 its point: categorise the system by impact under FIPS 199, select a baseline from SP 800-53B, tailor it, then implement, assess, authorise and monitor. Adopting 800-53 without it is the problem [Chapter 20](20-why-we-follow-800-53-says-nothing.md) describes. Source: [NIST SP 800-37 Rev 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final).
 
 ### SBOM (software bill of materials)
 
@@ -284,6 +336,10 @@ A team, in-house or bought in, that monitors for and responds to security events
 ### Supplier Assurance Questionnaire (SAQ)
 
 Your self-declared response to a contract's Cyber Risk Profile, completed in SCPS-AT and reviewed on each contract anniversary. At the time of writing it is shrinking into a place to point at your DCC certificate. [Chapter 2](02-translating-mod-language.md), [Chapter 14](14-issue-3-versus-issue-4-in-a-bid.md), and [Secure by Design chapter 5](https://framey666.github.io/sbd-minus-smoke-and-mirrors/). Source: [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), paras 7 and 8.
+
+### Tailoring
+
+Adjusting a control baseline to the system in front of you: removing controls that answer no risk, adding those your threats call for, and recording why. Part of the RMF for SP 800-53. NIST SP 800-171 is the 800-53B Moderate baseline already tailored by NIST for contractors, which is part of why it suits suppliers who must use NIST. [Chapter 20](20-why-we-follow-800-53-says-nothing.md), [Chapter 21](21-if-you-want-nist-use-800-171.md). Source: [NIST SP 800-53B](https://csrc.nist.gov/news/2020/control-baselines-nist-publishes-sp-800-53b).
 
 ### Whole of organisation
 
