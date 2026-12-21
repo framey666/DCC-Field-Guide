@@ -35,6 +35,7 @@ Every control ID is four digits, and the digits mean something.
 
 ```mermaid
 flowchart LR
+    accDescr: How a control ID such as 2402 is read. The first digit is the objective (2 is protecting against cyber attack). The second digit is the principle (4 is system security). The last two digits are the control: 00 is the headline principle and 01 onwards are specific controls.
     ID["Control ID<br/>e.g. 2402"] --> O["First digit: objective<br/>2 = Protecting against<br/>cyber attack"]
     ID --> P["Second digit: principle<br/>4 = System security"]
     ID --> C["Last two digits: control<br/>00 = the headline principle<br/>01 onwards = specific controls"]

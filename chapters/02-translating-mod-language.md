@@ -105,6 +105,7 @@ They do touch. Def Stan 05-138 issue 4 clause 1.4 says its controls are a minimu
 
 ```mermaid
 flowchart TB
+    accDescr: Decision flow for a new tender or contract pack. If DEFCON 658 is quoted, find the RAR and Cyber Risk Profile. If the profile is old, ask the Authority for a v4 RAR. If you hold DCC at that level or higher, cite the certificate; if not, propose a Cyber Improvement Plan. Separately, if a Security Aspects Letter is attached, map each aspect to where it will live, query it, then sign the acknowledgement. If there is no SAL but there is OFFICIAL material, follow the contract's security conditions.
     ITT["Tender or contract pack arrives"]
     ITT --> D658{"DEFCON 658<br/>quoted?"}
     D658 -- yes --> RAR["Find the RAR and the<br/>Cyber Risk Profile"]

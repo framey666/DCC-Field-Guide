@@ -90,6 +90,7 @@ One practical tip. Use the standard, not the mapping document, for which control
 
 ```mermaid
 flowchart TB
+    accDescr: Gap analysis flow. Start from the control register at the target level and add mapping columns for Cyber Essentials and ISO/IEC 27001. For each control: if there is no existing evidence, it is a control gap to build. If there is evidence but its scope does not cover all business-critical operations, it is a scope gap to extend. If the scope does cover them, reuse it and check the wording matches 05-138. All three outcomes feed the gap register.
     A["Control register at target level<br/>(Chapter 4)"] --> B["Add mapping columns:<br/>Cyber Essentials, ISO/IEC 27001"]
     B --> C{"Existing evidence<br/>for this control?"}
     C -- yes --> D{"Does its scope cover all<br/>business-critical operations?"}

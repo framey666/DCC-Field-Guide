@@ -85,6 +85,7 @@ This is a theory chapter, so the steps are about orientation rather than evidenc
 
 ```mermaid
 flowchart TB
+    accDescr: Before and after. Before: each contract had its own risk assessment and its own self-declared SAQ. Now: one scope covering the organisation and its business-critical operations is assessed once, independently, against 05-138 issue 4. That gives a DCC certificate at a level, which covers every contract at or below that level.
     subgraph OLD["Before: per contract"]
         RA1["Risk assessment<br/>per contract"] --> SAQ1["SAQ, self-declared"]
         RA2["Risk assessment<br/>per contract"] --> SAQ2["SAQ, self-declared"]

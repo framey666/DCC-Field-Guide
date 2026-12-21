@@ -79,6 +79,7 @@ The contract sets the level. If your pipeline needs Level 3, you need it. If it 
 
 ```mermaid
 flowchart TB
+    accDescr: From Level 2 report to Level 3. List every partial, since each is a Level 3 fail. Sort each one: documentation or evidence gaps are fixed and evidenced over a full cycle; scope edge cases are resolved; technical limits such as legacy OT are replaced, retrofitted, retired or interpreted with the Certification Body early. In parallel, plan the six Level 3 controls, build versus buy and annual cost. All of this feeds a readiness review (zero partials, six new controls operating for a full cycle), then a hybrid Level 2 and 3 reassessment.
     R["Level 2 assessment report"] --> P["List every partial<br/>(each is a Level 3 fail)"]
     P --> CLASS{"For each partial"}
     CLASS -- "documentation or evidence" --> DOC["Fix and evidence<br/>over a full cycle"]

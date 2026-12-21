@@ -68,6 +68,7 @@ Rhys and the Group's integration lead went through each service with the house t
 
 ```mermaid
 flowchart LR
+    accDescr: Notional example. Inside the certified entity: Workspace and the portal, the factory segment with Dai, and the Mk 3 firmware build and signing. The Group's identity directory and service desk are brought into scope: the directory controls access to Workspace and the firmware build, and the service desk resets passwords in it. HR, payroll and finance are managed as suppliers; HR sends a leaver feed to the directory. The retained MDR service monitors Workspace and the factory.
     subgraph ENT["Aces High (certified legal entity)"]
         WS["Workspace and portal"]
         FAC["Factory segment and Dai"]

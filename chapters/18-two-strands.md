@@ -57,6 +57,7 @@ Three reasons, in my experience.
 
 ```mermaid
 flowchart LR
+    accDescr: Two strands. Supplier assurance runs from Def Stan 05-138 issue 4 to a DCC certificate. Solution security runs from the threat model and security requirements to a technical control set, then to configuration and test evidence, and feeds the customer's Secure by Design assurance. The strands share build systems, people and suppliers.
     subgraph S1["Strand 1: supplier assurance"]
         A["Def Stan 05-138 issue 4"] --> B["DCC certificate"]
     end

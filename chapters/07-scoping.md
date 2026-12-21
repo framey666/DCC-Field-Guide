@@ -59,6 +59,7 @@ The Scoping Guide's own examples of things that are likely in scope are worth re
 
 ```mermaid
 flowchart TB
+    accDescr: What goes in scope. Inside the legal entity being certified, the DCC scope is its business-critical operations: production (CNC, OT, programs), administration (HR, payroll, finance), identity, email, devices and network, and sites (entry, HVAC). Non-essential things such as the canteen menu stay out. Third parties the business relies on, such as the IT support provider, cloud services and group shared services, must still show their controls are met. The Cyber Essentials scope overlaps the DCC scope: every internet-connected part of it.
     subgraph ENT["Legal entity being certified"]
         subgraph BCO["Business-critical operations (DCC scope)"]
             PROD["Production<br/>CNC, OT, programs"]

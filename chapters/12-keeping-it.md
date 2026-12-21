@@ -47,6 +47,7 @@ Every row in that table is a normal business event. That's the point. Keeping DC
 
 ```mermaid
 flowchart LR
+    accDescr: The three-year certificate cycle. After issue, run controls as business as usual. Minor changes need nothing; significant changes are discussed with the Certification Body first, which decides whether to record the decision or reassess. A pre-attestation check in months 10 to 11 leads to the annual attestation at the end of years 1 and 2. The renewal assessment starts at month 30, so a new certificate is in place before year 3 ends.
     A["Certificate issued<br/>Year 0"] --> B["Run controls<br/>as business as usual"]
     B --> C{"Change<br/>proposed?"}
     C -- "Minor" --> B

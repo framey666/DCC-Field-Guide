@@ -59,6 +59,7 @@ And because of ISN 2026/01, once you win a contract at Level 3, you hold Level 3
 
 ```mermaid
 flowchart TD
+    accDescr: Choosing the level. The highest level you hold on current contracts is your floor. List pipeline bids and their expected levels. If none needs more than the floor, hold it, and cost any marketing case separately. If one does, cost getting there, proving it and staying there, and compare that with the margin of the contracts that need it. If they pay for it, certify before the bid or bid with a dated CIP. If only once won, bid with a CIP and commit running costs on award. If they don't, don't bid at that level, or treat it knowingly as investment.
     A["List contracts held and their levels"] --> B["Highest level held = floor"]
     B --> C["List pipeline bids with expected levels and dates"]
     C --> D{"Pipeline needs a<br/>higher level than the floor?"}

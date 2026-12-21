@@ -73,6 +73,7 @@ In scope matters because scope is where issue 4 differs from issue 3. If your ev
 
 ```mermaid
 flowchart LR
+    accDescr: Building the evidence pack, left to right. The control register and the scope inventory feed an evidence index with one row per question. Collect say, do and show evidence per question and scope area, apply five checks (specific, in scope, current, repeated, owned), write the ASR answers with context and section references, then archive, hash and keep for 3.5 years. A refresh calendar loops back from the index to collection.
     REG["Control register<br/>(Chapter 4)"] --> IDX["Evidence index<br/>one row per question"]
     SCOPE["Scope inventory<br/>(Chapter 7)"] --> IDX
     IDX --> COL["Collect: say, do, show<br/>per question, per scope area"]

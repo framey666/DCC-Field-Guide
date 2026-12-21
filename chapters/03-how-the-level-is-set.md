@@ -37,6 +37,7 @@ The contract is the road. Your organisation is the car. DCC is your car's rating
 
 ```mermaid
 flowchart TB
+    accDescr: How levels cascade down the supply chain. The MOD buyer's risk assessment sets the prime contract at Level 2. The prime then becomes the Authority and sets a level for each subcontract: A at Level 2, B at Level 1, C at Level 0. Subcontract A does the same one tier down, setting Level 1. Your floor is the highest level across all your contracts.
     MOD["MOD buyer<br/>(the Authority)"] -- "Risk Assessment<br/>on the prime contract" --> P["Prime<br/>contract at Level 2"]
     P -- "Prime is now the Authority:<br/>new Risk Assessment per subcontract" --> S1["Subcontract A<br/>Level 2"]
     P --> S2["Subcontract B<br/>Level 1"]
