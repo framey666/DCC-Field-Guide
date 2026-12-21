@@ -33,9 +33,29 @@ def fingerprint(source):
     return hashlib.sha256(salted.encode("utf-8")).hexdigest()[:16]
 
 
+# Each diagram carries its own description, written in the Mermaid text as
+#     accDescr: One or two sentences saying what the picture shows.
+# It becomes the picture's alt text, so screen reader users get the same
+# content. Mermaid also puts it inside the SVG. A diagram without one fails
+# the strict build.
+DESCRIPTION = re.compile(r"^[ \t]*accDescr[ \t]*:[ \t]*(.+?)[ \t]*$", re.MULTILINE)
+
+
+def alt_text(source):
+    """The diagram's accDescr line, made safe for Markdown image alt text."""
+    found = DESCRIPTION.search(source)
+    if not found:
+        return None
+    text = found.group(1)
+    for ch in "\\[]":
+        text = text.replace(ch, "\\" + ch)
+    return text
+
+
 def on_page_markdown(markdown, page, config, files):
     page_dir = posixpath.dirname(page.file.src_uri)
     missing = []
+    undescribed = []
 
     def swap(match):
         name = fingerprint(match.group(1)) + ".svg"
@@ -43,12 +63,23 @@ def on_page_markdown(markdown, page, config, files):
         if not os.path.isfile(on_disk):
             missing.append(name)
         link = posixpath.relpath(posixpath.join(DIAGRAM_DIR, name), page_dir or ".")
-        return '![Diagram](' + link + '){ .dcc-diagram loading=lazy }'
+        alt = alt_text(match.group(1))
+        if alt is None:
+            undescribed.append(name)
+            alt = "Diagram"
+        return "![" + alt + "](" + link + "){ .dcc-diagram loading=lazy }"
 
     markdown = FENCE.sub(swap, markdown.replace("\r\n", "\n"))
     for name in missing:
         log.error(
             "%s: no picture for a diagram (%s). Run 'npm run diagrams' and build again.",
+            page.file.src_uri,
+            name,
+        )
+    for name in undescribed:
+        log.error(
+            "%s: a diagram (%s) has no 'accDescr:' line. Add one sentence or "
+            "two saying what it shows; it becomes the alt text.",
             page.file.src_uri,
             name,
         )

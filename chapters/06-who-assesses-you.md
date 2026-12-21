@@ -70,6 +70,7 @@ Every assessment at Level 1 and above needs a conflict of interest statement, si
 
 ```mermaid
 flowchart TB
+    accDescr: The assessment in five stages. Preparation (scope, choose a Certification Body, get a quote), onboarding on the IASME portal, a readiness check, then the Assessment Submission Record. Theoretical scoring with agreed clarification rounds is followed by practical scoring through a remote demonstration and, if scoping said so, a site visit. A pass gives a certificate valid for three years, with attestations at the end of years 1 and 2. A fail returns you to a clarification round, or you stop, fix and come back later. If you are not ready, or likely to fail, stop and implement first.
     S["1. Preparation<br/>Scope your organisation<br/>Choose a CB, get a quote"] --> O["2. Onboarding<br/>CB registers you on the IASME portal<br/>Conflict of interest statement (Level 1+)"]
     O --> R["3. Readiness check<br/>Guidance read, requirements understood"]
     R --> ASR["Prepare the Assessment Submission Record<br/>Answers, context and evidence for every control<br/>Evidence stays on your systems"]

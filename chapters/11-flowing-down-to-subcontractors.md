@@ -46,6 +46,7 @@ Your managed IT provider is a supplier. Your heat treater, if it works on MOD pa
 
 ```mermaid
 flowchart TD
+    accDescr: Flow-down decision flow. List every party that receives MOD information or delivers part of a MOD requirement. If it receives no MOD-identifiable information, manage it as a supplier under controls 1400 and 1401. If it does, it is a subcontract: complete a Risk Assessment, which sets the level by what it receives, not by your own level. If it holds DCC at that level or higher, accept the certificate and record the expiry. If not, agree a Cyber Improvement Plan if it has a credible plan, otherwise send less or find another subcontractor. Then flow down DEFCON 658, DEFCON 660 and the SAL aspects, notify the Authority, and re-assess on change.
     A["List every party that receives MOD information<br/>or delivers part of a MOD requirement"] --> B{"Does it receive<br/>MOD-identifiable information?"}
     B -- No --> S["Supplier only<br/>Manage under 1400 and 1401"]
     B -- Yes --> C["Subcontract<br/>Complete a Risk Assessment in SCPS-AT"]

@@ -41,6 +41,7 @@ The single most useful thing to understand is that the theoretical phase is your
 
 ```mermaid
 flowchart TB
+    accDescr: Preparing for the practical, in order: agree the plan with the Certification Body, brief the principal owners, check access and MFA tokens, prepare full populations (all leavers, changes, incidents and tickets), sort site visit logistics, do a timed dry run, then the practical session.
     PLAN["Agree plan with CB<br/>rounds, dates, site visit,<br/>time per objective"] --> PEOPLE["Brief principal owners<br/>what they'll be asked,<br/>which screens"]
     PEOPLE --> ACCESS["Check access<br/>accounts, consoles,<br/>MFA tokens to hand"]
     ACCESS --> POP["Prepare full populations<br/>all leavers, all changes,<br/>all incidents, all tickets"]

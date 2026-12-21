@@ -64,6 +64,7 @@ The "write instead" wording in that table is mine, not the MOD's. Adapt it to yo
 
 ```mermaid
 flowchart LR
+    accDescr: One framework of record. Evidence is held once against a single Def Stan 05-138 issue 4 control register of 148 rows. From that register it maps out to CAF v3.1, NIST SP 800-171 Rev 3, ISO/IEC 27001, Cyber Essentials, CIS Controls (your own mapping) and customer questionnaires.
     R["Def Stan 05-138 issue 4<br/>Control register: 148 rows"] --> M1["CAF v3.1"]
     R --> M2["NIST SP 800-171 Rev 3"]
     R --> M3["ISO/IEC 27001"]

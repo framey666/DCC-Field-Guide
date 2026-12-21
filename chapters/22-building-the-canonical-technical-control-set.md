@@ -33,6 +33,7 @@ That's the stack. 05-138 is the regulation. The middle layer is the approved doc
 
 ```mermaid
 flowchart TB
+    accDescr: The three layers, each tracing to the one above. Your estate (laptops, servers, cloud tenancies, network kit) is configured to layer 3, platform baselines such as CIS Benchmarks or vendor baselines. Those trace to layer 2, the middle layer, NIST SP 800-171 or CIS Controls, pick one. That traces to layer 1, the framework of record, Def Stan 05-138 issue 4, certified by DCC.
     R["Layer 1: framework of record<br/>Def Stan 05-138 issue 4<br/>What must be true. Certified by DCC"]
     M["Layer 2: middle layer<br/>NIST SP 800-171 or CIS Controls<br/>How, in technical terms. Pick one"]
     B["Layer 3: platform baselines<br/>CIS Benchmarks or vendor baselines<br/>Exact settings for each platform"]
@@ -94,6 +95,7 @@ The same choice as a flowchart, with the step before it added: which issue of 05
 
 ```mermaid
 flowchart TD
+    accDescr: The whole decision. Start from the contract's security requirement. If it names an issue 4 level, record 05-138 issue 4 at your DCC level. If it names only an issue 3 profile, record issue 4 as the target plus an issue 3 mapping column, and expect a v4 level before the contract anniversary (ISN 2025/07 para 9), or ask. Next: if the contract mandates NIST (DFARS 7012, CMMC), use NIST SP 800-171, Rev 2 where CMMC applies and Rev 3 for the MOD mapping. If not, go by level. Level 0: no middle layer. Level 1: Cyber Essentials plus 05-138, with CIS IG1 optional. Level 2 or 3: if you want threat-ranked priorities and configuration evidence, use CIS Controls (IG1 and IG2, plus chosen IG3 safeguards at Level 3, such as 13.11 for 3102); if either is fine, pick 800-171 or CIS, write down why, and map once. Every route then ends at platform baselines: CIS Benchmarks or vendor baselines.
     A["Contract security requirement"] --> B{"Which issue of 05-138<br/>does it name?"}
     B -- "Issue 4 level" --> C["Record: 05-138 issue 4<br/>at your DCC level"]
     B -- "Issue 3 profile only" --> D["Record: issue 4 as the target<br/>plus an issue 3 mapping column"]

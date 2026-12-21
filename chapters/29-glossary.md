@@ -29,6 +29,7 @@ Ten terms carry most of the weight in a security section of a defence tender. Le
 
 ```mermaid
 flowchart LR
+    accDescr: How the terms connect. A contract's DEFCONs include DEFCON 658 and DEFCON 660. DEFCON 658 leads to a Risk Assessment, which gives a RAR and a Cyber Risk Profile of Level 0 to 3. That calls for a DCC certificate at that level or higher, issued by a Certification Body licensed by IASME, or, if not yet held, a Cyber Improvement Plan. DEFCON 660 leads to the Security Aspects Letter, which governs handling of the classified material.
     C["Contract<br/>(DEFCONs)"] --> D658["DEFCON 658"]
     C --> D660["DEFCON 660"]
     D658 --> RA["Risk Assessment<br/>gives a RAR"]

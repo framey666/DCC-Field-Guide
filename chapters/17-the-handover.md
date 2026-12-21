@@ -45,6 +45,7 @@ Six kinds of commitment come out of a won bid. Most handovers catch the first tw
 
 ```mermaid
 flowchart LR
+    accDescr: Handover after contract signature, left to right: extract every security commitment, map each to a control, owner and evidence, check for conflicts with other contracts and certification rules, hold a handover meeting with bid, security, delivery and commercial, keep a live commitment register in security, produce evidence as business as usual, and report it to the customer and use it at renewal.
     A["Contract signed"] --> B["Extract every security<br/>commitment, all six kinds"]
     B --> C["Map each to a control,<br/>owner and evidence"]
     C --> D["Check for conflicts<br/>with other contracts and<br/>with certification rules"]

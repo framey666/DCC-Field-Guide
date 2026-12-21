@@ -32,6 +32,7 @@ Now imagine you told the planning committee, to get permission through, that the
 
 ```mermaid
 flowchart TD
+    accDescr: The order of precedence, top to bottom: 1, the contract and DEFCONs (DEFCON 658 brings in Def Stan 05-138); 2, the Security Aspects Letter; 3, the Risk Assessment and Def Stan 05-138, which set the level; 4, the statement of work and work orders; 5, your own policies. Your tender response is often incorporated as a schedule, which gives it contract weight.
     C["1. Contract and DEFCONs<br/>DEFCON 658 brings in Def Stan 05-138.<br/>The order of precedence clause decides conflicts"]
     S["2. Security Aspects Letter<br/>What is sensitive, and at what classification"]
     R["3. Risk Assessment and Def Stan 05-138<br/>Sets the level, and so the DCC certificate needed"]
