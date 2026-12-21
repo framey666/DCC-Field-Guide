@@ -470,6 +470,177 @@
 }
 
 /* ------------------------------------------------------------------ */
+/* Chapter titles (spans added by hooks/chapter_titles.py)             */
+/* ------------------------------------------------------------------ */
+
+/* Hidden from sight, still read aloud and copied. */
+.dcc-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.md-typeset h1.dcc-title {
+  margin-bottom: 1.1em;
+}
+.md-typeset .dcc-title-label {
+  display: block;
+  margin-bottom: 0.55rem;
+  font-family: var(--md-text-font-family);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+.md-typeset .dcc-title-main {
+  display: block;
+}
+.md-typeset .dcc-title-sub {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.62em;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--md-default-fg-color--light);
+}
+/* Short rule under the title block, like a chapter opener. */
+.md-typeset h1.dcc-title::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 1.1rem;
+  background: var(--md-accent-fg-color);
+  border-radius: 2px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Home page (chapters/index.md)                                       */
+/* ------------------------------------------------------------------ */
+
+.md-typeset h1#dcc-field-guide {
+  font-size: 2.4rem;
+  letter-spacing: -0.005em;
+  margin-bottom: 0.6em;
+}
+.md-typeset h1#dcc-field-guide::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 1rem;
+  background: var(--md-accent-fg-color);
+  border-radius: 2px;
+}
+
+/* "Start here": one card per reader situation. */
+.md-typeset .dcc-routes > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.2em 0 0;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .dcc-routes > ul > li {
+  margin: 0;
+  padding: 0.85rem 1rem 0.9rem;
+  background: var(--dcc-surface);
+  border: 1px solid var(--dcc-rule);
+  border-top: 3px solid var(--dcc-teal-edge);
+  border-radius: var(--dcc-radius);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.md-typeset .dcc-routes > ul > li:hover,
+.md-typeset .dcc-routes > ul > li:focus-within {
+  border-color: var(--dcc-teal-edge);
+  box-shadow: 0 2px 10px #0000000f;
+}
+.md-typeset .dcc-routes > ul > li > * {
+  margin: 0;
+}
+.md-typeset .dcc-routes > ul > li > p:first-child {
+  margin-bottom: 0.35rem;
+  font-family: var(--dcc-serif);
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.md-typeset .dcc-routes > ul > li > p:first-child strong {
+  font-weight: 700;
+}
+
+/* "The parts": big serif numerals down the margin. */
+.md-typeset .dcc-parts > ol {
+  counter-reset: dcc-part;
+  list-style: none;
+  margin: 1em 0 0;
+  padding: 0;
+}
+.md-typeset .dcc-parts > ol > li {
+  counter-increment: dcc-part;
+  position: relative;
+  margin: 0;
+  padding: 0.85rem 0 0.85rem 3.2rem;
+  border-top: 1px solid var(--dcc-rule);
+}
+.md-typeset .dcc-parts > ol > li:last-child {
+  border-bottom: 1px solid var(--dcc-rule);
+}
+.md-typeset .dcc-parts > ol > li::before {
+  content: counter(dcc-part);
+  position: absolute;
+  left: 0.2rem;
+  top: 0.55rem;
+  font-family: var(--dcc-serif);
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--md-accent-fg-color);
+}
+.md-typeset .dcc-parts > ol > li strong a {
+  font-family: var(--dcc-serif);
+  font-size: 1.05em;
+}
+
+/* ------------------------------------------------------------------ */
+/* Small things                                                        */
+/* ------------------------------------------------------------------ */
+
+::selection {
+  background: color-mix(in srgb, var(--md-accent-fg-color) 28%, transparent);
+}
+
+/* Bold-led numbered steps ("1. **Do the thing.** Then...") get a little air. */
+.md-typeset ol > li + li,
+.md-typeset ul > li + li {
+  margin-top: 0.35em;
+}
+
+/* Previous / next at the foot of each page. */
+.md-footer__inner {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+.md-footer__link:hover .md-footer__title,
+.md-footer__link:focus .md-footer__title {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.md-footer-meta {
+  font-size: 0.66rem;
+}
+
+/* ------------------------------------------------------------------ */
 /* Motion and print                                                    */
 /* ------------------------------------------------------------------ */
 
@@ -494,4 +665,11 @@
     border: 0;
     padding: 0;
   }
+}
+
+/* The title's own permalink adds an empty line under the subtitle; a
+   chapter title is linked by its page address anyway. */
+.md-typeset h1.dcc-title .headerlink,
+.md-typeset h1#dcc-field-guide .headerlink {
+  display: none;
 }
