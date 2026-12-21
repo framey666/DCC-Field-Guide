@@ -3,3 +3,21 @@
 {% block announce %}
 Unofficial. Not MOD or IASME endorsed. All examples are notional.
 {% endblock %}
+
+{#- Link previews (LinkedIn, Teams, Slack and the rest): one card for the
+    whole site, drawn for it in assets/art/. No tracking, no outside calls. -#}
+{% block extrahead %}
+  {%- set card_title = config.site_name if page.is_homepage else (page.title | striptags) ~ " | " ~ config.site_name %}
+  {%- set card_text = page.meta.description if page.meta and page.meta.description else config.site_description %}
+  <meta property="og:type" content="{{ 'website' if page.is_homepage else 'article' }}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ card_title }}">
+  <meta property="og:description" content="{{ card_text }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta property="og:image" content="{{ config.site_url }}assets/art/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DCC Field Guide: getting and keeping Defence Cyber Certification, from the supplier side. Unofficial. A line drawing of a path climbing a hill to a flag.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="{{ 'assets/art/apple-touch-icon.png' | url }}">
+{% endblock %}

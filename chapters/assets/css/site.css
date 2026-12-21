@@ -55,6 +55,12 @@
   --dcc-myth-edge: #a23b2c;
   --dcc-myth-ink: #8a2e21;
   --dcc-diagram-bg: #ffffff;
+
+  /* Line drawings (assets/art/): ink, one ochre accent, a sage wash. */
+  --dcc-art-ink: #1d4a37;
+  --dcc-art-accent: #b7651c;
+  --dcc-art-wash: #e3eedf;
+  --dcc-art-paper: #fafaf5;
 }
 
 /* Dark ("woodland at night"): green-black, not grey. */
@@ -91,6 +97,11 @@
   --dcc-myth-edge: #d9776a;
   --dcc-myth-ink: #f1a79c;
   --dcc-diagram-bg: #ffffff;               /* matches the drawing */
+
+  --dcc-art-ink: #9fd2b2;
+  --dcc-art-accent: #e59a4c;
+  --dcc-art-wash: #1d3026;
+  --dcc-art-paper: #121a15;
 }
 
 /* ------------------------------------------------------------------ */
@@ -610,6 +621,64 @@
 .md-typeset .dcc-parts > ol > li strong a {
   font-family: var(--dcc-serif);
   font-size: 1.05em;
+}
+
+/* ------------------------------------------------------------------ */
+/* Line drawings                                                       */
+/* ------------------------------------------------------------------ */
+
+/* hooks/artwork.py inlines each drawing, so it picks up the colours above. */
+.md-typeset .dcc-art {
+  display: block;
+}
+.md-typeset .dcc-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The cover, above the home page title. */
+.md-typeset .dcc-hero {
+  margin: 0.4rem 0 1.2rem;
+}
+
+/* Part opener: the Part's drawing and name, above its first chapter. */
+.md-typeset .dcc-part-opener {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.4rem 0 1.6rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--dcc-rule);
+}
+.md-typeset .dcc-part-opener .dcc-art {
+  flex: 0 0 8.5rem;
+}
+.md-typeset .dcc-part-name {
+  margin: 0;
+  font-family: var(--dcc-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--md-default-fg-color);
+}
+.md-typeset .dcc-part-number {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-family: var(--md-text-font-family);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+@media screen and (max-width: 30em) {
+  .md-typeset .dcc-part-opener .dcc-art {
+    flex-basis: 6rem;
+  }
+  .md-typeset .dcc-part-name {
+    font-size: 1.1rem;
+  }
 }
 
 /* ------------------------------------------------------------------ */

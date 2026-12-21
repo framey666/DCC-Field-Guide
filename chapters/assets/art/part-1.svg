@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="dcc-art-svg">
+  <!-- DCC Field Guide, Part 1 (Theory): an open book with a compass on it. Hand-drawn line art, CC BY 4.0.
+       Colours come from the site's CSS (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--dcc-art-accent,#b7651c);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--dcc-art-wash,#e3eedf)}
+    .art-pf{fill:var(--dcc-art-paper,#fafaf5)}
+    .art-af{fill:var(--dcc-art-accent,#b7651c)}
+    .art-if{fill:var(--dcc-art-ink,#1d4a37)}
+    .art-tx{fill:var(--dcc-art-ink,#1d4a37);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+
+  <circle class="art-wf" cx="120" cy="84" r="68"/>
+  <path class="art-pf" d="M120 130 C95 120 60 118 28 124 L28 128 C60 122 95 124 120 136 C145 124 180 122 212 128 L212 124 C180 118 145 120 120 130 Z"/>
+  <path class="art-ln" d="M120 130 C95 120 60 118 28 124 L28 128 C60 122 95 124 120 136 C145 124 180 122 212 128 L212 124 C180 118 145 120 120 130 Z"/>
+  <path class="art-pf" d="M120 130 C95 120 60 118 28 124 L28 48 C60 42 95 44 120 54 Z"/>
+  <path class="art-ln" d="M120 130 C95 120 60 118 28 124 L28 48 C60 42 95 44 120 54 Z"/>
+  <path class="art-pf" d="M120 130 C145 120 180 118 212 124 L212 48 C180 42 145 44 120 54 Z"/>
+  <path class="art-ln" d="M120 130 C145 120 180 118 212 124 L212 48 C180 42 145 44 120 54 Z"/>
+  <path class="art-fn" d="M40 64 Q74 58 108 66 M40 77 Q74 71 108 79 M40 90 Q74 84 108 92 M40 103 Q64 98 90 102 M132 66 Q150 61 160 61"/>
+  <circle class="art-pf" cx="168" cy="92" r="27"/>
+  <circle class="art-ln" cx="168" cy="92" r="27"/>
+  <path class="art-fn" style="opacity:.8" d="M168 69 v5 M168 110 v5 M145 92 h5 M186 92 h5"/>
+  <path class="art-af" d="M180 70 L172.4 94.4 L163.6 89.6 Z"/>
+  <path class="art-pf" d="M156 114 L172.4 94.4 L163.6 89.6 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M156 114 L172.4 94.4 L163.6 89.6 Z" style="stroke-width:2"/>
+  <circle class="art-if" cx="168" cy="92" r="3"/>
+</svg>

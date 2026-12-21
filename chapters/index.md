@@ -1,5 +1,7 @@
 > **Unofficial. Not MOD or IASME endorsed.** All examples are notional.
 
+![Line drawing of a footpath climbing out of a Welsh valley, past a small factory and two sheep, over a dry-stone wall and up a long hill to a flag at a cliff edge. Waymarks along the path are numbered 0 to 3.](assets/art/cover.svg){ .dcc-hero }
+
 # DCC Field Guide
 
 A supplier-side field guide to getting and keeping Defence Cyber Certification (DCC). For the security lead who has been told the next contract needs a certificate, and for the bid manager who has to promise one.
