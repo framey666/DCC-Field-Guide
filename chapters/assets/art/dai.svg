@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" class="dcc-art-svg">
+  <!-- DCC Field Guide, spot drawing: Dai, the Windows XP CNC machine, with a cobweb, a USB stick on top and a note on his screen. Notional, like everything at Aces High.
+       Hand-drawn line art, CC BY 4.0. Colours come from the site's CSS
+       (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--dcc-art-accent,#b7651c);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--dcc-art-wash,#e3eedf)}
+    .art-pf{fill:var(--dcc-art-paper,#fafaf5)}
+    .art-af{fill:var(--dcc-art-accent,#b7651c)}
+    .art-if{fill:var(--dcc-art-ink,#1d4a37)}
+    .art-tx{fill:var(--dcc-art-ink,#1d4a37);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+  <ellipse class="art-wf" cx="166" cy="204" rx="140" ry="6"/>
+  <path class="art-ln" d="M18 204 H304"/>
+  <path class="art-pf" d="M36 186 H214 V202 H36 Z"/>
+  <path class="art-ln" d="M36 186 H214 V202 H36 Z"/>
+  <path class="art-pf" d="M46 40 H204 A6 6 0 0 1 210 46 V186 H40 V46 A6 6 0 0 1 46 40 Z"/>
+  <path class="art-ln" d="M46 40 H204 A6 6 0 0 1 210 46 V186 H40 V46 A6 6 0 0 1 46 40 Z"/>
+  <path class="art-wf" d="M41 46 A5 5 0 0 1 46 41 H204 A5 5 0 0 1 209 46 V58 H41 Z"/>
+  <path class="art-ln" d="M40 58 H210"/>
+  <path class="art-fn" d="M40 70 Q52 64 60 58 M40 62 Q46 60 49 58 M40 58 L58 76 M40 66 Q50 72 54 72"/>
+  <rect class="art-wf" x="62" y="72" width="104" height="82" rx="4"/>
+  <rect class="art-ln" x="62" y="72" width="104" height="82" rx="4"/>
+  <path class="art-pf" d="M105 74 H125 V106 H105 Z"/>
+  <path class="art-ln" d="M105 74 H125 V106 H105 Z"/>
+  <path class="art-ln" d="M115 106 V120"/>
+  <path class="art-ac" style="stroke-width:3" d="M100 126 h14 a5 5 0 0 1 10 0 h8 v8 h-32 Z"/>
+  <rect class="art-ln" x="76" y="134" width="76" height="9" rx="1"/>
+  <path class="art-ln" style="stroke-width:5" d="M184 88 V132"/>
+  <path class="art-fn" d="M150 176 h44 M150 170 h44 M150 164 h44"/>
+  <rect class="art-pf" x="56" y="164" width="44" height="14" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="56" y="164" width="44" height="14" rx="2"/>
+  <text class="art-tx" style="font-size:10px;letter-spacing:2px" x="79" y="175">DAI</text>
+  <path class="art-pf" d="M160 31 h22 v9 h-22 Z" style="stroke-width:1.8"/>
+  <path class="art-ln" d="M160 31 h22 v9 h-22 Z" style="stroke-width:1.8"/>
+  <path class="art-pf" d="M182 33 h6 v5 h-6 Z" style="stroke-width:1.5"/>
+  <path class="art-ln" d="M182 33 h6 v5 h-6 Z" style="stroke-width:1.5"/>
+  <path class="art-ln" d="M210 112 H256 V100"/>
+  <path class="art-pf" d="M238 92 L246 100 H266 L274 92 Z"/>
+  <path class="art-ln" d="M238 92 L246 100 H266 L274 92 Z"/>
+  <path class="art-pf" d="M234 22 H296 A6 6 0 0 1 302 28 V86 A6 6 0 0 1 296 92 H234 A6 6 0 0 1 228 86 V28 A6 6 0 0 1 234 22 Z"/>
+  <path class="art-ln" d="M234 22 H296 A6 6 0 0 1 302 28 V86 A6 6 0 0 1 296 92 H234 A6 6 0 0 1 228 86 V28 A6 6 0 0 1 234 22 Z"/>
+  <rect class="art-wf" x="238" y="31" width="54" height="50" rx="5"/>
+  <rect class="art-ln" style="stroke-width:1.8" x="238" y="31" width="54" height="50" rx="5"/>
+  <path class="art-fn" style="opacity:.8" d="M246 40 h30 v22 h-30 Z M246 45 h30 M250 52 h16 M250 57 h10"/>
+  <path class="art-pf" d="M226 116 H300 V130 H226 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M226 116 H300 V130 H226 Z" style="stroke-width:2"/>
+  <path class="art-fn" d="M232 121 h62 M232 125 h62"/>
+  <g transform="rotate(9 288 20)">
+  <rect class="art-pf" x="268" y="5" width="42" height="28" rx="1"/>
+  <rect class="art-ac" style="stroke-width:2" x="268" y="5" width="42" height="30" rx="1"/>
+  <text class="art-tx" style="font-size:7px;fill:var(--dcc-art-accent,#b7651c)" x="289" y="18">DO NOT</text>
+  <text class="art-tx" style="font-size:7px;fill:var(--dcc-art-accent,#b7651c)" x="289" y="28">REBOOT</text>
+  </g>
+</svg>

@@ -151,6 +151,8 @@ DCC certifies against one standard: Def Stan 05-138 issue 4. That is the framewo
 
 > **Notional example.** Aces High Precision, its contracts, its customers and its horse are entirely fictional. Any resemblance to a real Welsh engineering firm would be a coincidence of the most remarkable kind.
 
+![Line drawing of the Mk 2 Mechanical Pony: a panelled robot horse with a saddle and a "Mk 2" plate, its fetlock joints picked out in orange.](assets/art/pony.svg){ .dcc-spot }
+
 Aces High Precision is a tier-two engineering firm in south Wales, about 80 staff, machining parts for drone and armoured vehicle makers. Its best-known line is a set of titanium fetlock joints for the Army's Mk 2 Mechanical Pony, a carbon-fibre cavalry horse.
 
 Its operations manager, Bethan, starts step 1. She finds six live contracts with DEFCON 658, four SAQs (two contracts sit under one prime who sends its own questionnaire instead), and one email from a prime asking whether Aces High "has DCC yet, and if not, why not".
