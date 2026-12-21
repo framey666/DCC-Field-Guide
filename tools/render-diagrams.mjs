@@ -26,25 +26,25 @@ const OUT = path.join(DOCS, "assets", "diagrams");
 
 // Plain SVG text labels (not HTML inside the SVG), so the pictures display
 // the same as an <img>, in any browser, and in print.
-// Colours match the site palette (chapters/assets/css/site.css): ink-teal
-// borders and lines on pale tinted boxes, dark text. The picture keeps a
+// Colours match the site palette (chapters/assets/css/site.css): forest-green
+// borders and lines on pale sage boxes, dark text. The picture keeps a
 // white background so it reads the same in light and dark mode.
 const mermaidConfig = {
   theme: "base",
   themeVariables: {
     background: "#ffffff",
-    primaryColor: "#eef4f5",
-    primaryBorderColor: "#2f6473",
-    primaryTextColor: "#1b2328",
+    primaryColor: "#eaf3ec",
+    primaryBorderColor: "#2c7a52",
+    primaryTextColor: "#18241e",
     secondaryColor: "#fbf3e8",
     secondaryBorderColor: "#9a5a18",
-    tertiaryColor: "#f6f5f2",
-    tertiaryBorderColor: "#8a9499",
-    lineColor: "#4f6168",
-    textColor: "#1b2328",
+    tertiaryColor: "#f4f6f0",
+    tertiaryBorderColor: "#8a998f",
+    lineColor: "#3f5a4b",
+    textColor: "#18241e",
     edgeLabelBackground: "#ffffff",
-    clusterBkg: "#f6f5f2",
-    clusterBorder: "#b9c3c7",
+    clusterBkg: "#f2f6ef",
+    clusterBorder: "#b8cbbd",
     fontSize: "15px",
   },
   securityLevel: "strict",
@@ -54,7 +54,7 @@ const mermaidConfig = {
 
 // Bump when mermaidConfig changes, so every picture is drawn again.
 // Must match DRAWING_STYLE in hooks/static_diagrams.py.
-const DRAWING_STYLE = "style-2";
+const DRAWING_STYLE = "style-3";
 
 // Must match fingerprint() in hooks/static_diagrams.py.
 export function fingerprint(source) {

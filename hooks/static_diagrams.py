@@ -23,7 +23,7 @@ FENCE = re.compile(r"^```mermaid[ \t]*\n(.*?)\n```[ \t]*$", re.MULTILINE | re.DO
 
 
 # Bump when the drawing colours change. Must match render-diagrams.mjs.
-DRAWING_STYLE = "style-2"
+DRAWING_STYLE = "style-3"
 
 
 def fingerprint(source):
