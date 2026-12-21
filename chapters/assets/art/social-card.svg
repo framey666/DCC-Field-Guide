@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- DCC Field Guide social preview card (rendered to social-card.png). CC BY 4.0. -->
+  <rect width="1200" height="630" fill="#1d4a37"/>
+  <svg x="0" y="200" width="1200" height="420" viewBox="0 0 1200 420"
+       style="--dcc-art-ink:#d4eadb;--dcc-art-accent:#f0ae62;--dcc-art-wash:#2a6149;--dcc-art-paper:#1d4a37">
+  <style>
+    .art-ln{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--dcc-art-accent,#b7651c);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--dcc-art-wash,#e3eedf)}
+    .art-pf{fill:var(--dcc-art-paper,#fafaf5)}
+    .art-af{fill:var(--dcc-art-accent,#b7651c)}
+    .art-if{fill:var(--dcc-art-ink,#1d4a37)}
+    .art-tx{fill:var(--dcc-art-ink,#1d4a37);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+
+  <!-- Sun and two birds -->
+  <circle class="art-wf" cx="930" cy="100" r="40"/>
+  <circle class="art-ac" cx="930" cy="100" r="40"/>
+  <path class="art-fn" d="M800 92 q7 -7 14 0 q7 -7 14 0 M842 70 q5 -5 10 0 q5 -5 10 0"/>
+
+  <!-- Far ridge -->
+  <path class="art-fn" d="M0 232 C120 205 230 222 340 200 C450 178 540 200 650 182 C760 164 860 188 960 170 C1060 152 1130 168 1200 160"/>
+
+  <!-- Left hill and the factory in the valley -->
+  <path class="art-ln" d="M0 330 C90 300 180 300 260 318 C330 334 380 346 470 352"/>
+  <path class="art-fn" d="M206 240 q-8 -10 2 -18 q10 -8 2 -18 q-6 -8 4 -14"/>
+  <g>
+    <path class="art-pf" d="M108 306 V268 L128 250 V268 L148 250 V268 L168 250 V268 L188 250 V268 L215 268 V306 Z"/>
+    <path class="art-ln" d="M108 306 V268 L128 250 V268 L148 250 V268 L168 250 V268 L188 250 V268 L215 268 V306"/>
+    <path class="art-pf" d="M200 268 V240 H210 V268 Z"/>
+    <path class="art-ln" d="M200 268 V240 H210 V268"/>
+    <path class="art-fn" d="M118 280 h12 M138 280 h12 M158 280 h12 M118 292 h12 M138 292 h12 M158 292 h12" style="opacity:.8"/>
+    <path class="art-ln" d="M184 306 V286 H198 V306"/>
+  </g>
+
+  <!-- The main hill, ending in a cliff -->
+  <path class="art-wf" d="M380 404 C470 372 560 330 640 292 C720 254 800 214 880 180 C930 160 960 150 1000 148 L1070 146 L1078 176 L1068 204 L1086 238 L1080 270 L1098 306 L1092 340 L1110 404 Z"/>
+  <path class="art-ln" d="M380 404 C470 372 560 330 640 292 C720 254 800 214 880 180 C930 160 960 150 1000 148 L1070 146 L1078 176 L1068 204 L1086 238 L1080 270 L1098 306 L1092 340 L1110 404"/>
+  <path class="art-fn" d="M1110 404 C1140 384 1170 376 1200 374"/>
+  <!-- Contours -->
+  <path class="art-fn" d="M560 384 C630 352 700 320 780 286 C850 256 910 228 980 212 C1020 204 1050 206 1074 212"/>
+  <path class="art-fn" d="M720 398 C790 368 860 338 930 314 C990 294 1040 284 1084 282"/>
+  <path class="art-fn" d="M880 404 C940 384 1000 366 1060 356 C1075 354 1088 354 1096 356"/>
+
+  <!-- Ground in front -->
+  <path class="art-ln" d="M0 404 C140 398 260 402 380 404"/>
+  <path class="art-fn" d="M60 398 l-3 -8 M66 398 l1 -9 M72 398 l4 -7 M330 400 l-3 -8 M336 400 l1 -9 M342 400 l4 -7"/>
+
+  <!-- The wall before 2: a dry-stone wall across the hill -->
+  <g transform="translate(532 352) rotate(15.31)">
+    <rect class="art-pf" x="1.5" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="1.5" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="9.9" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="9.9" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="18.3" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="18.3" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="26.7" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="26.7" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="35.1" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="35.1" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="43.5" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="43.5" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="51.9" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="51.9" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="60.3" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="60.3" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="68.7" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="68.7" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="77.1" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="77.1" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="85.5" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="85.5" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="93.9" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="93.9" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="102.3" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="102.3" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="110.7" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="110.7" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="119.1" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="119.1" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="127.5" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="127.5" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="135.9" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="135.9" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="144.3" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="144.3" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="152.7" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="152.7" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="161.1" y="-9.0" width="5.5" height="9.0" rx="2"/><rect class="art-ln" style="stroke-width:1.8" x="161.1" y="-9.0" width="5.5" height="9.0" rx="2"/>
+    <rect class="art-pf" x="0.7" y="0.7" width="17.8" height="8.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="0.7" y="0.7" width="17.8" height="8.6" rx="3.5"/>
+    <rect class="art-pf" x="19.9" y="0.7" width="16.1" height="8.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="19.9" y="0.7" width="16.1" height="8.6" rx="3.5"/>
+    <rect class="art-pf" x="37.4" y="0.7" width="21.1" height="8.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="37.4" y="0.7" width="21.1" height="8.6" rx="3.5"/>
+    <rect class="art-pf" x="60.0" y="0.7" width="15.3" height="8.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="60.0" y="0.7" width="15.3" height="8.6" rx="3.5"/>
+    <rect class="art-pf" x="76.7" y="0.7" width="20.0" height="8.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="76.7" y="0.7" width="20.0" height="8.6" rx="3.5"/>
+    <rect class="art-pf" x="98.0" y="0.7" width="18.3" height="8.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="98.0" y="0.7" width="18.3" height="8.6" rx="3.5"/>
+    <rect class="art-pf" x="117.7" y="0.7" width="15.2" height="8.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="117.7" y="0.7" width="15.2" height="8.6" rx="3.5"/>
+    <rect class="art-pf" x="134.3" y="0.7" width="19.7" height="8.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="134.3" y="0.7" width="19.7" height="8.6" rx="3.5"/>
+    <rect class="art-pf" x="155.4" y="0.7" width="18.1" height="8.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="155.4" y="0.7" width="18.1" height="8.6" rx="3.5"/>
+    <rect class="art-pf" x="0.7" y="10.7" width="8.6" height="11.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="0.7" y="10.7" width="8.6" height="11.6" rx="3.5"/>
+    <rect class="art-pf" x="10.7" y="10.7" width="18.9" height="11.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="10.7" y="10.7" width="18.9" height="11.6" rx="3.5"/>
+    <rect class="art-pf" x="31.0" y="10.7" width="15.3" height="11.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="31.0" y="10.7" width="15.3" height="11.6" rx="3.5"/>
+    <rect class="art-pf" x="47.7" y="10.7" width="15.5" height="11.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="47.7" y="10.7" width="15.5" height="11.6" rx="3.5"/>
+    <rect class="art-pf" x="64.6" y="10.7" width="18.8" height="11.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="64.6" y="10.7" width="18.8" height="11.6" rx="3.5"/>
+    <rect class="art-pf" x="84.9" y="10.7" width="22.9" height="11.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="84.9" y="10.7" width="22.9" height="11.6" rx="3.5"/>
+    <rect class="art-pf" x="109.2" y="10.7" width="15.8" height="11.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="109.2" y="10.7" width="15.8" height="11.6" rx="3.5"/>
+    <rect class="art-pf" x="126.4" y="10.7" width="16.8" height="11.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="126.4" y="10.7" width="16.8" height="11.6" rx="3.5"/>
+    <rect class="art-pf" x="144.6" y="10.7" width="28.9" height="11.6" rx="3.5"/><rect class="art-ln" style="stroke-width:1.8" x="144.6" y="10.7" width="28.9" height="11.6" rx="3.5"/>
+  </g>
+
+  <!-- The path -->
+  <path class="art-ac" stroke-dasharray="2 9" d="M20 414 C90 404 140 392 190 388 C260 384 330 392 400 388 C470 384 530 370 584 354 C640 338 680 316 730 300 C790 278 850 246 900 224 C950 202 990 176 1030 150"/>
+
+  <!-- Sheep -->
+  <g>
+    <path class="art-pf" d="M280 376 c-2 -8 6 -12 11 -9 c3 -6 13 -6 16 0 c6 -3 13 2 11 9 c4 4 0 11 -6 10 c-3 5 -12 5 -15 0 c-6 3 -15 -2 -12 -8 c-5 -1 -7 -1 -5 -2 z"/>
+    <path class="art-ln" style="stroke-width:2" d="M280 376 c-2 -8 6 -12 11 -9 c3 -6 13 -6 16 0 c6 -3 13 2 11 9 c4 4 0 11 -6 10 c-3 5 -12 5 -15 0 c-6 3 -15 -2 -12 -8 c-5 -1 -7 -1 -5 -2 z M287 386 v9 M296 387 v9 M306 387 v9 M313 386 v9"/>
+    <ellipse class="art-if" cx="275" cy="374" rx="6" ry="4.5"/>
+    <path class="art-pf" d="M342 382 c-1 -6 5 -9 9 -7 c3 -5 10 -5 12 0 c5 -2 10 2 8 7 c3 3 0 8 -5 8 c-2 4 -9 4 -11 0 c-5 2 -11 -2 -9 -6 z"/>
+    <path class="art-ln" style="stroke-width:2" d="M342 382 c-1 -6 5 -9 9 -7 c3 -5 10 -5 12 0 c5 -2 10 2 8 7 c3 3 0 8 -5 8 c-2 4 -9 4 -11 0 c-5 2 -11 -2 -9 -6 z M349 390 v7 M356 391 v7 M364 391 v7"/>
+    <ellipse class="art-if" cx="377" cy="380" rx="5" ry="4"/>
+  </g>
+
+  <!-- Waymarks 0 to 3 -->
+  <g>
+    <path class="art-ln" d="M190 388 v-28"/>
+    <rect class="art-pf" x="179" y="342" width="22" height="19" rx="2"/>
+    <rect class="art-ln" x="179" y="342" width="22" height="19" rx="2"/>
+    <text class="art-tx" x="190" y="356">0</text>
+
+    <path class="art-ln" d="M420 386 v-28"/>
+    <rect class="art-pf" x="409" y="340" width="22" height="19" rx="2"/>
+    <rect class="art-ln" x="409" y="340" width="22" height="19" rx="2"/>
+    <text class="art-tx" x="420" y="354">1</text>
+
+    <path class="art-ln" d="M700 312 v-28"/>
+    <rect class="art-pf" x="689" y="266" width="22" height="19" rx="2"/>
+    <rect class="art-ln" x="689" y="266" width="22" height="19" rx="2"/>
+    <text class="art-tx" x="700" y="280">2</text>
+
+    <path class="art-ln" d="M1012 148 v-28"/>
+    <rect class="art-pf" x="1001" y="102" width="22" height="19" rx="2"/>
+    <rect class="art-ln" x="1001" y="102" width="22" height="19" rx="2"/>
+    <text class="art-tx" x="1012" y="116">3</text>
+  </g>
+
+  <!-- Flag at the cliff edge -->
+  <path class="art-ln" d="M1060 146 V86"/>
+  <path class="art-af" d="M1061 87 L1092 97 L1061 107 Z"/>
+</svg>
+  <rect x="0" y="618" width="1200" height="12" fill="#b7651c"/>
+  <g font-family="Charter, 'Bitstream Charter', Georgia, serif" fill="#ffffff">
+    <text x="72" y="128" font-size="76" font-weight="700">DCC Field Guide</text>
+    <text x="74" y="184" font-size="30" font-style="italic" fill="#d4eadb">Getting and keeping Defence Cyber Certification, from the supplier side</text>
+    <text x="74" y="238" font-size="20" fill="#f0ae62" font-family="system-ui, 'DejaVu Sans', sans-serif" letter-spacing="1">UNOFFICIAL. NOT MOD OR IASME ENDORSED.</text>
+  </g>
+</svg>

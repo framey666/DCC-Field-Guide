@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="dcc-art-svg">
+  <!-- DCC Field Guide, Part 3 (For bid managers): a balance where a stack of evidence outweighs a pile of coins. Hand-drawn line art, CC BY 4.0.
+       Colours come from the site's CSS (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--dcc-art-accent,#b7651c);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--dcc-art-wash,#e3eedf)}
+    .art-pf{fill:var(--dcc-art-paper,#fafaf5)}
+    .art-af{fill:var(--dcc-art-accent,#b7651c)}
+    .art-if{fill:var(--dcc-art-ink,#1d4a37)}
+    .art-tx{fill:var(--dcc-art-ink,#1d4a37);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+
+  <circle class="art-wf" cx="120" cy="84" r="68"/>
+  <path class="art-ln" d="M120 46 V136 M96 144 H144"/>
+  <path class="art-pf" d="M100 144 L108 134 H132 L140 144 Z"/>
+  <path class="art-ln" d="M100 144 L108 134 H132 L140 144 Z"/>
+  <path class="art-ln" style="stroke-width:3" d="M58 58 L182 30"/>
+  <path class="art-fn" style="opacity:.8" d="M58 58 L38 100 M58 58 L78 100 M182 30 L162 72 M182 30 L202 72"/>
+  <path class="art-pf" d="M46 82 h26 v10 h-26 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M46 82 h26 v10 h-26 Z" style="stroke-width:2"/>
+  <path class="art-pf" d="M43 74 h26 v10 h-26 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M43 74 h26 v10 h-26 Z" style="stroke-width:2"/>
+  <path class="art-pf" d="M47 66 h26 v10 h-26 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M47 66 h26 v10 h-26 Z" style="stroke-width:2"/>
+  <path class="art-fn" d="M51 70 h14 M51 72.5 h9"/>
+  <path class="art-pf" d="M34 100 Q58 116 82 100 Z"/>
+  <path class="art-ln" d="M34 100 Q58 116 82 100 Z"/>
+  <ellipse class="art-af" cx="174" cy="68" rx="8" ry="3"/>
+  <ellipse class="art-af" cx="188" cy="68" rx="8" ry="3"/>
+  <ellipse class="art-af" cx="181" cy="63.5" rx="8" ry="3"/>
+  <path class="art-pf" d="M158 72 Q182 88 206 72 Z"/>
+  <path class="art-ln" d="M158 72 Q182 88 206 72 Z"/>
+  <circle class="art-if" cx="120" cy="44" r="5"/>
+</svg>

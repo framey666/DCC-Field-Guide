@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="dcc-art-svg">
+  <!-- DCC Field Guide, Part 4 (Frameworks, author's view): one solid sheet, the framework of record, over two dashed sheets mapped to it. Hand-drawn line art, CC BY 4.0.
+       Colours come from the site's CSS (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--dcc-art-ink,#1d4a37);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--dcc-art-accent,#b7651c);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--dcc-art-wash,#e3eedf)}
+    .art-pf{fill:var(--dcc-art-paper,#fafaf5)}
+    .art-af{fill:var(--dcc-art-accent,#b7651c)}
+    .art-if{fill:var(--dcc-art-ink,#1d4a37)}
+    .art-tx{fill:var(--dcc-art-ink,#1d4a37);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+
+  <circle class="art-wf" cx="120" cy="84" r="68"/>
+  <path class="art-fn" stroke-dasharray="2 5" d="M46 70 V114 M194 70 V114 M120 100 V144"/>
+  <path class="art-wf" d="M120 84 L194 114 L120 144 L46 114 Z"/>
+  <path class="art-ln" stroke-dasharray="7 6" d="M120 84 L194 114 L120 144 L46 114 Z"/>
+  <path class="art-wf" d="M120 62 L194 92 L120 122 L46 92 Z"/>
+  <path class="art-ln" stroke-dasharray="7 6" d="M120 62 L194 92 L120 122 L46 92 Z"/>
+  <path class="art-pf" d="M120 40 L194 70 L120 100 L46 70 Z"/>
+  <path class="art-ln" d="M120 40 L194 70 L120 100 L46 70 Z"/>
+  <path class="art-fn" style="opacity:.8" d="M92 62 L138 81 M82 68 L128 87 M102 56 L148 75 M72 74 L104 87"/>
+  <path class="art-af" d="M160 86 L172 81 V104 L166 99 L160 108 Z"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- DCC Field Guide favicon: a compass on forest green. CC BY 4.0. -->
+  <rect width="64" height="64" rx="14" fill="#1d4a37"/>
+  <circle cx="32" cy="32" r="20" fill="none" stroke="#fafaf5" stroke-width="4"/>
+  <path d="M43 15 L35.5 34.5 L29.5 29.5 Z" fill="#e59a4c"/>
+  <path d="M21 49 L35.5 34.5 L29.5 29.5 Z" fill="#fafaf5"/>
+</svg>
