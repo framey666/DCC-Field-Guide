@@ -1,7 +1,7 @@
 /* DCC Field Guide: site styles.
  *
- * A practitioner's book, not a product page. Warm paper, ink-teal links, one
- * ochre accent for the things you should notice. System fonts only: the site
+ * A practitioner's book, not a product page. Field paper, forest-green
+ * header and links, one ochre accent for the things you should notice. System fonts only: the site
  * makes no outside calls. Every text colour below is checked at 4.5:1 or
  * better against the background it sits on, in light and dark mode.
  */
@@ -22,75 +22,75 @@
   --dcc-measure: 42rem;
 }
 
-/* Light ("paper") */
+/* Light ("field paper"): forest green leads, ochre is the one accent. */
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color: #1f3d48;          /* header: ink teal */
-  --md-primary-fg-color--light: #2f5966;
-  --md-primary-fg-color--dark: #16303a;
+  --md-primary-fg-color: #1d4a37;          /* header: forest green */
+  --md-primary-fg-color--light: #2a6149;
+  --md-primary-fg-color--dark: #143526;
   --md-primary-bg-color: #ffffff;
   --md-primary-bg-color--light: #ffffffb3;
-  --md-accent-fg-color: #a3520f;           /* ochre, 5.3:1 on paper */
+  --md-accent-fg-color: #a3520f;           /* ochre */
   --md-accent-fg-color--transparent: #a3520f1a;
 
-  --md-default-bg-color: #fbfaf7;          /* warm paper */
-  --md-default-fg-color: #1b2328;
-  --md-default-fg-color--light: #4a565c;   /* 7.3:1 */
-  --md-default-fg-color--lighter: #646e73; /* 5.0:1, small meta */
-  --md-default-fg-color--lightest: #1b232814;
-  --md-typeset-color: #1b2328;
-  --md-typeset-a-color: #1f6275;           /* 6.6:1 on paper */
-  --md-code-bg-color: #f1efe9;
-  --md-code-fg-color: #2a3236;
-  --md-footer-bg-color: #1f3d48;
-  --md-footer-bg-color--dark: #16303a;
+  --md-default-bg-color: #fafaf5;          /* paper with a hint of green */
+  --md-default-fg-color: #18241e;
+  --md-default-fg-color--light: #45544c;
+  --md-default-fg-color--lighter: #5d6b63; /* small meta */
+  --md-default-fg-color--lightest: #18241e14;
+  --md-typeset-color: #18241e;
+  --md-typeset-a-color: #1b6b47;           /* green links */
+  --md-code-bg-color: #edf2e9;
+  --md-code-fg-color: #24312a;
+  --md-footer-bg-color: #1d4a37;
+  --md-footer-bg-color--dark: #143526;
 
   --dcc-surface: #ffffff;
-  --dcc-tint: #f3f1eb;
-  --dcc-rule: #e2ded4;
-  --dcc-teal-tint: #ecf3f4;
-  --dcc-teal-edge: #2f6473;
-  --dcc-ochre-tint: #fbf3e8;
+  --dcc-tint: #eef3ea;                     /* sage */
+  --dcc-rule: #d8e1d3;
+  --dcc-green-tint: #e6f1e8;
+  --dcc-green-edge: #2c7a52;
+  --dcc-ochre-tint: #fbf3e6;
   --dcc-ochre-edge: #b7651c;
   --dcc-myth-tint: #f9eeec;
   --dcc-myth-edge: #a23b2c;
-  --dcc-myth-ink: #8a2e21;                 /* 7.4:1 on its tint */
+  --dcc-myth-ink: #8a2e21;
   --dcc-diagram-bg: #ffffff;
 }
 
-/* Dark ("slate", warmed slightly) */
+/* Dark ("woodland at night"): green-black, not grey. */
 [data-md-color-scheme="slate"] {
-  --md-hue: 200;
-  --md-primary-fg-color: #18272d;
-  --md-primary-fg-color--light: #22353c;
-  --md-primary-fg-color--dark: #101b20;
-  --md-primary-bg-color: #e8e6e1;
-  --md-primary-bg-color--light: #e8e6e1b3;
-  --md-accent-fg-color: #f0ae62;           /* 9.0:1 on bg */
+  --md-hue: 150;
+  --md-primary-fg-color: #173024;
+  --md-primary-fg-color--light: #1f3d2e;
+  --md-primary-fg-color--dark: #0e1f17;
+  --md-primary-bg-color: #e8ebe3;
+  --md-primary-bg-color--light: #e8ebe3b3;
+  --md-accent-fg-color: #f0ae62;
   --md-accent-fg-color--transparent: #f0ae621a;
 
-  --md-default-bg-color: #141b1f;
-  --md-default-fg-color: #e6e3dc;
-  --md-default-fg-color--light: #bfc4c4;   /* 10:1 on bg */
-  --md-default-fg-color--lighter: #98a1a3; /* 6.5:1 */
-  --md-default-fg-color--lightest: #e6e3dc17;
-  --md-typeset-color: #e6e3dc;
-  --md-typeset-a-color: #7cc6d8;           /* 9.1:1 */
-  --md-code-bg-color: #1d272c;
-  --md-code-fg-color: #e0ddd6;
-  --md-footer-bg-color: #101b20;
-  --md-footer-bg-color--dark: #0b1316;
+  --md-default-bg-color: #121a15;
+  --md-default-fg-color: #e5e8df;
+  --md-default-fg-color--light: #bcc6bd;
+  --md-default-fg-color--lighter: #98a69b;
+  --md-default-fg-color--lightest: #e5e8df17;
+  --md-typeset-color: #e5e8df;
+  --md-typeset-a-color: #7fd3a5;           /* mint links */
+  --md-code-bg-color: #1a2620;
+  --md-code-fg-color: #dfe4da;
+  --md-footer-bg-color: #0e1f17;
+  --md-footer-bg-color--dark: #09150f;
 
-  --dcc-surface: #1a2328;
-  --dcc-tint: #1d272c;
-  --dcc-rule: #2c393f;
-  --dcc-teal-tint: #18292f;
-  --dcc-teal-edge: #5fa9bb;
+  --dcc-surface: #172119;
+  --dcc-tint: #1b2820;
+  --dcc-rule: #2a3a30;
+  --dcc-green-tint: #16291e;
+  --dcc-green-edge: #5cbf8a;
   --dcc-ochre-tint: #2a2219;
   --dcc-ochre-edge: #d28c3f;
   --dcc-myth-tint: #2c1d1b;
   --dcc-myth-edge: #d9776a;
-  --dcc-myth-ink: #f1a79c;                 /* 8.3:1 on its tint */
-  --dcc-diagram-bg: #ffffff;           /* matches the drawing */
+  --dcc-myth-ink: #f1a79c;
+  --dcc-diagram-bg: #ffffff;               /* matches the drawing */
 }
 
 /* ------------------------------------------------------------------ */
@@ -305,17 +305,17 @@
   border-left-color: var(--dcc-ochre-edge);
 }
 
-/* Author's view: teal edge, dashed, to read as opinion not fact. */
+/* Author's view: green edge, dashed, to read as opinion not fact. */
 .md-typeset blockquote.dcc-view {
-  background: var(--dcc-teal-tint);
-  border: 1px dashed var(--dcc-teal-edge);
-  border-left: 4px solid var(--dcc-teal-edge);
+  background: var(--dcc-green-tint);
+  border: 1px dashed var(--dcc-green-edge);
+  border-left: 4px solid var(--dcc-green-edge);
 }
 
 /* "If you've come straight here": orientation for bid managers. */
 .md-typeset blockquote.dcc-orient {
-  background: var(--dcc-teal-tint);
-  border-left-color: var(--dcc-teal-edge);
+  background: var(--dcc-green-tint);
+  border-left-color: var(--dcc-green-edge);
 }
 
 /* Myth: rust edge, the myth itself in rust ink. */
@@ -391,7 +391,7 @@
   box-shadow: none;
 }
 .md-typeset table:not([class]) tbody tr:hover td {
-  background: var(--dcc-teal-tint);
+  background: var(--dcc-green-tint);
 }
 /* First column usually names the thing; give it a little weight. */
 .md-typeset table:not([class]) td:first-child {
@@ -437,7 +437,7 @@
   font-family: var(--dcc-serif);
   font-size: 0.76rem;
   font-weight: 700;
-  color: var(--md-default-fg-color);
+  color: var(--dcc-green-edge);
 }
 .md-nav__link--active,
 .md-nav__item .md-nav__link--active {
@@ -555,7 +555,7 @@
   padding: 0.85rem 1rem 0.9rem;
   background: var(--dcc-surface);
   border: 1px solid var(--dcc-rule);
-  border-top: 3px solid var(--dcc-teal-edge);
+  border-top: 3px solid var(--dcc-green-edge);
   border-radius: var(--dcc-radius);
   font-size: 0.78rem;
   line-height: 1.5;
@@ -563,7 +563,7 @@
 }
 .md-typeset .dcc-routes > ul > li:hover,
 .md-typeset .dcc-routes > ul > li:focus-within {
-  border-color: var(--dcc-teal-edge);
+  border-color: var(--dcc-green-edge);
   box-shadow: 0 2px 10px #0000000f;
 }
 .md-typeset .dcc-routes > ul > li > * {
