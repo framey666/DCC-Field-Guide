@@ -18,6 +18,7 @@ This chapter explains why, and is honest about where 800-171 falls short. It doe
 | Same, by count | 97 requirements, down from 110 in Rev 2 | Established ([Crowell summary](https://www.crowell.com/en/insights/client-alerts/nist-releases-final-version-of-nist-sp-800-171-revision-3)) |
 | [NIST FAQ on 800-171 Rev 3](https://csrc.nist.gov/files/projects/protecting-controlled-unclassified-information/documents/FAQ/FAQ-SP800-171R3-171AR3.pdf) | The requirements reflect the 800-53 Rev 5 catalogue and the 800-53B Moderate baseline, tailored through a published CUI overlay | Established |
 | [US DoD CMMC FAQ](https://dowcio.war.gov/Portals/0/Documents/CMMC/FAQsv6.pdf) (July 2026) | A class deviation keeps 800-171 Rev 2 as the standard CMMC Level 2 assesses against, until Rev 3 is brought in by rulemaking | Established, at the time of writing. Check |
+| [DoD CIO memo implementing the CMMC Phase 2 suspension](https://dodcio.defense.gov/Portals/0/Documents/Library/ImplementingSuspensionCMMC-PhaseII.pdf) (July 2026) | Suspends the November 2026 move to required third-party CMMC assessments. DFARS 252.204-7012 stays in effect; 800-171 Rev 2 still enforced through Level 1 and Level 2 self-assessment | Established, at the time of writing. Check |
 | [MOD mapping document](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4) (v1) | Maps 124 of the 05-138 controls to 800-171 Rev 3 | Established |
 
 Two facts do most of the work. 800-171 is the Moderate baseline already tailored, by NIST, for contractors. And the MOD has already mapped 05-138 to it.
@@ -36,7 +37,7 @@ You need a suit for a wedding. You could buy a bolt of cloth and a pattern book 
 
 **It's already mapped.** The MOD's own mapping links 124 of the 05-138 controls to 800-171 Rev 3. If a customer wants to see your controls in NIST terms, much of the translation exists. (Author's view: a mapping helps you explain, not prove. The MOD's warning about scope applies.)
 
-**It's unavoidable in US work anyway.** If you handle CUI for US defence programmes, CMMC will bring 800-171 to you whether you like it or not. Using it as your NIST reference means one NIST set, not two.
+**It's unavoidable in US work anyway.** If you handle CUI for US defence programmes, DFARS 252.204-7012 and CMMC will bring 800-171 to you whether you like it or not. (At the time of writing, required third-party CMMC assessments are suspended. Self-assessment against 800-171 isn't. The requirement stays; only the checker changes.) Using it as your NIST reference means one NIST set, not two.
 
 **It carries none of the RMF overhead.** This is the point I'd underline. 800-53 assumes a risk management process around it. 800-171 doesn't ask the supplier to run one. That's exactly why it suits a supplier who must use NIST but isn't a US federal agency.
 

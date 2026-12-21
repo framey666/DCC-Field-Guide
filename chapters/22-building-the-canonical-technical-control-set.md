@@ -73,11 +73,50 @@ Two cautions, whichever you choose.
 
 **Don't run both middle layers.** One is enough. Two means two sets of mappings, two sets of language and the five-spreadsheet problem again ([Chapter 19](19-one-framework-of-record.md)). If a customer wants to see the other, give them a mapping.
 
+## If this, then that
+
+The table above weighs the options. This one picks for you, from your circumstances, not from anyone's taste. Start at the top and stop at the first row that fits.
+
+| If | Then | Status |
+|---|---|---|
+| A contract flows down DFARS 252.204-7012 or CMMC, or names NIST | NIST SP 800-171. Rev 2 where CMMC applies, Rev 3 for the MOD mapping ([Chapter 21](21-if-you-want-nist-use-800-171.md)) | Established that 7012 and CMMC require 800-171. The choice is the author's view |
+| You'd like threat-ranked priorities and configuration evidence, and nobody mandates NIST | CIS Controls, sized by Implementation Group, with CIS Benchmarks underneath | Author's view |
+| Both: NIST is mandated, and you want CIS's route to settings | 800-171 as the middle layer, CIS Benchmarks as the baseline layer. Benchmarks evidence 3.4.1 and 3.4.2 | Author's view. Not two middle layers: Benchmarks sit in layer 3 |
+| You're a small firm that only ever needs Level 0 or Level 1 | Neither. Cyber Essentials plus 05-138 directly | Author's view |
+
+The last row is the book's cut-off. Below Level 2 the 05-138 control list is short enough to work from directly, and Cyber Essentials (one of the Level 1 controls) already gives you most of the technical settings. A middle layer there is more map than territory. Above it, the middle layer earns its keep.
+
+On the first row, at the time of writing: the US Department of War has suspended CMMC Phase 2, the planned November 2026 move to required third-party (C3PAO) assessments. Its [implementing memo](https://dodcio.defense.gov/Portals/0/Documents/Library/ImplementingSuspensionCMMC-PhaseII.pdf) says DFARS 252.204-7012 stays in effect and 800-171 Rev 2 is still enforced through CMMC Level 1 and Level 2 self-assessment. So the suspension changes who checks, not what you implement. Established, at the time of writing. Check the current position before you rely on this.
+
+## What a CIS middle layer looks like
+
+If you land on the CIS row, the stack looks like this. 05-138 stays the record. CIS Controls is the working control set you map to it.
+
+| Layer | What it holds | Status |
+|---|---|---|
+| Framework of record | 05-138 issue 4 control IDs, by DCC level | Established |
+| Middle layer | CIS Controls v8.1 Safeguards, sized by Implementation Group (table below) | IG counts established. Sizing to DCC levels is the author's view |
+| Baseline layer | CIS Benchmarks per platform, reached through Safeguard 4.1, with exceptions for kit that has none | Established that 4.1 hands over to configuration standards |
+| Evidence | Benchmark scan output and drift reports, traced back to 05-138 IDs | Author's view |
+
+How the Implementation Groups line up with DCC levels, as I'd size them:
+
+| DCC level | CIS Controls scope | Why |
+|---|---|---|
+| Level 0 | None | Three controls. Work from 05-138 directly |
+| Level 1 | IG1 (56 Safeguards), if you want a middle layer at all | IG1 is CIS's "essential cyber hygiene". See the cut-off above |
+| Level 2 | IG1 and IG2 (130 Safeguards) | Level 2 is the wall: breadth ([Chapter 10](10-the-last-mile-to-level-3.md)). IG2 is CIS's breadth tier |
+| Level 3 | IG2, plus selected IG3 Safeguards where a Level 3 control needs them | Level 3 adds few controls, but each costs more. Take IG3 items by control, not wholesale |
+
+For example, 3102 (continuous monitoring, Level 3 only) maps naturally to 8.11 (audit log reviews) and 13.1 (centralise security event alerting), which are IG2, and to 13.11 (tune alerting thresholds), which is IG3. That's my mapping, not the MOD's. Safeguard IGs are from the CIS Controls Assessment Specification for v8.1 ([Control 8](https://cas.docs.cisecurity.org/en/latest/source/Controls8/), [Control 13](https://cas.docs.cisecurity.org/en/latest/source/Controls13/)).
+
+The cost nobody advertises: the MOD mapping has no CIS column, so you build and maintain the 05-138 crosswalk yourself. My guess is one or two days per level for a first pass, more if your scope is messy. That's an assumption, not a measured figure. CIS's own mapping to 800-53 helps a little, as a cross-check, but it doesn't reach 05-138.
+
 ## What you actually do
 
 1. **Start from 05-138.** Your control register already exists ([Chapter 19](19-one-framework-of-record.md)). Every technical control in the set must trace to a row on it. No row, no control.
 
-2. **Choose the middle layer, once.** If NIST is in your contracts, 800-171 is the natural fit. If not, weigh the table above. Write down why you chose, so the next security lead knows.
+2. **Choose the middle layer, once.** Run down the if-this-then-that table and stop at the first row that fits. Write down which row and why, so the next security lead knows.
 
 3. **List your platforms.** Every operating system, cloud tenancy, network device family and business application that's in your DCC scope. This is your layer 3 to-do list.
 
@@ -120,7 +159,7 @@ Read across any row and you can answer an assessor in 05-138, a US prime in NIST
 | | Good enough | Not yet |
 |---|---|---|
 | Traceability | Every setting group traces to a 05-138 row | Settings applied "because the benchmark says so" |
-| Middle layer | One, chosen and written down | Both, or neither |
+| Middle layer | One, chosen and written down. At Level 0 or 1, a written decision to need none | Both, or none by default at Level 2 or above |
 | Baselines | One per platform, maintained | One for Windows, nothing for cloud |
 | Deviations | One line each, with owner | Silent |
 | No-baseline kit | Exception, compensating controls, segmentation | Ignored, or claimed as compliant |
@@ -145,7 +184,7 @@ The record is 05-138 issue 4. The middle layer is 800-171 or CIS Controls; the b
 
 > **Notional example.** Aces High Precision, its estate and its CNC machine are fictional. Dai remains unbenchmarked, and, he would like it known, unbothered.
 
-Rhys, the IT manager, builds Aces High's technical control set over a month. He chooses 800-171 as the middle layer, because Prime C's US work already needs it ([Chapter 21](21-if-you-want-nist-use-800-171.md)), and writes down that CIS Controls was the close alternative and why.
+Rhys, the IT manager, builds Aces High's technical control set over a month. He chooses 800-171 as the middle layer, because Prime C's US work already needs it ([Chapter 21](21-if-you-want-nist-use-800-171.md)), and writes down that CIS Controls was the close alternative and why. In if-this-then-that terms he stops at the first row, because Prime C's contract names NIST. He uses CIS Benchmarks underneath anyway, which is the third row. That's Aces High's answer, not the book's.
 
 His platform list has eleven entries. Windows 11 laptops, Windows Server, Google Workspace, the AWS drawing portal, the firewall family, the Chromebooks used by Ffion and the shop floor, the quality-lab NAS, the CMM PC, Dai, Dai's retrofit controller (once fitted), and the one-way transfer station.
 
