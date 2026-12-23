@@ -4,7 +4,7 @@
 
 > **Notional example.** Aces High Precision, its prime, its telecoms and its CNC machine are fictional. No digger was harmed in the making of this chapter, though one was spoken to quite firmly.
 
-[Example B](24-example-b-standalone-certification.md) ended with Aces High at Level 2, one control short of Level 3. [Chapter 10](10-the-last-mile-to-level-3.md) costed the gap and [Chapter 16](16-choosing-the-level.md) decided who should pay for it. This example is the year in between: the Mk 3 Pony is awarded on Level 2 plus a twelve-month continuous improvement plan (CIP), and Aces High has to turn a plan into a Level 3 certificate before the clock runs out.
+[Example B](24-example-b-standalone-certification.md) ended with Aces High at Level 2, one control short of Level 3. [Chapter 10](10-the-last-mile-to-level-3.md) costed the gap and [Chapter 16](16-choosing-the-level.md) decided who should pay for it. This example is the year in between: the Mk 3 Pony is awarded on Level 2 plus a twelve-month Cyber Improvement Plan (CIP), and Aces High has to turn a plan into a Level 3 certificate before the clock runs out.
 
 How the bid was won is [Example E](27-example-e-the-winning-bid.md). This one starts the morning after.
 
@@ -16,7 +16,7 @@ Aces High holds Level 2 across the whole legal entity, with one partially met co
 
 | Source | What it says | Status |
 |---|---|---|
-| [DCC Applicant Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf) v2.2 | Level 3 is reached only through a combined Level 2 and 3 assessment of 145 controls. Every control must be fully met; falling short lands you on Level 2 | Established |
+| [DCC Applicant Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf) v2.2 | Level 3 is reached only through a combined Level 2 and 3 assessment of 145 controls. Every control must be fully met; if you fall short, you get Level 2 only if you've met the Level 2 bar | Established |
 | [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), Table 1 | Level 3 adds 1204, 2209, 2415, 2425, 3102 and 4202, with 3102 replacing 3101 | Established |
 | [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf) | Certify at the highest level required across your contracts, for the legal entity | Established |
 | [CSM guidance](https://www.gov.uk/guidance/cyber-security-model), December 2026 | A CIP is at the buying organisation's discretion | Established |

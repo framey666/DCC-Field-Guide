@@ -48,7 +48,7 @@ That changes what the gap from Level 2 to Level 3 actually is.
 
 So the first job on the last mile isn't buying anything. It's reading your Level 2 assessment report and listing every partial. Each one is a Level 3 fail waiting to happen. Some will be documentation, some will be scope edge cases, and some, like an unpatchable machine on a production line, will be genuinely hard.
 
-Two caveats, both honest. First, assessors can use judgement to add or remove a point (Applicant Guide, "Assessor Judgement"), and ISN 2026/01 lets Certification Bodies agree a proportionate interpretation of controls that don't fit your operations. Whether that ever turns a well-mitigated legacy partial into a full at Level 3 isn't clear from the published guidance. It's a question to put to your CB early, and one this book will ask IASME before publication. Second, the cliff edge has a safety net: because Level 3 is only assessed as a hybrid, falling off it lands you on Level 2, not on nothing.
+Two caveats, both honest. First, assessors can use judgement to add or remove a point (Applicant Guide, "Assessor Judgement"), and ISN 2026/01 lets Certification Bodies agree a proportionate interpretation of controls that don't fit your operations. The guide's own example is a control where you can show three requirements out of five, and the assessor decides it's effectively met and marks it fully met. That's judgement about whether the control is met, not a tolerance for partials: the Level 3 pass mark is still every control, fully met. The guide doesn't say whether the same judgement could stretch to a well-mitigated legacy partial, so put that to your CB early. Second, the cliff edge has a safety net, with a condition. Because Level 3 is only assessed as a hybrid, falling off it lands you on Level 2, provided you've met the Level 2 bar. Miss that as well and you've failed both.
 
 ## The bill: Level 3 is a running cost
 
@@ -136,7 +136,7 @@ The third is treating Level 3 as a one-off. The certificate is won, the budget l
 
 Level 3 is pass or fail on every control and costs money every year to keep. That makes it a real commercial commitment, not a stretch target. If a bid needs Level 3, check with your security lead that the running cost is approved, not just the assessment fee. If it doesn't, don't promise Level 3 "for the market story" without the same check.
 
-If you hold Level 2 from a hybrid assessment, you can say so honestly: "certified at Level 2; Level 3 reassessment planned for [date]". Buyers can accept a Cyber Improvement Plan at their discretion, and a specific, dated plan is much easier to accept than an aspiration.
+If you hold Level 2 from a hybrid assessment, you can say so honestly: "certified at Level 2; Level 3 reassessment planned for [date]". Buyers can accept a Cyber Improvement Plan at their discretion, and a specific, dated plan is much easier to accept than an aspiration. The [MOD's template](https://www.gov.uk/government/publications/cyber-improvement-plan-cip) records the level you hold, the level you'll reach and the date, so the date is the promise. Set it from the partials register, not from the bid deadline.
 
 ## A note on frameworks
 
