@@ -127,7 +127,7 @@ The UK government's baseline technical scheme. Cyber Essentials is self-assessed
 
 ### Cyber Improvement Plan (CIP)
 
-An agreed, dated plan to reach the required DCC level when you don't hold it at contract start. The buyer decides whether to accept it. Older documents call it a Cyber Implementation Plan. [Chapter 2](02-translating-mod-language.md), [Chapter 16](16-choosing-the-level.md). Source: [Cyber Security Model guidance](https://www.gov.uk/guidance/cyber-security-model).
+An agreed, dated plan to reach the required DCC level when you don't hold it at contract start. The buyer decides whether to accept it. The MOD's template for CSM v4 records levels and dates, not individual gaps. Older documents call it a Cyber Implementation Plan. [Chapter 2](02-translating-mod-language.md), [Chapter 3](03-how-the-level-is-set.md), [Chapter 16](16-choosing-the-level.md). Source: [Cyber Security Model guidance](https://www.gov.uk/guidance/cyber-security-model), [CIP template](https://www.gov.uk/government/publications/cyber-improvement-plan-cip).
 
 ### Cyber Risk Profile (CRP)
 

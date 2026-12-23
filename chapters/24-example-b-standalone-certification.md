@@ -36,7 +36,7 @@ Seven decisions shaped the result. Each is recorded with the reason, because the
 
 | Decision | Options considered | Chosen | Why |
 |---|---|---|---|
-| Target level | Level 2 (the floor) or Level 3 (the pipeline) | Hybrid Level 2 and 3 | The Mk 3 bid needs Level 3. A hybrid lands on Level 2 if Level 3 isn't met, so the downside is small |
+| Target level | Level 2 (the floor) or Level 3 (the pipeline) | Hybrid Level 2 and 3 | The Mk 3 bid needs Level 3. A hybrid lands on Level 2 if Level 3 isn't met but the Level 2 bar is, and the team was confident of Level 2, so the downside is small |
 | Certification body | CE+ provider, a stranger, or the firm that ran the portal pen test | CB two, the stranger | The CE+ provider had advised excluding the factory. Scope was the biggest question; Bethan wanted fresh eyes |
 | Factory network | Exclude as OT, or include | Include | It makes every part Aces High sells. "If it can stop the business, it's in" |
 | Dai | Replace, retrofit, retire the line, or segment and document | Segment and document, for now | Replacement was £180,000 and eight months. The assessment was in six |

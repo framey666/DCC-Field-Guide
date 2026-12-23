@@ -19,6 +19,7 @@ This chapter is about who does, from what, and when it changes. It also covers t
 | Same, para 2.3 | A supplier with contracts at different levels must hold certification at the highest; a higher level satisfies all lower ones | Established |
 | [ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf), para 7 | The commensurate levels table: DCC at Level N satisfies any requirement at N or below | Established |
 | [Cyber Security Model guidance](https://www.gov.uk/guidance/cyber-security-model) | Where DCC is required, the level is identified in procurement or contract documents. A Cyber Improvement Plan may be considered, at the buyer's discretion | Established, at the time of writing |
+| [Cyber Improvement Plan template](https://www.gov.uk/government/publications/cyber-improvement-plan-cip) for CSM v4 (MOD, July 2026) | Asks for the level required, the level you hold, the level you'll reach and by what date, with interim levels and dates if you need them. It has no field for the individual gaps. The format must not be changed | Established, at the time of writing |
 | [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), paras 9 and 11 | Suppliers get an updated CSM v4 level and RAR before each anniversary; ask the Delivery Team for one if not, or for a new Risk Assessment ahead of renewal or for a subcontract | Established |
 | [DCPP Industry Buyer and Supplier Guide](https://www.gov.uk/government/publications/dcpp-cyber-security-model-industry-buyer-and-supplier-guide) (2018), paras 18, 19, 26, 31 and 34 | The prime assesses each subcontract; the profile usually falls down the chain; a High prime doesn't make a High subcontract; material change or a change of supplier means a new assessment and a contract amendment | Established for issue 3. Author's view: the logic still holds under issue 4, but check the current DEFCON 658 edition |
 | [One year of DCC](https://defencedigital.blog.gov.uk/2026/05/08/one-year-of-defence-cyber-certification-building-stronger-cyber-resilience-together/) (May 2026) | MOD's Director of Cyber Defence and Risk asked all industry partners to reach DCC Level 0 by 31 December 2026 | Established as a request. Not, on its own, a contract term |
@@ -98,7 +99,7 @@ A worked phrase that tends to land well with a prime: "Could you confirm the Ris
 
 **6. Look at the pipeline.** Ask your bid team and your primes what levels are coming. The highest level you expect in the next 18 months is the level you should be planning for, and possibly certifying at. Whether to go higher still is commercial ([Chapter 16](16-choosing-the-level.md)).
 
-**7. Decide whether you need a CIP.** If a contract starts before you can certify at its level, prepare a Cyber Improvement Plan with honest dates, and agree it with the buyer.
+**7. Decide whether you need a CIP.** If a contract starts before you can certify at its level, prepare a Cyber Improvement Plan with honest dates, and agree it with the buyer. The [MOD's template](https://www.gov.uk/government/publications/cyber-improvement-plan-cip) asks which level you'll reach and when, not which controls you're missing. Keep the gap list anyway, because it's the only way to know whether the date is true, and the buyer can ask for information on progress. Under the template's terms, once a date passes the buyer has its full contractual rights back.
 
 ## What you produce
 
@@ -108,7 +109,7 @@ A worked phrase that tends to land well with a prime: "Could you confirm the Ris
 | Level floor statement | The highest current level, and the contract that sets it | Scoping in Chapter 7, the DCC application |
 | Pipeline forecast | Expected levels for bids in the next 18 months | Level decision, Chapter 16 |
 | Level queries | Questions raised about levels, with answers | Contract file |
-| Cyber Improvement Plan | If needed: the gap, the dates, the owner | Contract schedule, Chapter 10 |
+| Cyber Improvement Plan | If needed: the level you'll reach and by when, with any interim levels, on the MOD template. The gaps and their owners stay in your own plan | Contract schedule, Chapter 10 |
 
 ## Good enough looks like
 
