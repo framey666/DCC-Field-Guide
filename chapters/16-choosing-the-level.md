@@ -17,6 +17,7 @@ Like the rest of Part 3, it's written to stand alone.
 | [CSM guidance](https://www.gov.uk/guidance/cyber-security-model) (10 Dec 2026) | Where DCC is required, the level is identified in procurement or contract documents. A Cyber Improvement Plan (CIP) may be considered, at the buyer's discretion, where you don't yet hold it | Established |
 | [ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf), paras 5 to 7 | A certificate at the required level or higher is "fully compliant". The table is compliant or not compliant; it doesn't grade by how far above the requirement you are | Established |
 | [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 2.3 | A supplier with contracts at different levels certifies at the highest | Established |
+| [Defence Digital blog](https://defencedigital.blog.gov.uk/2026/07/13/building-cyber-resilience-in-the-uk-one-step-at-a-time/), July 2026 | MOD asked all industry partners to reach DCC Level 0 by 31 December 2026 | Established as a request. That it isn't binding on its own is an assumption |
 | [DCC Applicant Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf) v2.2 | Levels 1 and 2 need 80% of the points in each objective with no control at zero. Level 3 needs every control fully met, and is reached only through a combined Level 2 and 3 assessment; if you fall short, you get Level 2 only if you've met the Level 2 bar | Established |
 | [DCC Process Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Process-Guide.pdf) v1.4 | Certificates last three years, with annual attestation | Established |
 | [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), Table 1 | Level 3 adds six controls to Level 2 and replaces one: 1204, 2209, 2415, 2425, 3102 and 4202, with 3102 replacing 3101 | Established |
@@ -40,6 +41,8 @@ There are only three honest reasons to hold a particular level. Most firms have 
 | Market story | You want the higher level to stand out, reassure primes or enter new markets | Legitimate, but rarely scored. Must be paid for from margin, not from a contract |
 
 Source for the first column: the author's framing. The strength column is the author's view.
+
+Level 0 is the exception, because you don't need a reason of your own. MOD has asked every supplier to hold it, and [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf) (Annex A para 1.6) anticipates it becoming a baseline requirement. It's three controls, one of which is Cyber Essentials. If you hold no certificate at all, get Level 0 before you argue about Level 3 (author's view). Any higher certificate already covers it.
 
 ## What Level 3 actually costs
 
@@ -72,7 +75,7 @@ flowchart TD
     H -- No --> K["Don't bid at that level,<br/>or treat it as investment, knowingly"]
 ```
 
-1. **Find your floor.** List every contract you hold and its required level. The highest is your floor. That's not a choice.
+1. **Find your floor.** List every contract you hold and its required level. The highest is your floor. That's not a choice. If no contract names a level, use Level 0.
 
 2. **Look at the pipeline, honestly.** List bids you'll submit in the next 18 months and the levels they're expected to need. Discount the ones you're unlikely to win.
 

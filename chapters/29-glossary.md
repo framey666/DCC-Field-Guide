@@ -240,7 +240,7 @@ The four DCC levels under issue 4, each a fixed list of controls in Table 1. Not
 | Level 2 | Advanced | 139 | 80% of the points in each objective, no control at zero |
 | Level 3 | Expert | 144 | Every control fully met |
 
-MOD asked all suppliers to reach at least Level 0 by 31 December 2026 ([Defence Digital blog, May 2026](https://defencedigital.blog.gov.uk/2026/05/08/one-year-of-defence-cyber-certification-building-stronger-cyber-resilience-together/)). That is a request, not, on its own, a contract term. In this book's shorthand (author's view), Level 2 is the wall and Level 3 is the cliff edge ([Chapter 10](10-the-last-mile-to-level-3.md)).
+MOD asked all suppliers to reach at least Level 0 by 31 December 2026 ([Defence Digital blog, May 2026](https://defencedigital.blog.gov.uk/2026/05/08/one-year-of-defence-cyber-certification-building-stronger-cyber-resilience-together/)). That is a request, not, on its own, a contract term (assumption: [Chapter 3](03-how-the-level-is-set.md)). In this book's shorthand (author's view), Level 2 is the wall and Level 3 is the cliff edge ([Chapter 10](10-the-last-mile-to-level-3.md)).
 
 ### Mapping document
 
