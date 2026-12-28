@@ -22,12 +22,12 @@ DIAGRAM_DIR = "assets/diagrams"  # relative to chapters/ (the docs_dir)
 FENCE = re.compile(r"^```mermaid[ \t]*\n(.*?)\n```[ \t]*$", re.MULTILINE | re.DOTALL)
 
 
-# Bump when the drawing colours change. Must match render-diagrams.mjs.
+# Bump when the drawing colours change. Must match tools/diagrams.mjs.
 DRAWING_STYLE = "style-3"
 
 
 def fingerprint(source):
-    """Short SHA-256 of the diagram text. Must match render-diagrams.mjs."""
+    """Short SHA-256 of the diagram text. Must match tools/diagrams.mjs."""
     text = source.replace("\r\n", "\n").strip()
     salted = DRAWING_STYLE + "\n" + text
     return hashlib.sha256(salted.encode("utf-8")).hexdigest()[:16]

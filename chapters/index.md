@@ -42,6 +42,10 @@ It is built on Def Stan 05-138 issue 4 and the Cyber Security Model v4. Issue 3 
 
     The [Glossary](29-glossary.md)
 
+- **If you want it on a Kindle or other e-reader**
+
+    [Get the files](get-the-files.md): the whole book as an EPUB
+
 </div>
 
 ## The parts
