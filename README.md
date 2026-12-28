@@ -1,5 +1,11 @@
 # DCC-Field-Guide
 
+## Get the files
+
+- **[Download the book (EPUB)](https://framey666.github.io/DCC-Field-Guide/files/dcc-field-guide.epub)**, for Kindle, Apple Books, Kobo and other e-readers.
+- [Get the files](https://framey666.github.io/DCC-Field-Guide/get-the-files/) on the website says how to put it on a Kindle.
+- Or [read it online](https://framey666.github.io/DCC-Field-Guide/).
+
 ## Licence
 
 - Book text (chapters, outline, README, images): [CC BY 4.0](LICENSE-CONTENT.md).
@@ -19,5 +25,16 @@ npm ci
 npm run diagrams
 mkdocs serve
 ```
+
+The e-book is made from the same chapters, after the site is built:
+
+```
+npm run epub-pictures
+mkdocs build --strict
+python tools/epub/build-epub.py
+python -m epubcheck site/files/dcc-field-guide.epub
+```
+
+It lands in `site/files/`, so `mkdocs serve` won't have it. The last line checks the file against the EPUB standard and needs Java. The cover is `tools/epub/cover.html`; after editing it, run `npm run epub-pictures -- --cover` and commit the new `cover.jpg`.
 
 `outline.md` is working notes and is not published.

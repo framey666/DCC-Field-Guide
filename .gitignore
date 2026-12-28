@@ -5,4 +5,7 @@ site/
 node_modules/
 chapters/assets/diagrams/
 
+# E-book pictures (npm run epub-pictures)
+build/
+
 __pycache__/

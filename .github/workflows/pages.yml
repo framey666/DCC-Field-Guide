@@ -39,6 +39,12 @@ jobs:
       - run: npm ci
       - run: npm run diagrams
       - run: mkdocs build --strict
+      # The e-book, made from the same chapters and served from the site at
+      # files/dcc-field-guide.epub. epubcheck (needs Java, which the runner
+      # has) fails the build if the file isn't a valid EPUB.
+      - run: npm run epub-pictures
+      - run: python tools/epub/build-epub.py
+      - run: python -m epubcheck site/files/dcc-field-guide.epub
       - if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-pages-artifact@v3
         with:
