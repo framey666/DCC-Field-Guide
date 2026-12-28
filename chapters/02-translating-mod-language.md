@@ -2,7 +2,7 @@
 
 # Chapter 2: Translating MOD language, or what the contract is actually asking you to do
 
-An invitation to tender has arrived. It runs to several hundred pages, most of them about delivery schedules and pallet labelling. Somewhere in the middle, between the liquidated damages and the packaging specification, are four lines that matter to you. One quotes DEFCON 658. One gives a Risk Assessment Reference. One says the Cyber Risk Profile is "Level 2, as defined in DEFSTAN 05-138". And an annex, marked OFFICIAL-SENSITIVE, is a Security Aspects Letter that wants a signature.
+An invitation to tender has arrived. It runs to several hundred pages, most of them about delivery schedules and pallet labelling. Somewhere in the middle, between the liquidated damages and the packaging specification, are four lines that matter to you. One quotes DEFCON 658. One gives a Risk Assessment Reference. One says the Cyber Risk Profile is "Level 2, as defined in DEFSTAN 05-138". And an annex is a Security Aspects Letter that wants a signature.
 
 You know what an information security management system is. You can talk about threat models in your sleep. But nobody ever sat you down and explained what a DEFCON is, who "the Authority" is when your customer is a prime, or why the Security Aspects Letter and the Cyber Risk Profile seem to describe the same contract in two different languages.
 
@@ -100,6 +100,18 @@ Sources: [Buyer and Supplier Guide](https://www.gov.uk/government/publications/d
 They do touch. Def Stan 05-138 issue 4 clause 1.4 says its controls are a minimum and a contract may ask for more, "such as where specified within a Security Aspects Letter". So a SAL can add to what you must do. What it doesn't do is change your level. A SAL full of OFFICIAL-SENSITIVE aspects doesn't make a Level 1 contract a Level 2 one, and a DCC certificate doesn't discharge a SAL.
 
 > **Myth: "We've got DCC, so the SAL is covered."** DCC assures your organisation against 05-138. The SAL is about how you handle specific classified material on one contract. ISN 2026/01 Annex A para 1.7 says plainly that 05-138 doesn't replace requirements for system security, operational technology or classified data, which are set separately, for example in a SAL. Different question, different evidence.
+
+## The marking on the letter itself
+
+A SAL grades the aspects of the contract. The letter also carries a marking of its own, and the two needn't match. A letter marked OFFICIAL can tell you that a drawing is OFFICIAL-SENSITIVE.
+
+In my experience, most SALs arrive at OFFICIAL. Some arrive at OFFICIAL-SENSITIVE, and then you need particular controls in place just to read the thing that tells you which controls you need. Under [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf) Annex B, that means storage under lock and key (para 11), normally encrypted transmission (para 20) and encrypted portable devices (para 27). (Those paragraphs are established. How often it happens is the author's experience, not a published figure.)
+
+What tends to follow is that the security team extracts and paraphrases, so that the people doing the work have something they can open. It happens, and it's a poor substitute for the letter. A paraphrase can lose the detail that mattered. It also doesn't lower the classification: under the [Government Security Classifications Policy](https://www.gov.uk/government/publications/government-security-classifications/government-security-classifications-policy-html), para 37, only the information creator's organisation can do that. If your summary still gives away the sensitive part, treat it as OFFICIAL-SENSITIVE.
+
+The guidance pulls both ways. ISN 2026/04 para 6 says a SAL should be graded on what it contains or can reveal, and kept "at the lowest level possible" so that the people who need it can use it. The same paragraph says a detailed breakdown would typically be OFFICIAL-SENSITIVE, because a list of everything sensitive about a contract is useful to an adversary. (Established.)
+
+My view is that most SALs are metadata. They say "here's what we need you to protect, and how we expect you to protect it", and that can generally sit at OFFICIAL. I wouldn't die in a ditch over it, and the marking on the letter wins until its owner changes it. So ask. Quote para 6, and ask the Contracting Authority for a version at OFFICIAL, with any detail that really is sensitive in a separate annex. (Author's view. Para 6 suggests a separate annex only for material above OFFICIAL-SENSITIVE; using one here is the same idea a tier down.)
 
 ## What you actually do
 
