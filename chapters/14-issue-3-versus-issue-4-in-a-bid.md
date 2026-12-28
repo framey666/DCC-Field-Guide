@@ -20,7 +20,7 @@ This chapter takes the same bid and runs it under each issue, so you can see whe
 | [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), para 8 and Annex A | Project teams asked to allow for issue 4's tougher requirements when setting remediation timescales during calendar year 2026. Scope is business-critical operations across the legal entity. Level 0 is expected to become a baseline requirement | Established |
 | [Defence Digital blog](https://defencedigital.blog.gov.uk/2026/05/08/one-year-of-defence-cyber-certification-building-stronger-cyber-resilience-together/), 8 May 2026 | MOD has asked all suppliers to reach DCC Level 0 by 31 December 2026 | Established |
 
-At the time of writing, the 2026 allowance has a fortnight left. Nothing published says what replaces it. Assume buyers will be less patient with CIPs from January 2027, and check the current position before you rely on one. (Assumption.)
+The allowance in ISN 2026/01 covers calendar year 2026 only. At the time of writing, nothing published says what replaces it. Assume buyers will be less patient with CIPs from January 2027, and check the current position before you rely on one. (Assumption.)
 
 ## Think of it like this
 
