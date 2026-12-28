@@ -20,7 +20,7 @@ Ten terms carry most of the weight in a security section of a defence tender. Le
 | [DCC](#defence-cyber-certification-dcc) | The certificate that proves you meet that level, or a higher one |
 | [Cyber Improvement Plan](#cyber-improvement-plan-cip) | A dated plan to get there, if you're not there yet |
 | [Security Aspects Letter](#security-aspects-letter-sal) | A separate letter about which parts of this contract are classified |
-| [OFFICIAL-SENSITIVE](#official-sensitive-os) | The classification most defence supply chain material carries |
+| [OFFICIAL-SENSITIVE](#official-sensitive-os) | The marking for OFFICIAL material that needs extra care |
 | [The Authority](#the-authority) | Whoever sets your level. For a subcontract, that's the prime, not MOD |
 | [Cyber Essentials Plus](#cyber-essentials-and-cyber-essentials-plus-ce-ce) | The tested Cyber Essentials certificate, required from Level 2 |
 | [Order of precedence](#order-of-precedence) | The contract clause that decides which document wins in a conflict |
@@ -276,7 +276,7 @@ A fixed set of requirements for protecting CUI in non-federal systems. Rev 3 (Ma
 
 ### OFFICIAL-SENSITIVE (OS)
 
-OFFICIAL is the lowest tier of UK government classification. The SENSITIVE marking flags OFFICIAL material that needs extra care. Most defence supply chain material that is classified at all is OFFICIAL-SENSITIVE. It is a handling marking set by the SAL, not a DCC level: "OFFICIAL-SENSITIVE, so Level 2" is a category error. [Chapter 2](02-translating-mod-language.md). Source: [Government Security Classifications](https://www.gov.uk/government/publications/government-security-classifications); [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf).
+OFFICIAL is the lowest tier of UK government classification. The SENSITIVE marking flags OFFICIAL material that needs extra care. You will meet it often in defence supply chain work, though plenty of material is plain OFFICIAL. (Author's view.) It is a handling marking set by the SAL, not a DCC level: "OFFICIAL-SENSITIVE, so Level 2" is a category error. [Chapter 2](02-translating-mod-language.md). Source: [Government Security Classifications](https://www.gov.uk/government/publications/government-security-classifications); [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf).
 
 ### Operational technology (OT)
 
