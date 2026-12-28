@@ -22,6 +22,7 @@ There is no single document that says why DCC exists. The reasons are spread acr
 | May 2025 | DCC announced at CYBERUK, delivered by IASME through independent Certification Bodies | [MOD news release](https://www.gov.uk/government/news/mod-works-with-industry-to-ensure-supply-chain-is-cyber-secure); [IASME launch](https://iasme.co.uk/articles/iasme-launches-defence-cyber-certification-dcc-scheme-for-uk-ministry-of-defence-suppliers) |
 | December 2025 | CSM v4 required for new risk assessments; annual SAQ reviews resume | [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf) |
 | March 2026 | Buyers told to accept a valid DCC certificate at an equal or higher level as meeting the 05-138 control requirement under DEFCON 658 | [ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf), paras 5 to 7 |
+| May 2026 | MOD asks all industry partners to reach DCC Level 0 by 31 December 2026, and [repeats it in July](https://defencedigital.blog.gov.uk/2026/07/13/building-cyber-resilience-in-the-uk-one-step-at-a-time/). A request, not a contract term (assumption: [Chapter 3](03-how-the-level-is-set.md)) | [One year of DCC](https://defencedigital.blog.gov.uk/2026/05/08/one-year-of-defence-cyber-certification-building-stronger-cyber-resilience-together/) |
 | December 2026 | CSM guidance rewritten. DCC becomes the main assurance mechanism; supplier questions in the tool cut right down | [Cyber Security Model guidance](https://www.gov.uk/guidance/cyber-security-model) |
 
 Three phrases from MOD and IASME carry most of the meaning. All are established.
@@ -109,7 +110,7 @@ flowchart TB
 
 **4. Note where your old answers relied on a ring-fence.** If an answer was true only because "MOD data sits on these three systems", it's the first thing to recheck under issue 4.
 
-**5. Decide whether to certify before you're asked.** The highest level in your list is your floor. Whether to aim higher is a commercial choice, covered in [Chapter 16](16-choosing-the-level.md).
+**5. Decide whether to certify before a contract makes you.** The highest level in your list is your floor. If the list is empty, MOD's 2026 request still points you at Level 0. Whether to aim higher is a commercial choice, covered in [Chapter 16](16-choosing-the-level.md).
 
 ## What you produce
 
