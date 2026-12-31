@@ -244,7 +244,7 @@ MOD asked all suppliers to reach at least Level 0 by 31 December 2026 ([Defence 
 
 ### Mapping document
 
-MOD's spreadsheet mapping each 05-138 issue 4 control to other frameworks, including the CAF, NIST SP 800-171 Rev 3, ISO/IEC 27001 and Cyber Essentials. It has no CIS Controls column and a few errors, so count before you trust it. [Chapter 5](05-issue-3-to-issue-4.md), [Chapter 19](19-one-framework-of-record.md). Source: [MOD mapping document](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4).
+MOD's spreadsheet mapping each 05-138 issue 4 control to other frameworks, including the CAF, NIST SP 800-171 Rev 3, ISO/IEC 27001 and Cyber Essentials. It has no CIS Controls column, one control at the wrong level and two IDs without their leading zeros, so count before you trust it. [Chapter 5](05-issue-3-to-issue-4.md), [Chapter 19](19-one-framework-of-record.md). Source: [MOD mapping document](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4).
 
 ### Mapped reference
 
