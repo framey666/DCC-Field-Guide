@@ -79,23 +79,7 @@ flowchart LR
 
 5. **Hand solution security to Secure by Design.** On the MOD side, the capability's security is managed through Secure by Design. Your job is to supply what that process needs: threat models, requirements traced to controls, test evidence. [Secure by Design, Minus the Smoke and Mirrors](https://framey666.github.io/sbd-minus-smoke-and-mirrors/) covers that from the buyer's side, especially its chapters on [defining controls](https://framey666.github.io/sbd-minus-smoke-and-mirrors/manual/04-define-controls/) and [assurance and testing](https://framey666.github.io/sbd-minus-smoke-and-mirrors/manual/06-assure-verify-test/). This book won't repeat it.
 
-## What you produce
-
-| Artefact | Strand | Feeds |
-|---|---|---|
-| DCC certificate and scope attestation | 1 | Every contract and bid |
-| Solution security requirements, traced to controls | 2 | Design, test, customer assurance |
-| Shared-systems list | Both | Scope, change control, product integrity |
-| Two-strand ownership statement | Both | Bids, contracts, governance |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Contracts | Both strands named, with evidence for each | "Supplier shall comply with DCC and follow best practice" |
-| Owners | One for each strand, talking regularly | Security lead owns everything, or nothing |
-| Evidence | Each question answered from its own strand | Certificate offered as proof the product is secure |
-| Shared systems | Listed and owned | Build server nobody thinks of as in scope |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-4-frameworks).
 
 ## The trap
 
@@ -131,10 +115,12 @@ Bethan, the operations manager, names Owain as the product security owner for th
 
 ## Checkpoint
 
-- Do your contracts and bids name both strands, with evidence for each?
-- Does each strand have its own owner?
-- Do you answer solution questions with solution evidence, not the certificate?
-- Have you listed the systems both strands depend on, such as build servers and signing keys?
-- Do you know what the customer's Secure by Design process needs from you?
+| | Good enough | Not yet |
+|---|---|---|
+| Contracts | Both strands named in contracts and bids, with evidence for each | "Supplier shall comply with DCC and follow best practice" |
+| Owners | One for each strand, talking regularly | Security lead owns everything, or nothing |
+| Evidence | Each question answered from its own strand | Certificate offered as proof the product is secure |
+| Shared systems | Build servers, signing keys and the like listed and owned | Build server nobody thinks of as in scope |
+| Customer | You know what their Secure by Design process needs from you | Finding out at the design review |
 
-If yes, you know which question you're answering. Next: [one framework of record](19-one-framework-of-record.md).
+If the middle column describes you, you know which question you're answering. Next: [one framework of record](19-one-framework-of-record.md).

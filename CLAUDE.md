@@ -24,6 +24,13 @@ Secure by Design, Minus the Smoke and Mirrors (github.com/framey666/sbd-minus-sm
 ## Voice (taken from Secure by Design)
 Read STYLE.md before drafting any chapter.
 
+## Chapter shape in this book
+STYLE.md gives the series shape. To keep this book shorter, it departs from it in three places:
+- One closing section, "Checkpoint": a Good enough | Not yet table, then "If the middle column describes you, ... Next: ...". No separate "Good enough looks like" and no yes/no list.
+- No "What you produce" section. Artefacts go in `chapters/30-appendix-artefacts.md`, with a one-line link from the chapter.
+- "A note on frameworks" appears in Part 4 only.
+MOD terms are defined in the glossary, not in Chapter 2.
+
 ## Layout
 - `outline.md`: current outline and open questions.
 - `chapters/NN-slug.md`: one file per chapter.

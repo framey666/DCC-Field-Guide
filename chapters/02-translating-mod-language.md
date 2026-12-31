@@ -6,7 +6,7 @@ An invitation to tender has arrived. It runs to several hundred pages, most of t
 
 You know what an information security management system is. You can talk about threat models in your sleep. But nobody ever sat you down and explained what a DEFCON is, who "the Authority" is when your customer is a prime, or why the Security Aspects Letter and the Cyber Risk Profile seem to describe the same contract in two different languages.
 
-This chapter is the phrasebook. It translates the MOD terms you will meet into plain security terms, says what each one obliges you to do, and points to where it is defined. Most of the confusion in DCC comes from treating two of these terms as if they were one.
+This chapter shows how the terms fit together, and separates the two that get mistaken for each other. Most of the confusion in DCC comes from treating those two as if they were one. The word-by-word phrasebook is the [Glossary](29-glossary.md) at the back.
 
 ## What the policy says
 
@@ -30,57 +30,16 @@ You are having an extension built. There is a contract with the builder, with st
 
 The builder's trade certificate (DCC) tells you they can meet building regulations at a given level. It says nothing about the soundproof wall. And building control's view of the job doesn't change because you've written a letter about the drums.
 
-## The phrasebook
+## Four short terms that set the size of the job
 
-### The process words
+The term-by-term phrasebook is in the [Glossary](29-glossary.md): what each one means, what it obliges you to do and where it's defined. Four of the entries are worth reading now, because they're short, easy to skim past, and decide the size of your assessment.
 
-| MOD term | Plain security meaning | What it obliges you to do | Source |
-|---|---|---|---|
-| Cyber Security Model (CSM) | MOD's process for deciding how much organisational security a supplier needs for a contract, and checking they have it | Nothing on its own. It's the machinery the other terms sit in | [CSM guidance](https://www.gov.uk/guidance/cyber-security-model) |
-| Risk Assessment (RA) | The buyer's assessment of the contract, done in MOD's online tool. A questionnaire about the contract, not about you | Nothing. The buyer completes it. You only see its result | [Buyer and Supplier Guide](https://www.gov.uk/government/publications/dcpp-cyber-security-model-industry-buyer-and-supplier-guide), para 10 |
-| Risk Assessment Reference (RAR) | The unique ID for that assessment | Quote it when you respond. Ask for a CSM v4 RAR if you only have an older one | [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), para 9 |
-| Cyber Risk Profile (CRP) | The control level the contract needs: Level 0 to Level 3 under issue 4 | Meet the controls for that level, evidenced by DCC at that level or higher, or agree a plan | [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), clause 2 |
-| Supplier Assurance Questionnaire (SAQ) | Your self-declared response to the profile | Complete it in the tool, and review it on the contract anniversary | [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), paras 7 and 8 |
-| Supplier Cyber Protection Service Assessment Tool (SCPS-AT) | The online tool where RAs and SAQs live. The 2018 guide calls its predecessor Octavian | Register, and keep the account owned by a role rather than a person who might leave | [CSM guidance](https://www.gov.uk/guidance/cyber-security-model) |
-| Cyber Improvement Plan (CIP) | An agreed, dated plan to reach the required DCC level. Older documents call it a Cyber Implementation Plan | Propose one if you can't meet the level at contract start. Acceptance is at the buyer's discretion | [CSM guidance](https://www.gov.uk/guidance/cyber-security-model) |
-| Defence Cyber Certification (DCC) | Independent certification that the organisation meets the 05-138 controls at a level | Hold it at the highest level any of your contracts needs | [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 2.3 |
+- [Functions](29-glossary.md#functions-issue-4-meaning): what the business must keep doing, plus whatever delivers the contract.
+- [Data](29-glossary.md#data-issue-4-meaning): anything you handle to do it.
+- [Business-critical operations](29-glossary.md#business-critical-operations): what you can't run without.
+- [Whole of organisation](29-glossary.md#whole-of-organisation): all of that, across the legal entity.
 
-At the time of writing, MOD's guidance says the supplier responses in the tool have been cut right down, because DCC is now the main assurance mechanism. The SAQ hasn't vanished, but it is shrinking into a place to point at your certificate. Check the current position before you rely on this.
-
-### The contract words
-
-| MOD term | Plain security meaning | What it obliges you to do | Source |
-|---|---|---|---|
-| DEFCON | A Defence Condition: a numbered standard contract clause | Whatever the clause says, for the edition quoted | [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 17 onwards |
-| DEFCON 658 (Cyber) | The clause that brings in Def Stan 05-138 and the CSM | Comply with 05-138 at the stated profile, and flow DEFCON 658 down to your own suppliers. Report cyber incidents | [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 20; [Buyer and Supplier Guide](https://www.gov.uk/government/publications/dcpp-cyber-security-model-industry-buyer-and-supplier-guide), para 41 |
-| DEFCON 660 (OFFICIAL-SENSITIVE security requirements) | Handling rules for OFFICIAL and OFFICIAL-SENSITIVE material | Protect the material as the conditions describe, and flow them down | [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 18 and Annex B |
-| DEFCON 531 (Disclosure of information) | Confidentiality, both ways | Keep MOD material confidential and make sure staff know before they see it | Same, para 19 |
-| DEFCON 659A (Security measures) | The clause for SECRET and above | Comply with the government security standard. Outside this book | Same, para 21 |
-| Security Aspects Letter (SAL) | A letter listing which aspects of this contract are classified, and at what level | Read it, query anything unclear, sign an acknowledgement before work starts, and flow it down as your own SAL to subcontractors | Same, paras 3 to 11 |
-| Security Grading Guide (SGG) | A longer, itemised version of the SAL's classification list, used on bigger programmes | As for the SAL | Same, para 13 |
-| Delivery Team | The MOD team running the contract. Your first port of call for anything the ISNs don't answer | Ask them for the RAR, the reasoning, and SAL clarifications | Every ISN's closing paragraphs |
-
-### The people words
-
-| MOD term | Plain meaning | Why it matters to you |
-|---|---|---|
-| The Authority | Whoever places the contract and sets its profile. For a prime contract, MOD. For a subcontract, the prime | If you are a subcontractor, your prime runs the Risk Assessment and sets your level, not MOD. The 2018 guide says so in footnote 6, at para 12a; [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf) para 2 says the same about SALs |
-| Contracting Authority (CA) | The same idea in the SAL world | A prime subcontracting classified work issues its own SAL to you |
-| Certification Body (CB) | The firm, licensed by IASME, that assesses you for DCC | [Chapter 6](06-who-assesses-you.md) |
-| Facility Security Controller | The named security contact at a firm holding Facility Security Clearance | Gets a copy of the SAL. Most small suppliers don't have one, and that's normal |
-
-### The scope words
-
-These four are short and easy to skim past. Don't. They decide the size of your assessment.
-
-| MOD term | What it means in issue 4 | What it used to mean | Source |
-|---|---|---|---|
-| Functions | Business activities essential to keep operating, plus those that deliver contracted outputs | Not used. Issue 3 talked about the contract | [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), clause 2.6 |
-| Data | Any data the supplier generates, handles, stores or processes to carry out its Functions, whoever owns it | MOD Identifiable Information (MODII): information that could identify an MOD capability, activity or person | Same, clause 2.7; [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 2.7 |
-| Business-critical operations | Activities, systems, assets and processes whose loss would materially hurt your ability to operate. You decide and justify what they are | Not used | [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 1.4 |
-| Whole of organisation | Business-critical operations across the supplier as a single legal entity | The systems that touched MODII | Same, para 1.4 |
-
-Read "Data" again. Any data, irrespective of ownership. That one definition is most of the difference between issue 3 and issue 4, and [Chapter 5](05-issue-3-to-issue-4.md) unpacks it.
+Read "Data" again. Any data, whoever owns it. That one definition is most of the difference between issue 3 and issue 4, and [Chapter 5](05-issue-3-to-issue-4.md) unpacks it.
 
 ## The two that get confused
 
@@ -144,23 +103,7 @@ flowchart TB
 
 **6. Answer the DEFCON 658 requirement with the certificate.** Under [ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf) paras 5 to 7, a current DCC certificate at an equal or higher level is to be accepted. If you don't have one, a CIP is the route, and the buyer decides whether to accept it.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Contract security summary | One line per contract: DEFCON 658 edition, RAR, profile, SAL yes or no, Authority | Assurance register, Chapter 3 |
-| SAL data-flow map | Each classified aspect and every place it lives in your estate | Scoping in Chapter 7, handling procedures |
-| SAL query log | Questions raised with the Authority, and their answers | Contract file, renewal |
-| Signed SAL acknowledgements | One per contract, before work starts | Contract file |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Profiles | Every DEFCON 658 contract has a CSM v4 level and RAR on file | "It's Moderate, I think. Whatever that is now" |
-| The Authority | You know, for each contract, who sets your level | Asking MOD about a prime's subcontract |
-| SAL | Mapped to systems; queries raised; acknowledged before work | Signed by whoever opened the post |
-| Vocabulary | Your bid team uses "level" for the CRP and "classification" for the SAL, and never swaps them | "It's OFFICIAL-SENSITIVE, so it's Level 2" |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-1-theory).
 
 ## The trap
 
@@ -175,10 +118,6 @@ The third is assuming MOD is always on the other end. A subcontractor waits for 
 Four lines in the pack carry the security obligation: DEFCON 658, the RAR, the Cyber Risk Profile, and the SAL. Find them on day one and send them to your security lead, together. If the profile is an old-style word rather than a number from 0 to 3, ask the buyer for the current one before you write a word of the response.
 
 Two phrases to stop using. "We are compliant with the SAL" says nothing; say how the classified aspects will be handled and where. "We meet OFFICIAL-SENSITIVE requirements" confuses classification with level; state your DCC level and its date instead. [Chapter 15](15-measurable-not-bland.md) has more.
-
-## A note on frameworks
-
-05-138 issue 4 is the framework of record, and the only one DEFCON 658 points at. The four objectives it uses (managing security risk, protecting against cyber attack, detecting cyber security events, minimising the impact of incidents) will look familiar to anyone who knows the NCSC Cyber Assessment Framework, and [Chapter 4](04-def-stan-05-138-issue-4.md) shows why. The SAL world runs on a different rulebook altogether, the government security standard, which this book leaves to the Contracting Authority. NIST SP 800-171 and the CIS Controls have nothing to say about either; they come in later as mapped references.
 
 ## Aces High corner
 
@@ -210,10 +149,11 @@ Bethan raises a query with the prime: does the classification extend to the CNC 
 
 ## Checkpoint
 
-- For every DEFCON 658 contract, do you know the RAR, the CSM v4 level and who the Authority is?
-- Have you asked for a v4 RAR wherever you only hold an old profile?
-- Does each SAL have an owner, a data-flow map and a signed acknowledgement?
-- Can your bid team explain the difference between a Cyber Risk Profile and a classification?
-- Do you know which of your systems hold material that a SAL grades OFFICIAL-SENSITIVE, including ones nobody calls "IT"?
+| | Good enough | Not yet |
+|---|---|---|
+| Profiles | Every DEFCON 658 contract has a CSM v4 level and RAR on file, or a request for one | "It's Moderate, I think. Whatever that is now" |
+| The Authority | You know, for each contract, who sets your level | Asking MOD about a prime's subcontract |
+| SAL | Owned; mapped to every system that holds the material, including ones nobody calls "IT"; queries raised; acknowledged before work | Signed by whoever opened the post |
+| Vocabulary | Your bid team uses "level" for the CRP and "classification" for the SAL, and never swaps them | "It's OFFICIAL-SENSITIVE, so it's Level 2" |
 
-If yes, you can read a tender pack and know what it's asking. Next: [how the level is set](03-how-the-level-is-set.md), and what you can do if you think it's wrong.
+If the middle column describes you, you can read a tender pack and know what it's asking. Next: [how the level is set](03-how-the-level-is-set.md), and what you can do if you think it's wrong.

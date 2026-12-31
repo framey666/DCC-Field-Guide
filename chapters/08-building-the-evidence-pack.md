@@ -115,56 +115,7 @@ Key the index to Def Stan 05-138 control IDs, then add columns for any other fra
 
 > **Myth: "More evidence is safer."** More evidence is slower to mark and easier to contradict. One well-labelled record that answers the question beats ten that nearly do. Every extra file is another thing that might be out of date or out of scope.
 
-## When the contract still says issue 3
-
-Some suppliers are still delivering under a contract that names an issue 3 Cyber Risk Profile, Very Low to High, and nothing newer has come through. (If you want the refresher on how the Cyber Security Model sets requirements, [Secure by Design, Chapter 5](https://framey666.github.io/sbd-minus-smoke-and-mirrors/manual/05-supply-chain/) covers it.) MOD's position is plain: suppliers "should continue to comply with existing contractual obligations", and any change will come "through established procurement, commercial or contract-management processes" ([CSM guidance](https://www.gov.uk/guidance/cyber-security-model), 10 December 2026). Established. The issue 3 obligation stands until someone changes it.
-
-That doesn't mean running two programmes. The approach in this book holds. What changes is what you map to and what you hand over.
-
-| Layer | Contract names an issue 4 level | Contract still names an issue 3 profile |
-|---|---|---|
-| Framework of record | 05-138 issue 4, at your level | Still issue 4, as the target. The issue 3 profile becomes a second column you map to, because it's what the contract binds you to |
-| Middle layer ([Chapter 22](22-building-the-canonical-technical-control-set.md)) | 800-171 or CIS Controls | Unchanged |
-| Build and evidence | One evidence index keyed to issue 4 IDs | The same index, the same evidence |
-| Output | DCC certificate and a CSM v4 response | Whatever the contract asks for against the issue 3 profile, plus a DCC readiness view kept ready for the next amendment, anniversary or bid |
-
-The table is the author's view. The reasoning is simple: the evidence is the expensive part, and it doesn't care which issue it's mapped to. The whole choice, issue 3 branch included, is drawn as a flowchart in [Chapter 22](22-building-the-canonical-technical-control-set.md#the-whole-decision-in-one-picture).
-
-Keep issue 4 as the record for two reasons. Every new Risk Assessment and every anniversary review is heading there ([ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), paras 7 to 10, established). And issue 4's scope is wider. Issue 3 in practice looked at the systems holding MOD Identifiable Information; issue 4 looks at business-critical operations across the legal entity ([Chapter 5](05-issue-3-to-issue-4.md)). Evidence built for the wider scope usually covers the narrower one. The reverse isn't true. (Author's view.)
-
-The extra work is the issue 3 column. MOD's mapping document covers issue 4 only, and there's no official issue 3 to issue 4 table ([Chapter 5](05-issue-3-to-issue-4.md)), so you build it yourself, against the profile your contract names. Most issue 3 rows should land on an issue 4 control you already evidence. A few won't: anything written specifically about handling MOD Identifiable Information, which issue 4 no longer references, needs its own row and its own evidence. Assumption: a few days' work for an index the size of Level 2, done once and then maintained.
-
-Three things to know before you settle in.
-
-**1. Don't wait for the change.** ISN 2025/07 says suppliers on existing contracts will be told their v4 level and RAR before the contract anniversary (para 9), asks suppliers to comply with the latest issue of 05-138 (para 10), and tells you to ask your delivery team or buyer if you want an updated Risk Assessment sooner (para 11). Established. That a stuck contract moves only at amendment, renewal or anniversary is an assumption: it depends on how your contract cites 05-138. If the anniversary has passed with no v4 RAR, ask.
-
-**2. A DCC certificate may not discharge an issue 3 obligation.** [ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf) tells buyers to accept DCC at an equal or higher level against 05-138 "Issue 4, onwards" (paras 5 and 6), and its table maps DCC levels to issue 4 levels only (para 7). Whether a certificate satisfies an issue 3 profile is not established. Offer it anyway, alongside the request for a v4 RAR, and get the buyer's answer in writing.
-
-**3. Tell one story.** The issue 3 response and your DCC scope attestation describe the same business. If they disagree, the signed attestation wins and the other looks careless, or worse. In practice the issue 3 response is now often a prime's own questionnaire, because MOD's tool runs on CSM v4 (assumption). [Chapter 14](14-issue-3-versus-issue-4-in-a-bid.md) tells the bid-side version of this story.
-
-> **Myth: "We're on issue 3, so issue 4 can wait until the contract changes."** It can wait until the anniversary review, the next bid or the prime's next questionnaire. Then you start a level-sized gap with a deadline attached. Building to issue 4 now and mapping back to issue 3 costs one extra column.
-
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Evidence index | One row per ASR question, with evidence, section, scope, owner, date, refresh | ASR, attestation, other questionnaires |
-| Evidence repository | The files, labelled, in storage you control | ASR, archive |
-| Assessment Submission Record | Your answers with context and references | Theoretical and practical scoring |
-| Refresh calendar | What's due, when, and who owns it | Chapter 12 |
-| Issue 3 column (only if a contract still names issue 3) | Your own crosswalk from the contract's issue 3 profile to the issue 4 index | The contract's issue 3 response, the request for a v4 RAR |
-| Sealed archive and hash | The frozen submission | Moderation, attestation, recertification |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Structure | Index by question, files labelled, sections cited | A folder of 312 files |
-| Coverage | Say, do and show for each control that needs them | Policies only |
-| Scope | Each piece of evidence says which part of the scope it covers | Office evidence presented for the whole firm |
-| Currency | Do-it evidence over at least one cycle, dated | One example from last week |
-| Ownership | A named owner for every row, who can explain it | "Rhys took most of the screenshots" |
-| Afterwards | Archive sealed; index kept as a living document | Folder renamed "DCC Evidence OLD" |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-2-practice).
 
 ## The trap
 
@@ -177,10 +128,6 @@ The third is the evidence sprint. Records for quarterly processes are produced i
 ## For bid managers
 
 The evidence pack is also your bid library. If your security lead has built an index keyed to Def Stan 05-138, every security question in a tender can be answered from it, with evidence a buyer can check. That's the difference between "we take security seriously" and "here's our certificate, our scope and the record that shows it". [Chapter 15](15-measurable-not-bland.md) and [Example E](27-example-e-the-winning-bid.md) build on this.
-
-## A note on frameworks
-
-Def Stan 05-138 issue 4 is the framework of record, and the ASR is structured by its control IDs. MOD's mapping document lets you add ISO/IEC 27001, Cyber Essentials, NIST SP 800-171 and other columns to your index, so the same evidence serves several masters. The CIS Controls aren't in MOD's mapping, but you can add your own column if you use them. Either way, key everything to the 05-138 ID first and let the other frameworks hang off it. Map once, comply many.
 
 ## Aces High corner
 
@@ -198,12 +145,13 @@ The evidence was accurate. It just answered a smaller question than the one bein
 
 ## Checkpoint
 
-- Do you have an evidence index with one row per ASR question, rather than a folder?
-- Does every piece of evidence pass the five checks: specific, in scope, current, repeated, owned?
-- Do your policies' scope statements match your DCC scope?
-- Have you been collecting "do it" evidence for at least one cycle?
-- Is there a refresh calendar, with an owner, so the pack stays current?
-- Do you know where the sealed archive will live for three and a half years?
-- If any contract still names an issue 3 profile, is it a column in your index, and have you asked for a v4 RAR?
+| | Good enough | Not yet |
+|---|---|---|
+| Structure | Index with a row per ASR question, files labelled, sections cited | A folder of 312 files |
+| Coverage | Say, do and show for each control that needs them | Policies only |
+| Scope | Policies and evidence each say which part of the DCC scope they cover | Office evidence presented for the whole firm |
+| Currency | Do-it evidence over at least one cycle, dated, with a refresh calendar | One example from last week |
+| Ownership | A named owner for every row, who can explain it | "Rhys took most of the screenshots" |
+| Afterwards | Archive sealed, with a home for three and a half years; index kept as a living document | Folder renamed "DCC Evidence OLD" |
 
-If yes, your evidence will survive contact with an assessor. Next: [assessment day](09-assessment-day.md).
+If the middle column describes you, your evidence will survive contact with an assessor. Next: [assessment day](09-assessment-day.md).

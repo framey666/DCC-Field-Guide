@@ -86,24 +86,7 @@ flowchart LR
 
 6. **Watch for scope.** A mapping says two requirements are about the same thing. It doesn't say your evidence for one covers the scope of the other. Your ISO certificate may cover the drawing portal; your 05-138 scope covers the business. The MOD's own mapping warns about exactly this.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Control register | 148 rows of 05-138, levels from the standard, with owner, evidence and status | DCC, every questionnaire |
-| Mapping columns | One per framework, sourced and dated | Customer questions, bids |
-| Own-mapping notes | For frameworks the MOD doesn't map, such as CIS Controls | Transparency with customers |
-| Reconciliation check | Per-level counts against the standard | Confidence in the register |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Record | One register, from the standard | One spreadsheet per framework |
-| Mappings | Columns on the register, sourced | Separate sheets with their own answers |
-| Wording | "Mapped to" | "Adopted" |
-| Evidence | Held once, referenced many times | Collected afresh for each questionnaire |
-| Checks | Per-level counts reconcile | Imported and trusted |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-4-frameworks).
 
 ## The trap
 
@@ -139,10 +122,12 @@ Rhys keeps the levels from the standard, the mapping columns from the mapping, a
 
 ## Checkpoint
 
-- Do you have one control register, built from 05-138 issue 4 itself?
-- Are other frameworks columns on that register, not separate spreadsheets?
-- Do your per-level counts reconcile to 3, 101, 139 and 144?
-- Do you say "mapped to", never "adopted", in bids and contracts?
-- Is your own mapping for CIS Controls, if you use them, labelled as yours?
+| | Good enough | Not yet |
+|---|---|---|
+| Record | One register, from the standard | One spreadsheet per framework |
+| Mappings | Columns on the register, sourced. Any CIS mapping labelled as your own | Separate sheets with their own answers |
+| Wording | "Mapped to", in bids and contracts too | "Adopted" |
+| Evidence | Held once, referenced many times | Collected afresh for each questionnaire |
+| Checks | Per-level counts reconcile to 3, 101, 139 and 144 | Imported and trusted |
 
-If yes, you think in one framework and translate the rest. Next: [why "we follow 800-53" says nothing](20-why-we-follow-800-53-says-nothing.md).
+If the middle column describes you, you think in one framework and translate the rest. Next: [why "we follow 800-53" says nothing](20-why-we-follow-800-53-says-nothing.md).

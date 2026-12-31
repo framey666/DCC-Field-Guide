@@ -112,23 +112,7 @@ flowchart TB
 
 **5. Decide whether to certify before a contract makes you.** The highest level in your list is your floor. If the list is empty, MOD's 2026 request still points you at Level 0. Whether to aim higher is a commercial choice, covered in [Chapter 16](16-choosing-the-level.md).
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Assurance register | Every contract and questionnaire, its stated level or profile, its anniversary and its owner | Level decision, Chapter 3, Chapter 12 |
-| Level floor | The highest level any current contract needs, with the source for each | Chapter 16, scoping in Chapter 7 |
-| SAQ contradictions list | Questions answered differently across contracts, with the true current answer | Evidence pack, Chapter 8 |
-| Ring-fence list | Answers that depended on narrow, data-centred scope | Scoping, Chapter 7 |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Assurance register | Every DEFCON 658 contract listed, with level, source and anniversary | "Bids keep a list somewhere" |
-| Level floor | One stated level, traced to the contract that requires it | "Level 3, obviously" |
-| Old answers | Read side by side; contradictions resolved and the true answer recorded | Copied forward from last year |
-| Understanding | You can explain in two sentences what DCC proves and what it doesn't | "We've got DCC, so the product is secure" |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-1-theory).
 
 ## The trap
 
@@ -143,10 +127,6 @@ The third is assuming the old scope carries across. Under issue 3, a supplier an
 The short version: one certificate now does what a stack of questionnaires used to, and a buyer has to accept it at the right level ([ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf), para 6). That makes the certificate a qualifying fact, not marketing. If you have it, say so plainly, with the level and the date. If you don't, say what level you're working towards and when, because the buyer may accept an improvement plan instead.
 
 Never describe the product as certified. DCC certifies the organisation. Part 3 covers how to write this into a bid.
-
-## A note on frameworks
-
-DCC certifies against one standard: Def Stan 05-138 issue 4. That is the framework of record for this book. MOD publishes a [mapping from issue 4 to other frameworks](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), which helps you reuse ISO/IEC 27001 and Cyber Essentials evidence. NIST SP 800-171 and the CIS Controls appear later as mapped references, never as replacements for 05-138. Map once, comply many.
 
 ## Aces High corner
 
@@ -174,10 +154,11 @@ Dai, for the record, has not been rebooted since 2014. Nobody is entirely sure h
 
 ## Checkpoint
 
-- Do you have one register of every contract and questionnaire that asks about your security, with the level each needs?
-- Can you name the contract that sets your level floor?
-- Have you read your old SAQ answers side by side and resolved the contradictions?
-- Do you know which of those answers relied on a narrow, data-centred scope?
-- Can you explain, in two sentences, what DCC proves and what it doesn't?
+| | Good enough | Not yet |
+|---|---|---|
+| Assurance register | Every contract and questionnaire that asks about your security, with level, source and anniversary | "Bids keep a list somewhere" |
+| Level floor | One stated level, traced to the contract that requires it | "Level 3, obviously" |
+| Old answers | Read side by side; contradictions resolved, and the ones that relied on a narrow, data-centred scope marked | Copied forward from last year |
+| Understanding | You can explain in two sentences what DCC proves and what it doesn't | "We've got DCC, so the product is secure" |
 
-If yes, you know where you stand and why the ground moved. Next: [translating MOD language](02-translating-mod-language.md) into plain security terms.
+If the middle column describes you, you know where you stand and why the ground moved. Next: [translating MOD language](02-translating-mod-language.md) into plain security terms.

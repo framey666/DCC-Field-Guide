@@ -73,25 +73,7 @@ Second, and this is the one that catches bid teams: your tender response may not
 
 7. **Hand over what you promised.** Everything in the submitted response that carries contract weight goes to the security team as a list, with owners. That's [Chapter 17](17-the-handover.md).
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Precedence note | One paragraph per bid: is the response incorporated, and where does it rank? | Bid review, security sign-off |
-| Requirements extract | The DEFCONs, SAL aspects, DCC level and any security asks in the statement of work, in one list | Security lead, answer drafting |
-| Security commitments list | Every security sentence in the submitted response, with an owner and evidence status | Handover ([Chapter 17](17-the-handover.md)) |
-| Clarification log | Questions raised on security conflicts, with the customer's answers | Contract, handover |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Precedence | Checked in week one | Discovered after award |
-| SAL and level | With the security lead from the start | Read at the red team review |
-| Answers | Each one evidenced today, or a dated plan | Reused from a previous bid unchecked |
-| Scope of promise | Matches what was asked | Volunteers extras to score points |
-| Conflicts | Raised as clarification questions | Left for delivery to sort out |
-| Ownership | Every commitment has a named owner | "Security will handle it" |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-3-for-bid-managers).
 
 ## The trap
 
@@ -110,10 +92,6 @@ This whole part is for you, but here's the short version for your bid checklist:
 - Can every security sentence be evidenced today, or is it written as a dated plan?
 - Has every reused answer been checked by the person who'll evidence it?
 - Has every conflict been raised as a clarification question?
-
-## A note on frameworks
-
-The contract's framework is Def Stan 05-138 issue 4, through DEFCON 658. If a statement of work or a customer question names another framework, such as NIST SP 800-171, CIS Controls or ISO/IEC 27001, that's an extra requirement at level 4, not a replacement for 05-138. Answer the question asked, say how it relates to your 05-138 controls, and don't claim to have "adopted" a framework you haven't been certified against.
 
 ## Aces High corner
 
@@ -141,11 +119,14 @@ For the two live contracts, Bethan takes it to the customers, with a proposed co
 
 ## Checkpoint
 
-- Do you know, for each bid, whether the tender response is incorporated into the contract?
-- Does the security lead get the SAL and the required DCC level in week one?
-- Can every security sentence in the response be evidenced today, or is it a dated plan?
-- Has every reused answer been traced to its origin and checked?
-- Are conflicts between the documents raised as clarification questions?
-- Have you checked live contracts for the same reused answers?
+| | Good enough | Not yet |
+|---|---|---|
+| Precedence | Checked in week one, including whether your response becomes part of the contract | Discovered after award |
+| SAL and level | With the security lead in week one | Read at the red team review |
+| Answers | Each one evidenced today, or a dated plan | Reused from a previous bid unchecked |
+| Live contracts | Checked for the same reused answers | "That one's already signed" |
+| Scope of promise | Matches what was asked | Volunteers extras to score points |
+| Conflicts | Raised as clarification questions | Left for delivery to sort out |
+| Ownership | Every commitment has a named owner | "Security will handle it" |
 
-If yes, your bid promises sit inside your contract instead of on top of it. Next: [issue 3 versus issue 4 in a bid](14-issue-3-versus-issue-4-in-a-bid.md).
+If the middle column describes you, your bid promises sit inside your contract instead of on top of it. Next: [issue 3 versus issue 4 in a bid](14-issue-3-versus-issue-4-in-a-bid.md).

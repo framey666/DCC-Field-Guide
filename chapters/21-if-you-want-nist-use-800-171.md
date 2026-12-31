@@ -35,7 +35,7 @@ You need a suit for a wedding. You could buy a bolt of cloth and a pattern book 
 
 **It's a sensible size.** 97 requirements in Rev 3. That's a set one organisation can own, evidence and understand, which matters more than completeness.
 
-**It's already mapped.** The MOD's own mapping links 124 of the 05-138 controls to 800-171 Rev 3. If a customer wants to see your controls in NIST terms, much of the translation exists. (Author's view: a mapping helps you explain, not prove. The MOD's warning about scope applies.)
+**It's already mapped.** The MOD's own mapping links 124 of the 05-138 controls to 800-171 Rev 3. If a customer wants to see your controls in NIST terms, much of the translation exists. Some 05-138 rows even read as if drawn from it: replay-resistant authentication in 2215, authentication feedback in 2419 and 2420, mobile code in 2413. (That resemblance is my observation, not a stated source.) (Author's view: a mapping helps you explain, not prove. The MOD's warning about scope applies.)
 
 **It's unavoidable in US work anyway.** If you handle CUI for US defence programmes, DFARS 252.204-7012 and CMMC will bring 800-171 to you whether you like it or not. (At the time of writing, required third-party CMMC assessments are suspended. Self-assessment against 800-171 isn't. The requirement stays; only the checker changes.) Using it as your NIST reference means one NIST set, not two.
 
@@ -65,25 +65,7 @@ You need a suit for a wedding. You could buy a bolt of cloth and a pattern book 
 
 6. **Keep benchmarks underneath.** 800-171's configuration requirements (03.04.01 and 03.04.02 in Rev 3) are where platform benchmarks come in. They're the bridge from requirement to setting.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| NIST requirement note | Is NIST required, and by which clause? | Bid and contract decisions |
-| 800-171 Rev 3 column | From the MOD mapping, on the 05-138 register | Customer questions |
-| 800-171 Rev 2 column, if needed | Your own mapping, labelled, for CMMC | US work |
-| Parameter values | Your organisation-defined parameters, matched to 05-138 evidence | Consistency |
-| Gap note | Where 800-171 is thin and 05-138 covers it | Customer explanations |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Basis | NIST used where a contract requires it | NIST used because it sounds serious |
-| Choice | 800-171, already tailored | 800-53, untailored |
-| Structure | A column on the 05-138 register | A separate NIST programme |
-| Revisions | Rev 3 for MOD mapping, Rev 2 where CMMC needs it, both labelled | One revision assumed to fit all |
-| Gaps | Resilience covered from 05-138 | Assumed covered by 800-171 |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-4-frameworks).
 
 ## The trap
 
@@ -119,10 +101,12 @@ Then Bethan, the operations manager, asks the question she always asks. Does the
 
 ## Checkpoint
 
-- Do you know which contracts genuinely require NIST, and which clause says so?
-- Where NIST is required without a tailored baseline, do you propose 800-171?
-- Is 800-171 a column on your 05-138 register, not a separate programme?
-- Do you know which revision each customer needs, and is each column labelled?
-- Have you covered the resilience areas where 800-171 is thin from your 05-138 controls?
+| | Good enough | Not yet |
+|---|---|---|
+| Basis | NIST used where a contract requires it, and you can name the clause | NIST used because it sounds serious |
+| Choice | 800-171, already tailored | 800-53, untailored |
+| Structure | A column on the 05-138 register | A separate NIST programme |
+| Revisions | Rev 3 for MOD mapping, Rev 2 where CMMC needs it, both labelled | One revision assumed to fit all |
+| Gaps | Resilience covered from 05-138 | Assumed covered by 800-171 |
 
-If yes, you can speak NIST without adopting it. Next: [building the canonical technical control set](22-building-the-canonical-technical-control-set.md).
+If the middle column describes you, you can speak NIST without adopting it. Next: [building the canonical technical control set](22-building-the-canonical-technical-control-set.md).

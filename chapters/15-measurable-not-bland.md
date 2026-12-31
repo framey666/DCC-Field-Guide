@@ -74,25 +74,9 @@ A word on the first row. Once you hold DCC, it answers the organisational questi
 
 6. **Cut what the certificate already says.** If you hold DCC at the required level, quote it once and spend the words elsewhere.
 
-## What you produce
+If you keep only one record from this chapter, keep the metrics register. A number in a bid is only as good as its date. If you quote 97% training completion, someone needs to know it was 97% last quarter, from which system.
 
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Measurable answer library | Rewritten answers, each with control, metric, owner and evidence source | Every bid |
-| Metrics register | The numbers you quote, where they come from and when they were last checked | Bid reviews, handover |
-| Bland-word checklist | The search terms and what to do with each hit | Bid review |
-
-The metrics register matters most. A number in a bid is only as good as its date. If you quote 97% training completion, someone needs to know it was 97% last quarter, from which system.
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Control | Each security sentence maps to a control ID or the certificate | "Our approach is comprehensive" |
-| Metric | Real numbers with a date and source | Invented or aspirational numbers |
-| Owner | Named role | "The team" |
-| Length | Short, because the certificate covers the basics | 500 words restating the obvious |
-| Library | Bland phrases retired | Bland phrases in active use |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-3-for-bid-managers).
 
 ## The trap
 
@@ -102,15 +86,13 @@ The second is over-specifying. "AES-256 on all systems." It's measurable, and it
 
 The third is measuring the organisation when the question is about the solution. Customers increasingly ask how the thing you're delivering will be secured, not how your company is run. DCC answers the second. The first needs its own measurable commitments, and that's the subject of Part 4.
 
+The fourth is claiming somebody else's framework. If a customer asks for NIST SP 800-171 or CIS Controls references, give them as a mapping from your 05-138 controls. Don't say you've "adopted" a framework you haven't been certified against.
+
 ## For bid managers
 
 If you only change one habit, make it this: before any security sentence goes into a bid, ask "which control, what number, whose name?" If any of the three is missing, the sentence isn't finished.
 
 And keep the metrics register with the bid, not in someone's head. When the customer asks for evidence in month nine, you'll want to know where 97% came from.
-
-## A note on frameworks
-
-The control IDs in this chapter are from Def Stan 05-138 issue 4, the only framework DCC certifies. If a customer asks for NIST SP 800-171 or CIS Controls references, give them as a mapping from your 05-138 controls, using the MOD's [mapping document](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4) where it covers them. Don't say you've "adopted" a framework you haven't been certified against.
 
 ## Aces High corner
 
@@ -138,10 +120,13 @@ The metrics register gets a new line: leavers disabled on last working day, sour
 
 ## Checkpoint
 
-- Have you searched your bid library for bland words and rewritten the hits?
-- Does every security sentence name a control or the certificate, a metric and an owning role?
-- Are your metrics real, dated and sourced, with a register to prove it?
-- Have you avoided over-specifying where an exception exists?
-- Have you used the space the certificate frees up for how you'll secure this delivery?
+| | Good enough | Not yet |
+|---|---|---|
+| Control | Each security sentence maps to a control ID or the certificate | "Our approach is comprehensive" |
+| Metric | Real numbers with a date and source, held in a register | Invented or aspirational numbers |
+| Owner | Named role | "The team" |
+| Exceptions | Stated, so the promise is one you can keep | "All systems, at all times" |
+| Length | Short on the basics, because the certificate covers them. The space goes on how you'll secure this delivery | 500 words restating the obvious |
+| Library | Searched, and bland phrases retired | Bland phrases in active use |
 
-If yes, your security section scores on substance. Next: [choosing the level](16-choosing-the-level.md).
+If the middle column describes you, your security section scores on substance. Next: [choosing the level](16-choosing-the-level.md).

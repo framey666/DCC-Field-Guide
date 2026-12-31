@@ -19,10 +19,10 @@ A field guide to getting and keeping Defence Cyber Certification (DCC), written 
 ## Part 1: Theory
 
 1. [Why DCC exists](chapters/01-why-dcc-exists.md). What it replaced, and why self-assessment per contract stopped being enough.
-2. [Translating MOD language](chapters/02-translating-mod-language.md). Risk assessment, Cyber Risk Profile, DEFCON 658, Security Aspects Letter, in plain security terms.
+2. [Translating MOD language](chapters/02-translating-mod-language.md). How the terms in a contract fit together, and the two that get confused: the Cyber Risk Profile and the Security Aspects Letter. The phrasebook itself is in the glossary.
 3. [How the level is set](chapters/03-how-the-level-is-set.md). The contract's risk profile decides it, not the supplier's ambition.
 4. [Def Stan 05-138 issue 4 underneath](chapters/04-def-stan-05-138-issue-4.md). Control structure, and the shift from protecting MOD data to whole-organisation resilience.
-5. [Issue 3 to issue 4: how hard is it really?](chapters/05-issue-3-to-issue-4.md) Plain-language migration guide. Controls are the smaller step; scope is the big one. Reuse of ISO 27001 and Cyber Essentials via the MOD mapping.
+5. [Issue 3 to issue 4: how hard is it really?](chapters/05-issue-3-to-issue-4.md) Plain-language migration guide. Controls are the smaller step; scope is the big one. Reuse of ISO 27001 and Cyber Essentials via the MOD mapping. Includes contracts that still name an issue 3 profile: issue 4 stays the record, issue 3 is a second mapping column, one set of evidence.
 6. [Who assesses you](chapters/06-who-assesses-you.md). Certification bodies, what they look for, and how a certificate is reused across contracts.
 
 ## Part 2: Practice
@@ -30,7 +30,7 @@ A field guide to getting and keeping Defence Cyber Certification (DCC), written 
 Each chapter maps requirements to the evidence an assessor accepts, not just the control wording.
 
 7. [Scoping](chapters/07-scoping.md). Draw the boundary first. Includes the parent-company problem: shared HR, payroll, finance, service desk and identity. If the group service desk can reset a defence engineer's password, it is in scope.
-8. [Building the evidence pack](chapters/08-building-the-evidence-pack.md). What good looks like, what gets marked down, how to keep it current. Includes contracts that still name an issue 3 profile: issue 4 stays the record, issue 3 is a second mapping column, one set of evidence.
+8. [Building the evidence pack](chapters/08-building-the-evidence-pack.md). What good looks like, what gets marked down, how to keep it current.
 9. [Assessment day](chapters/09-assessment-day.md). Preparation, interviews, sampling, handling findings.
 10. [The last mile to Level 3](chapters/10-the-last-mile-to-level-3.md). The hardest controls, why they bite, and the evidence that closes them. Framing line (author's view): "Level 2 is the wall: breadth. Level 3 is the cliff edge: one partial control and you fall back to Level 2, then pay someone to watch at 3 a.m. to stay there." Level 1 to Level 2 adds 41 controls, Cyber Essentials Plus among them, and swaps 3 for stronger versions, a net 38 (101 to 139). Level 2 to Level 3 adds 6 controls and drops 1, a net 5 (139 to 144), but the swap, 3102 for 3101, moves to continuous monitoring, which in practice means a SOC or managed detection service. The cost of Level 3 is ongoing operation, not a one-off build. The pass bar also jumps: Levels 1 and 2 pass at 80 per cent of points per objective with no control scored 0, but Level 3 needs every control fully met, and the only route is a hybrid Level 2 and 3 assessment that falls back to Level 2 if the Level 3 bar is missed ([IASME DCC Applicant Guide v2.2](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf)). Not argued from pass rates, which are not published. Link to Secure by Design chapter 5 for the level table rather than repeating it.
 11. [Flowing down to subcontractors](chapters/11-flowing-down-to-subcontractors.md). Matching their level to the risk they carry.
@@ -152,6 +152,8 @@ Optional third company on a different cloud, for example a small software house,
 | 2026-12-18 | Chapter 10 framing revised after reading the IASME Applicant Guide v2.2 scoring rules: Level 2 is the wall: breadth. Level 3 is the cliff edge: one partial control and you fall back to Level 2, then pay someone to watch at 3 a.m. to stay there. Combines the breadth argument with the Level 3 pass bar |
 | 2026-12-18 | Middle layer: present both 800-171 and CIS Controls with pros and cons; no winner for now |
 | 2026-12-18 | Chapter 10 line softened: "...then pay someone to watch at 3 a.m. to stay there." IASME says 3102 does not necessarily need a staffed 24x7 SOC; the body says most suppliers will buy outsourced MDR, not build a SOC. |
+| 2026-12-31 | Shorten the book. "Good enough" and "Checkpoint" merged; "What you produce" moved to one appendix; "A note on frameworks" kept in Part 4 only; Chapter 2 phrasebook moved to the glossary; issue 3 contracts moved from Chapter 8 to Chapter 5 |
+| 2026-12-31 | Chapter 22 keeps both its decision table and its flowchart for now. Review later whether it needs both |
 
 ### Open questions
 
@@ -161,5 +163,5 @@ Optional third company on a different cloud, for example a small software house,
 
 - [x] Verify the per-level control lists against the Def Stan 05-138 issue 4 text (done 2026-12-18: counts 3 / 101 / 139 / 144 reproduce exactly from Table 1).
 - [ ] If IASME still publishes no DCC pass rates by level, request them from IASME and update chapter 10 and the evidence table.
-- [ ] Ask MOD (CyDR) or IASME whether a DCC certificate satisfies a contract that still names an issue 3 profile. ISN 2026/02 covers issue 4 onwards only. Update chapter 8 with the answer.
+- [ ] Ask MOD (CyDR) or IASME whether a DCC certificate satisfies a contract that still names an issue 3 profile. ISN 2026/02 covers issue 4 onwards only. Update chapter 5 with the answer.
 - [ ] Ask IASME whether partial controls are tolerated at Level 3 in practice (the Applicant Guide v2.2 says every control must be fully met, but assessors may adjust scores by a point), and update chapter 10 with the answer.

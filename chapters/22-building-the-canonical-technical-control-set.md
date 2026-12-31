@@ -114,7 +114,7 @@ flowchart TD
     L --> M
 ```
 
-Three notes on reading it. The issue 3 branch is the short version of [Chapter 8](08-building-the-evidence-pack.md): issue 4 stays the record, issue 3 is one extra column, and the evidence is the same. "Either is fine" is a real answer, not a cop-out. If nothing mandates NIST and you have no strong preference, the worst choice is spending a quarter deciding. Pick, write it down, move on. And every path that ends in a middle layer runs on into the baseline layer, because whichever middle layer you choose, settings come from somewhere. The routes and the flowchart are my view. The ISN and contract facts are established.
+Three notes on reading it. The issue 3 branch is the short version of [Chapter 5](05-issue-3-to-issue-4.md#when-the-contract-still-says-issue-3): issue 4 stays the record, issue 3 is one extra column, and the evidence is the same. "Either is fine" is a real answer, not a cop-out. If nothing mandates NIST and you have no strong preference, the worst choice is spending a quarter deciding. Pick, write it down, move on. And every path that ends in a middle layer runs on into the baseline layer, because whichever middle layer you choose, settings come from somewhere. The routes and the flowchart are my view. The ISN and contract facts are established.
 
 ## What a CIS middle layer looks like
 
@@ -171,26 +171,7 @@ Four 05-138 controls, followed down to settings on two platforms. The 800-171 co
 
 Read across any row and you can answer an assessor in 05-138, a US prime in NIST or an MSP in CIS terms, all with the same evidence.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Middle-layer decision | Which option, and why | Governance, future security leads |
-| Platform list | Every in-scope platform and its chosen baseline | IT build standards |
-| Trace table | 05-138 to middle layer to baseline, grouped | DCC evidence, customer questions |
-| Deviation register | One line per setting not applied | Assessment, risk register |
-| Exception register | Platforms with no baseline, with compensating controls | Assessment, Level 3 planning |
-| Drift reports | Regular checks that settings hold | Evidence for 2401 and 2418 |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Traceability | Every setting group traces to a 05-138 row | Settings applied "because the benchmark says so" |
-| Middle layer | One, chosen and written down. At Level 0 or 1, a written decision to need none | Both, or none by default at Level 2 or above |
-| Baselines | One per platform, maintained | One for Windows, nothing for cloud |
-| Deviations | One line each, with owner | Silent |
-| No-baseline kit | Exception, compensating controls, segmentation | Ignored, or claimed as compliant |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-4-frameworks).
 
 ## The trap
 
@@ -230,10 +211,13 @@ Both are put back. The finance director's request goes on the deviation register
 
 ## Checkpoint
 
-- Does every technical control trace to a row on your 05-138 register?
-- Have you chosen one middle layer and written down why?
-- Does every in-scope platform have a named baseline, or a documented exception?
-- Are deviations recorded one line each, with an owner?
-- Do you measure drift, and act on it, including on senior people's machines?
+| | Good enough | Not yet |
+|---|---|---|
+| Traceability | Every setting group traces to a 05-138 row | Settings applied "because the benchmark says so" |
+| Middle layer | One, chosen and written down. At Level 0 or 1, a written decision to need none | Both, or none by default at Level 2 or above |
+| Baselines | One per in-scope platform, maintained | One for Windows, nothing for cloud |
+| Deviations | One line each, with owner | Silent |
+| No-baseline kit | Exception, compensating controls, segmentation | Ignored, or claimed as compliant |
+| Drift | Measured and acted on, including on senior people's machines | Checked at build, never since |
 
-If yes, you can follow any setting up to the standard, and any control down to the estate. That's the end of Part 4. Part 5 puts it all together in worked examples, starting with [the lost bid](23-example-a-the-lost-bid.md).
+If the middle column describes you, you can follow any setting up to the standard, and any control down to the estate. That's the end of Part 4. Part 5 puts it all together in worked examples, starting with [the lost bid](23-example-a-the-lost-bid.md).
