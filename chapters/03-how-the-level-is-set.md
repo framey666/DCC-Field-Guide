@@ -104,25 +104,7 @@ A worked phrase that tends to land well with a prime: "Could you confirm the Ris
 
 **7. Decide whether you need a CIP.** If a contract starts before you can certify at its level, prepare a Cyber Improvement Plan with honest dates, and agree it with the buyer. The [MOD's template](https://www.gov.uk/government/publications/cyber-improvement-plan-cip) asks which level you'll reach and when, not which controls you're missing. Keep the gap list anyway, because it's the only way to know whether the date is true, and the buyer can ask for information on progress. Under the template's terms, once a date passes the buyer has its full contractual rights back.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Level register | Per contract: CSM v4 level, RAR, Authority, date assessed, next anniversary | Assurance register, Chapter 12 |
-| Level floor statement | The highest current level, and the contract that sets it | Scoping in Chapter 7, the DCC application |
-| Pipeline forecast | Expected levels for bids in the next 18 months | Level decision, Chapter 16 |
-| Level queries | Questions raised about levels, with answers | Contract file |
-| Cyber Improvement Plan | If needed: the level you'll reach and by when, with any interim levels, on the MOD template. The gaps and their owners stay in your own plan | Contract schedule, Chapter 10 |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Levels | Every contract has a v4 level and RAR, with its source | "Most of them are about Level 2" |
-| Authority | Each subcontract's level traced to the prime's own Risk Assessment | "The prime said Level 3, so we're Level 3" |
-| Floor | One level, one named contract, one date | "Level 3. The MD wants Level 3" |
-| Pipeline | Next 18 months of levels known, from bids and primes | Finding out at tender |
-| Disagreements | Raised as questions about inputs, with answers on file | Argued from your own risk register |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-1-theory).
 
 ## The trap
 
@@ -139,10 +121,6 @@ The contract sets the level. The supplier doesn't, and neither does the classifi
 If you're subcontracting, you are now the Authority. You run a Risk Assessment for each subcontract, rather than copying your own level down. A proportionate level widens your pool of subcontractors; a copied one shrinks it to the firms who can afford your security.
 
 If your certificate is below the level the bid needs, say so, and offer a Cyber Improvement Plan with dates. The buyer decides whether to accept it, but a plan with dates is a better answer than silence.
-
-## A note on frameworks
-
-There's nothing to map here. The level is set by MOD's Cyber Security Model and expressed in Def Stan 05-138 issue 4, which is the framework of record. NIST SP 800-53 has its own way of setting a baseline, through FIPS 199 categorisation of a system, and people sometimes try to read one across to the other. They answer different questions: NIST rates the impact of one system, the CSM rates a supplier against a contract. The rough crosswalk in the [appendix](28-appendix-800-53-crosswalk.md) is labelled unofficial for that reason.
 
 ## Aces High corner
 
@@ -175,10 +153,13 @@ The finding nobody expected was that the managing director was right, for the wr
 
 ## Checkpoint
 
-- Does every contract have a CSM v4 level and RAR on file, with the Authority named?
-- Have you asked whether each subcontract level was assessed, rather than inherited?
-- Can you name the contract that sets your floor today?
-- Do you know the levels your pipeline will need in the next 18 months?
-- If you'll be short at contract start, do you have a Cyber Improvement Plan with dates?
+| | Good enough | Not yet |
+|---|---|---|
+| Levels | Every contract has a v4 level and RAR, with its source | "Most of them are about Level 2" |
+| Authority | Each subcontract's level traced to the prime's own Risk Assessment, not inherited | "The prime said Level 3, so we're Level 3" |
+| Floor | One level, one named contract, one date | "Level 3. The MD wants Level 3" |
+| Pipeline | Next 18 months of levels known, from bids and primes | Finding out at tender |
+| Shortfall | A Cyber Improvement Plan with dates, if you'll be short at contract start | "We'll be fine by then" |
+| Disagreements | Raised as questions about inputs, with answers on file | Argued from your own risk register |
 
-If yes, you know what level you need and why. Next: [Def Stan 05-138 issue 4 underneath](04-def-stan-05-138-issue-4.md), which is what that level actually asks of you.
+If the middle column describes you, you know what level you need and why. Next: [Def Stan 05-138 issue 4 underneath](04-def-stan-05-138-issue-4.md), which is what that level actually asks of you.

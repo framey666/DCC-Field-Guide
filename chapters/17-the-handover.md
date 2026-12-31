@@ -71,26 +71,7 @@ flowchart LR
 
 8. **Close the loop.** At renewal or rebid, the register is the evidence of what you promised and what you delivered. A bid team that can say "we committed to these twelve things and here's the proof we did them" has a better answer than any adjective.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Commitment register | Every security commitment, with source, control, owner, evidence, frequency and due date | Security team's plan, customer reporting |
-| Conflict log | Clashes between contracts, or with certification rules, and how each was resolved | Commercial, certification body |
-| Handover record | Who attended, what was accepted, what went to commercial | Audit trail |
-| Flow-down pack | The conditions each subcontract must carry | Purchasing |
-| CIP tracker | Milestones from any CIP, with status | Customer reporting, certification planning |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Timing | Handover booked before submission | Contract forwarded "FYI" |
-| Coverage | All six kinds of commitment | DCC level only |
-| Mapping | Control, owner, evidence, frequency, due date | A list of sentences |
-| Conflicts | Checked against other contracts and certification rules | Found by the customer |
-| Ownership | Owners accept in the meeting | "Security will pick it up" |
-| Afterlife | Register used at renewal and rebid | Bid folder archived |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-3-for-bid-managers).
 
 ## The trap
 
@@ -109,10 +90,6 @@ Your bid isn't finished at submission. It's finished at handover. Three things m
 - Turn up, and explain why you wrote what you wrote.
 
 The security team that receives a clear handover is also the team that will help you write the next bid. That's not a coincidence.
-
-## A note on frameworks
-
-The commitment register maps to Def Stan 05-138 issue 4 control IDs, because that's what DCC assesses. If the contract also names NIST SP 800-171, CIS Controls or another framework, map those commitments to 05-138 first, then note the other reference. One register, one framework of record, several views.
 
 ## Aces High corner
 
@@ -138,11 +115,13 @@ The commitment register goes live with 29 entries. Every one has an owner who's 
 
 ## Checkpoint
 
-- Is the handover booked before the bid is submitted?
-- Does it cover all six kinds of commitment, from what was signed rather than what was sent?
-- Is each commitment mapped to a control, an owner, evidence, a frequency and a due date?
-- Have you checked for conflicts with other contracts and with your certification rules, including what's in your evidence pack?
-- Do owners accept their commitments in the meeting, with anything unmeetable sent to commercial?
-- Does the register live with security and get used at renewal?
+| | Good enough | Not yet |
+|---|---|---|
+| Timing | Handover booked before submission | Contract forwarded "FYI" |
+| Coverage | All six kinds of commitment, from what was signed rather than what was sent | DCC level only |
+| Mapping | Control, owner, evidence, frequency, due date | A list of sentences |
+| Conflicts | Checked against other contracts, certification rules and what's in your evidence pack | Found by the customer |
+| Ownership | Owners accept in the meeting; anything unmeetable goes to commercial | "Security will pick it up" |
+| Afterlife | Register lives with security, and is used at renewal and rebid | Bid folder archived |
 
-If yes, your bid promises have become a plan. That's the end of Part 3. Part 4 is the author's view on frameworks and the technical control set, and starts with [two strands](18-two-strands.md).
+If the middle column describes you, your bid promises have become a plan. That's the end of Part 3. Part 4 is the author's view on frameworks and the technical control set, and starts with [two strands](18-two-strands.md).

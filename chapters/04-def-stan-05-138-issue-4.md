@@ -133,23 +133,7 @@ Where the standard is specific, take note: penetration testing (2403) carries a 
 
 **6. Read the standard alongside ISN 2026/01.** The covering text has changed even if the table hasn't.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Control register | Every control at your target level, by principle, with an owner | Evidence pack (Chapter 8), gap analysis (Chapter 5) |
-| Principle owner list | One named owner per principle | Governance, assessment day (Chapter 9) |
-| Interpretation list | Controls that may need a proportionate reading, with your reasoning | Certification Body, Authority, scoping (Chapter 7) |
-| Business-critical operations statement | First draft of what your business can't run without | Scoping (Chapter 7) |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Register | Built from Table 1's level columns; row count matches the level | Built from a blog post's list |
-| Owners | One owner per principle, including non-IT owners | "IT owns DCC" |
-| Interpretations | Listed, reasoned and raised early | Discovered on assessment day |
-| Scope words | You can explain "business-critical operations" and "Data" without mentioning MODII | "It's about where the MOD data is" |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-1-theory).
 
 ## The trap
 
@@ -164,10 +148,6 @@ The third is the data reflex. People trained on issue 3 still ask "does this sys
 The standard is organised into four objectives that match the NCSC Cyber Assessment Framework, which many buyers know. Level 1 is hygiene across the organisation. Level 2 adds governance, testing, monitoring and incident response. Level 3 adds continuous monitoring and threat intelligence, which are ongoing services rather than one-off projects.
 
 When a bid asks about your organisational security, the honest answer is your DCC level and its scope. Don't recite controls. Don't promise controls from a higher level unless you've costed running them.
-
-## A note on frameworks
-
-Def Stan 05-138 issue 4 is the framework of record. Its structure follows the NCSC CAF's objectives and principles, which makes the CAF a natural lens for reading it. MOD publishes a [mapping from issue 4 to other frameworks](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), which [Chapter 5](05-issue-3-to-issue-4.md) uses to reuse ISO/IEC 27001 and Cyber Essentials evidence. Several rows read as if drawn from NIST SP 800-171 (replay-resistant authentication in 2215, obscured authentication feedback in 2419 and 2420, mobile code in 2413). That's the author's observation, not a stated source, but it is useful later when Part 4 maps 800-171 and the CIS Controls back to 05-138. Mapped references, never replacements. Map once, comply many.
 
 ## Aces High corner
 
@@ -199,10 +179,11 @@ And one is 4202, the Level 3 redundancy control. Bethan reads it and thinks of D
 
 ## Checkpoint
 
-- Have you built your control register from Table 1's level columns, with the right row count?
-- Does each principle have an owner who can change how that part of the business runs?
-- Do you know which controls belong outside IT, and have those owners been told?
-- Have you listed the controls that may need a proportionate interpretation?
-- Can you explain issue 4's scope without using the words "MOD data"?
+| | Good enough | Not yet |
+|---|---|---|
+| Register | Built from Table 1's level columns; row count matches the level | Built from a blog post's list |
+| Owners | One per principle, who can change how that part of the business runs. The ones outside IT have been told | "IT owns DCC" |
+| Interpretations | Listed, reasoned and raised early | Discovered on assessment day |
+| Scope words | You can explain "business-critical operations" and "Data" without mentioning MODII | "It's about where the MOD data is" |
 
-If yes, you know what the standard is asking and who has to answer. Next: [Issue 3 to issue 4](05-issue-3-to-issue-4.md), and how big the gap really is.
+If the middle column describes you, you know what the standard is asking and who has to answer. Next: [Issue 3 to issue 4](05-issue-3-to-issue-4.md), and how big the gap really is.

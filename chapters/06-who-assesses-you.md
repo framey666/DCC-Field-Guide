@@ -162,26 +162,7 @@ The entity rule is the one to watch. A certificate held by your sister company o
 
 **7. If you're aiming for Level 3, plan for the hybrid.** Prepare all 145 controls, and know in advance what Level 2 alone would mean for your contracts.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| CB shortlist and quotes | Two or three licensed CBs, quoted on the same inputs | Contract with the CB |
-| Relationship register | Every past service from any CB or its affiliates | Conflict of interest statement |
-| Conflict of interest statement | Signed by you and the CB; names affected controls | Assessment file |
-| Assessment plan | Agreed clarification rounds, practical dates, site visit | Chapter 9 |
-| Evidence repository | Hosted by you, access-controlled, retained for at least three and a half years | Chapter 8, attestation, recertification |
-| Archive hash | SHA-256 of the final compressed submission | Attestation, moderation |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Choice of CB | Licensed for your level; relationships declared; quoted on the same basis as others | "The CE+ people said they'd do it" |
-| Independence | Implementation help, if any, from a separate provider | CB drafting your answers |
-| Planning | Clarification rounds, practical dates and site visit agreed at the start | Practical session booked for one afternoon |
-| Evidence | Stored on your systems, retained for three and a half years, protected from deletion | In someone's personal drive |
-| Level 3 | Hybrid planned; Level 2 fallback understood | Level 3 or nothing |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-1-theory).
 
 ## The trap
 
@@ -196,10 +177,6 @@ The third is losing the evidence. The assessment passes. Eighteen months later I
 DCC is assessed by independent Certification Bodies licensed by IASME, which runs the scheme for MOD. A certificate is valid for three years, with annual attestations, and covers every contract at its level or below. Buyers must accept it.
 
 Two things to check before you quote a certificate in a bid. Is it held by the legal entity that will sign the contract? A parent's or sister company's certificate doesn't count unless a group arrangement was approved. And is it current? Ask your security lead for the certificate itself and its expiry, rather than taking it from last year's bid.
-
-## A note on frameworks
-
-DCC assesses against Def Stan 05-138 issue 4 alone. Assessors may recognise evidence prepared for other frameworks, and IASME's guide encourages following NCSC and NPSA guidance, but the score is against the 05-138 controls. If your evidence was written for ISO/IEC 27001, NIST SP 800-171 or the CIS Controls, re-point it at the 05-138 control ID it supports and say which part of the document meets which question. Map once, comply many, but show the map.
 
 ## Aces High corner
 
@@ -225,11 +202,13 @@ The CB's practical phase will include a site visit, because the scope now includ
 
 ## Checkpoint
 
-- Is your chosen CB licensed for your target level, and have you checked assessor clearance if needed?
-- Have you declared every past relationship with that CB and its affiliates?
-- Is anyone who's helping you build controls or write answers separate from the CB marking them?
-- Have you agreed clarification rounds, practical session time and any site visit in advance?
-- Will your evidence archive survive, unchanged, for three and a half years?
-- If you're aiming for Level 3, do you know what a Level 2 result from the hybrid would mean for your contracts?
+| | Good enough | Not yet |
+|---|---|---|
+| Choice of CB | Licensed for your level, with assessor clearance checked if needed; quoted on the same basis as others | "The CE+ people said they'd do it" |
+| Relationships | Every past one with the CB and its affiliates declared | "They only did our CE+" |
+| Independence | Implementation help, if any, from a separate provider | CB drafting your answers |
+| Planning | Clarification rounds, practical dates and site visit agreed at the start | Practical session booked for one afternoon |
+| Evidence | Stored on your systems, retained unchanged for three and a half years | In someone's personal drive |
+| Level 3 | Hybrid planned; you know what a Level 2 result would mean for your contracts | Level 3 or nothing |
 
-If yes, you know who's assessing you, how and against what. That's the end of Part 1. Part 2 starts with the hard part: [scoping](07-scoping.md).
+If the middle column describes you, you know who's assessing you, how and against what. That's the end of Part 1. Part 2 starts with the hard part: [scoping](07-scoping.md).

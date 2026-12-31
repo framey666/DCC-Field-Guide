@@ -105,24 +105,7 @@ flowchart TB
 
 **6. Book the hybrid reassessment.** You can't move up by assessing only the added controls; it's a full assessment of all 145.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Partials register | Every partial from the Level 2 report, classified, with an owner and a fix | Gap plan, Example C |
-| Level 3 cost model | The six new controls: build or buy, one-off and annual cost | Board decision, Chapter 16 |
-| Legacy decision record | For each technical-limit partial: options considered, choice, and the CB's view | Assessment, Chapter 12 |
-| Readiness review | Evidence that every control is fully met and the new ones have run a cycle | Reassessment booking |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Gap definition | Every Level 2 partial listed alongside the six new controls | "It's five controls" |
-| Legacy | A decision on each hard partial, discussed with the CB | Hoping the assessor is lenient |
-| 3102 | 24x7 detection and response defined, operating and tested, with coverage reviewed | A monitoring tool installed, alerts unread |
-| Cost | Annual running cost known and approved | One-off project budget only |
-| Timing | New controls operated for a full cycle before reassessment | Switched on the month before |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-2-practice).
 
 ## The trap
 
@@ -137,10 +120,6 @@ The third is treating Level 3 as a one-off. The certificate is won, the budget l
 Level 3 is pass or fail on every control and costs money every year to keep. That makes it a real commercial commitment, not a stretch target. If a bid needs Level 3, check with your security lead that the running cost is approved, not just the assessment fee. If it doesn't, don't promise Level 3 "for the market story" without the same check.
 
 If you hold Level 2 from a hybrid assessment, you can say so honestly: "certified at Level 2; Level 3 reassessment planned for [date]". Buyers can accept a Cyber Improvement Plan at their discretion, and a specific, dated plan is much easier to accept than an aspiration. The [MOD's template](https://www.gov.uk/government/publications/cyber-improvement-plan-cip) records the level you hold, the level you'll reach and the date, so the date is the promise. Set it from the partials register, not from the bid deadline.
-
-## A note on frameworks
-
-These are Def Stan 05-138 issue 4 controls, and the framework of record decides what Level 3 means. MOD's mapping document links several of them to NIST SP 800-171 Rev 3 and to the enhanced requirements in SP 800-172. For example, it maps 3102 to 800-171 3.3.1 to 3.3.3 and 3.12.3, and to 800-172 3.6.1e and 3.6.2e. If you already run a NIST-shaped monitoring programme, that's where your evidence will come from. The CIS Controls cover similar ground in their own structure. Part 4 sets out both middle-layer options without picking a winner.
 
 ## Aces High corner
 
@@ -175,11 +154,13 @@ How the year goes, and whether the retrofit survives contact with Dai, is [Examp
 
 ## Checkpoint
 
-- Have you listed every partial in your Level 2 report, not just the controls Level 3 adds?
-- Has each hard partial got a decision, discussed with your CB before you commit?
-- Do you know the annual running cost of the six Level 3 controls, and has it been approved?
-- Is 24x7 detection and response defined, operating and tested, with alerts investigated?
-- Will the new controls have run for a full cycle before reassessment?
-- Does your pipeline need Level 3, or would the money do more good at Level 2?
+| | Good enough | Not yet |
+|---|---|---|
+| Need | Your pipeline needs Level 3, and the money wouldn't do more good at Level 2 | "It'll look good on the stand" |
+| Gap definition | Every Level 2 partial listed alongside the six new controls | "It's five controls" |
+| Legacy | A decision on each hard partial, discussed with the CB | Hoping the assessor is lenient |
+| 3102 | 24x7 detection and response defined, operating and tested, with alerts investigated and coverage reviewed | A monitoring tool installed, alerts unread |
+| Cost | Annual running cost known and approved | One-off project budget only |
+| Timing | New controls operated for a full cycle before reassessment | Switched on the month before |
 
-If yes, you know what the last mile costs and whether to walk it. Next: [flowing down to subcontractors](11-flowing-down-to-subcontractors.md).
+If the middle column describes you, you know what the last mile costs and whether to walk it. Next: [flowing down to subcontractors](11-flowing-down-to-subcontractors.md).

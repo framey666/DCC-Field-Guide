@@ -49,4 +49,4 @@ Once 05-138 is the record, every other framework becomes a column beside it. Tha
 
 **Watch the scope.** A mapping says two requirements are about the same thing. It doesn't say your evidence for one covers the other. Your ISO certificate may cover the customer portal while DCC covers the factory. The MOD's own document warns you not to assume, and it's right.
 
-**More in the full book:** [one framework of record](https://framey666.github.io/DCC-Field-Guide/19-one-framework-of-record/), and [contracts that still name issue 3](https://framey666.github.io/DCC-Field-Guide/08-building-the-evidence-pack/).
+**More in the full book:** [one framework of record](https://framey666.github.io/DCC-Field-Guide/19-one-framework-of-record/), and [contracts that still name issue 3](https://framey666.github.io/DCC-Field-Guide/05-issue-3-to-issue-4/).

@@ -81,24 +81,7 @@ The risk in all four isn't the old language itself. It's saying two different th
 
 6. **Spend the writing effort where it still scores.** The certificate answers the organisational question. Customers still ask how you'll secure this particular delivery, which is about the solution, not the organisation. That's where good, measurable writing wins marks ([Chapter 15](15-measurable-not-bland.md)).
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Certification fact sheet | Level, certificate number, scope summary, expiry and attestation dates, CE and CE+ dates | Every bid |
-| CIP costing | Cost and timeline to reach a higher level, agreed with security | Bid cost model, go/no-go |
-| Library clean-up log | Issue 3 answers found, rewritten or retired | Answer library |
-| Scope wording | Approved description of scope, taken from the attestation | Any bid answer that describes your systems |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Level | Known before the ITT, with expiry | Asked about in week four |
-| Gap | CIP costed in the bid model | "We'll sort it after award" |
-| Library | No issue 3 language left | "Moderate profile" in active answers |
-| Consistency | Scope wording matches the attestation | Each bid describes the business differently |
-| Effort | Writing time spent on solution security | Writing time spent dressing up the cyber questionnaire |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-3-for-bid-managers).
 
 ## The trap
 
@@ -118,10 +101,6 @@ Questions to ask at bid qualification:
 - When does our certificate expire, and is an attestation due during the bid or mobilisation?
 - If we need a CIP, what will it cost and how long will it take?
 - Does any part of this bid, or the prime's flow-down, still use issue 3 language?
-
-## A note on frameworks
-
-Issue 4 is the framework of record, and DCC is the way to show it. Mapping to NIST SP 800-171, CIS Controls or ISO/IEC 27001 can help a customer understand your controls, but under ISN 2026/02 it's the DCC certificate, not a mapping, that satisfies DEFCON 658.
 
 ## Aces High corner
 
@@ -149,10 +128,13 @@ Then Gethin searches the answer library for "Moderate". Fourteen hits.
 
 ## Checkpoint
 
-- Do you know your DCC level, certificate number and expiry date before each ITT?
-- Is any CIP costed in the bid model, with security's agreement?
-- Have you retired issue 3 language from your answer library?
-- Does everything you say about scope in a bid match your DCC scope attestation?
-- When a prime sends an old-style questionnaire, do you ask for a v4 Risk Assessment and offer your certificate?
+| | Good enough | Not yet |
+|---|---|---|
+| Level | Known before the ITT, with certificate number and expiry | Asked about in week four |
+| Gap | CIP costed in the bid model, with security's agreement | "We'll sort it after award" |
+| Library | No issue 3 language left | "Moderate profile" in active answers |
+| Consistency | Scope wording matches the attestation | Each bid describes the business differently |
+| Old questionnaires | You offer the certificate and ask the prime for a v4 Risk Assessment | Filled in as if it were 2019 |
+| Effort | Writing time spent on solution security | Writing time spent dressing up the cyber questionnaire |
 
-If yes, you're bidding on the certificate rather than around it. Next: [measurable, not bland](15-measurable-not-bland.md).
+If the middle column describes you, you're bidding on the certificate rather than around it. Next: [measurable, not bland](15-measurable-not-bland.md).

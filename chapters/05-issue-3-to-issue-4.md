@@ -6,7 +6,7 @@ You've done this before. For years you answered Supplier Assurance Questionnaire
 
 The honest answer is that it depends less on the controls than people expect, and more on the scope than anyone wants to hear.
 
-This chapter is a plain-language migration guide. It sets out what actually changed between the issues, explains why there's no neat conversion from old profiles to new levels, and shows how to reuse Cyber Essentials and ISO/IEC 27001 evidence through MOD's own mapping without fooling yourself about what that mapping proves.
+This chapter is a plain-language migration guide. It sets out what actually changed between the issues, explains why there's no neat conversion from old profiles to new levels, and shows how to reuse Cyber Essentials and ISO/IEC 27001 evidence through MOD's own mapping without fooling yourself about what that mapping proves. It ends with what to do if your contract still names an issue 3 profile.
 
 ## What the policy says
 
@@ -116,24 +116,36 @@ flowchart TB
 
 **7. Recheck when the v4 RAR arrives.** If the level differs from the one you assumed, re-filter and rerun.
 
-## What you produce
+## When the contract still says issue 3
 
-| Artefact | What it is | Feeds |
+Some suppliers are still delivering under a contract that names an issue 3 Cyber Risk Profile, Very Low to High, and nothing newer has come through. MOD's position is plain: suppliers "should continue to comply with existing contractual obligations", and any change will come "through established procurement, commercial or contract-management processes" ([CSM guidance](https://www.gov.uk/guidance/cyber-security-model), 10 December 2026). Established. The issue 3 obligation stands until someone changes it.
+
+That doesn't mean running two programmes. The approach in this book holds. What changes is what you map to and what you hand over.
+
+| Layer | Contract names an issue 4 level | Contract still names an issue 3 profile |
 |---|---|---|
-| Gap register | Every control at the target level, with mapped evidence, its scope, and gap type | Evidence pack (Chapter 8), plan, CIP |
-| Scope gap list | Controls that exist but not across all business-critical operations | Scoping (Chapter 7) |
-| Control gap list | Controls with no existing equivalent | Plan, budget, CIP |
-| Certificate scope check | The exact scope statements of your Cyber Essentials, Cyber Essentials Plus and ISO/IEC 27001 certificates | Scoping, renewal planning |
+| Framework of record | 05-138 issue 4, at your level | Still issue 4, as the target. The issue 3 profile becomes a second column you map to, because it's what the contract binds you to |
+| Middle layer ([Chapter 22](22-building-the-canonical-technical-control-set.md)) | 800-171 or CIS Controls | Unchanged |
+| Build and evidence | One evidence index ([Chapter 8](08-building-the-evidence-pack.md)) keyed to issue 4 IDs | The same index, the same evidence |
+| Output | DCC certificate and a CSM v4 response | Whatever the contract asks for against the issue 3 profile, plus a DCC readiness view kept ready for the next amendment, anniversary or bid |
 
-## Good enough looks like
+The table is the author's view. The reasoning is simple: the evidence is the expensive part, and it doesn't care which issue it's mapped to. The whole choice, issue 3 branch included, is drawn as a flowchart in [Chapter 22](22-building-the-canonical-technical-control-set.md#the-whole-decision-in-one-picture).
 
-| | Good enough | Not yet |
-|---|---|---|
-| Starting point | Gap register built from Table 1 and the MOD mapping | "We've got ISO, so we're most of the way there" |
-| Scope | Every reused control checked against business-critical operations | Evidence reused without reading the certificate's scope |
-| Gap types | Scope gaps and control gaps separated and sized | One list, sorted by control ID |
-| Level | Sized against an expected level, with a plan to recheck on the v4 RAR | Sized against a converted old profile |
-| Timing | Plan accounts for the first-year allowance ending | Plan assumes the allowance continues |
+Keep issue 4 as the record for two reasons. Every new Risk Assessment and every anniversary review is heading there ([ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), paras 7 to 10, established). And issue 4's scope is wider. Evidence built for the wider scope usually covers the narrower one. The reverse isn't true. (Author's view.)
+
+The extra work is the issue 3 column. MOD's mapping document covers issue 4 only, and there's no conversion table, so you build it yourself, against the profile your contract names. Most issue 3 rows should land on an issue 4 control you already evidence. A few won't: anything written specifically about handling MOD Identifiable Information, which issue 4 no longer references, needs its own row and its own evidence. Assumption: a few days' work for an index the size of Level 2, done once and then maintained.
+
+Three things to know before you settle in.
+
+**1. Don't wait for the change.** ISN 2025/07 says suppliers on existing contracts will be told their v4 level and RAR before the contract anniversary (para 9), asks suppliers to comply with the latest issue of 05-138 (para 10), and tells you to ask your delivery team or buyer if you want an updated Risk Assessment sooner (para 11). Established. That a stuck contract moves only at amendment, renewal or anniversary is an assumption: it depends on how your contract cites 05-138. If the anniversary has passed with no v4 RAR, ask.
+
+**2. A DCC certificate may not discharge an issue 3 obligation.** [ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf) tells buyers to accept DCC at an equal or higher level against 05-138 "Issue 4, onwards" (paras 5 and 6), and its table maps DCC levels to issue 4 levels only (para 7). Whether a certificate satisfies an issue 3 profile is not established. Offer it anyway, alongside the request for a v4 RAR, and get the buyer's answer in writing.
+
+**3. Tell one story.** The issue 3 response and your DCC scope attestation describe the same business. If they disagree, the signed attestation wins and the other looks careless, or worse. In practice the issue 3 response is now often a prime's own questionnaire, because MOD's tool runs on CSM v4 (assumption). [Chapter 14](14-issue-3-versus-issue-4-in-a-bid.md) tells the bid-side version of this story.
+
+> **Myth: "We're on issue 3, so issue 4 can wait until the contract changes."** It can wait until the anniversary review, the next bid or the prime's next questionnaire. Then you start a level-sized gap with a deadline attached. Building to issue 4 now and mapping back to issue 3 costs one extra column.
+
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-1-theory).
 
 ## The trap
 
@@ -148,10 +160,6 @@ The third is counting controls. Someone sees 139 controls, notes that 94 map to 
 Issue 4 replaced issue 3 for new Risk Assessments from December 2025. If a bid still quotes an old profile (Very Low, Low, Moderate, High), ask the buyer for the current level. Don't convert it yourself.
 
 Existing certificates help but don't count as DCC. ISO/IEC 27001 and Cyber Essentials Plus are useful evidence; neither satisfies a DCC requirement on its own, and MOD's guidance says Cyber Essentials isn't a substitute for DCC where DCC is specified. If you're not yet certified at the level a bid needs, say so, and offer a Cyber Improvement Plan. [Chapter 14](14-issue-3-versus-issue-4-in-a-bid.md) walks through the same bid under each issue.
-
-## A note on frameworks
-
-Def Stan 05-138 issue 4 is the framework of record. MOD's mapping document is the bridge: it maps each control to Cyber Essentials, ISO/IEC 27001:2022, ISO 22301, ISO/IEC 27701, CAF v3.1, NIST CSF and NIST SP 800-171 Rev 3 and 800-172. It's notable that 800-171 Rev 3 maps to 124 of the 148 controls, the widest coverage of any framework in the document (established, by count). That reflects how much of 05-138's technical wording resembles 800-171's. It doesn't make 800-171 your framework. The CIS Controls aren't in the mapping at all, which says more about the document's origins than about the CIS Controls. Part 4 sets out both as options for the middle layer, with no winner. For now: map once, comply many.
 
 ## Aces High corner
 
@@ -177,10 +185,13 @@ So the factory isn't segmented, which means it was arguably always in Cyber Esse
 
 ## Checkpoint
 
-- Have you separated scope gaps from control gaps, and sized each?
-- Have you read the scope statements of every certificate you plan to reuse?
-- Are you sizing against an expected level, with a plan to recheck when the v4 RAR arrives, rather than a converted old profile?
-- Have you listed the controls that MOD's mapping leaves unmapped, by name?
-- Does your timeline account for the first-year remediation allowance ending?
+| | Good enough | Not yet |
+|---|---|---|
+| Starting point | Gap register built from Table 1 and the MOD mapping, with the unmapped controls listed by name | "We've got ISO, so we're most of the way there" |
+| Scope | Every reused control checked against business-critical operations | Evidence reused without reading the certificate's scope |
+| Gap types | Scope gaps and control gaps separated and sized | One list, sorted by control ID |
+| Level | Sized against an expected level, with a plan to recheck on the v4 RAR | Sized against a converted old profile |
+| Timing | Plan accounts for the first-year allowance ending | Plan assumes the allowance continues |
+| Issue 3 contracts, if any | The old profile is a column in your index, and you've asked for a v4 RAR | Two programmes, or waiting to be told |
 
-If yes, you know how big the gap really is, and where it sits. Next: [who assesses you](06-who-assesses-you.md), and what they'll be looking for.
+If the middle column describes you, you know how big the gap really is, and where it sits. Next: [who assesses you](06-who-assesses-you.md), and what they'll be looking for.

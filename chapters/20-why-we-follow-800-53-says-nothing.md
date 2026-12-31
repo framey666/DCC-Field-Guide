@@ -74,23 +74,7 @@ My position, stated plainly: resist 800-53 unless you truly need a vast global c
 
 6. **Use it as a catalogue, happily.** When you're designing controls for a real threat, searching 800-53 for options is exactly right. That's how the MOD's Secure by Design guidance uses it.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Clarification question | "Which baseline, which tailoring, which threats?" | Tender clarification log |
-| Real-concerns list | The customer's actual worries, in their words | Solution security requirements |
-| Traceable requirement set | Each concern as a measurable requirement, mapped to 05-138 and named 800-53 controls | Contract schedule, design, test |
-| Migration note | For organisations already on 800-53: route chosen and why | Governance |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Contract | Named controls, traced to threats | "Comply with 800-53" |
-| Baseline | Named and tailored, with decisions recorded | None, or Moderate untailored |
-| Response | Measurable requirements for real concerns | A 287-row spreadsheet of ticks |
-| Use | Catalogue to find options | Checklist to complete |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-4-frameworks).
 
 ## The trap
 
@@ -128,10 +112,12 @@ Owain and Rhys turn the five into measurable requirements, each mapped to the 05
 
 ## Checkpoint
 
-- When a contract names 800-53, do you ask which baseline, which tailoring and which threats?
-- Have you found the customer's real concerns behind the catalogue?
-- Can you offer a traceable, measurable alternative mapped to 05-138 and named controls?
-- If NIST is genuinely required, have you considered proposing 800-171?
-- Do you use 800-53 as a catalogue to find options, rather than a list to complete?
+| | Good enough | Not yet |
+|---|---|---|
+| Contract | Named controls, traced to threats. Where the customer names 800-53, you've asked which baseline, tailoring and threats | "Comply with 800-53" |
+| Baseline | Named and tailored, with decisions recorded | None, or Moderate untailored |
+| Response | Measurable requirements for the customer's real concerns, mapped to 05-138 and named controls | A 287-row spreadsheet of ticks |
+| Alternative | 800-171 proposed, if NIST is genuinely required | 800-53 by default |
+| Use | Catalogue to find options | Checklist to complete |
 
-If yes, you're using the catalogue rather than being used by it. Next: [if you want NIST, use 800-171](21-if-you-want-nist-use-800-171.md).
+If the middle column describes you, you're using the catalogue rather than being used by it. Next: [if you want NIST, use 800-171](21-if-you-want-nist-use-800-171.md).

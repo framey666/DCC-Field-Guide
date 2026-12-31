@@ -89,25 +89,7 @@ flowchart TD
 
 7. **Plan the exit.** If the contract that needed the higher level ends, you can drop back at renewal and stop paying for the services that only that level needed. Write down which services those are.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Level register | Contracts held, required levels, floor | Every bid, certification planning |
-| Pipeline view | Expected bids, levels and dates, with likelihood | Level decision |
-| Three-part cost | Get there, prove it, stay there, for each level above the floor | Board paper, bid cost model |
-| Level decision paper | The comparison of cost and margin, and the chosen route | Board, bid team, security |
-| Exit list | Services needed only for the higher level | Renewal planning |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Basis | Contracts and pipeline, with margin | A competitor's stand |
-| Cost | Three parts, including annual running cost | One-off project cost only |
-| Horizon | Life of the contract that needs the level | The three-year certificate |
-| Route | Certify, CIP or walk away, chosen deliberately | "Every bid says Level 3" |
-| Exit | Known services to stop if the need ends | Costs that never go away |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-3-for-bid-managers).
 
 ## The trap
 
@@ -126,10 +108,6 @@ At bid qualification, ask three questions:
 - If this bid needs a higher level than we hold, has the annual running cost, for the life of the contract, gone into the bid cost model?
 
 If the answer to the third is no, the bid's margin is overstated.
-
-## A note on frameworks
-
-Levels exist only in Def Stan 05-138 issue 4 and DCC. NIST SP 800-171 has no levels. CIS Controls has Implementation Groups (IG1 to IG3), which size the safeguards to the organisation, but they don't map neatly to DCC levels and no customer will accept an IG in place of a DCC level (author's view). Don't try to read one across to the other in a bid.
 
 ## Aces High corner
 
@@ -164,11 +142,13 @@ The managing director asks whether they can still say "Level 3" on the stand at 
 
 ## Checkpoint
 
-- Do you know your floor, and which contract sets it?
-- Does your pipeline view say which bids need a higher level, and when?
-- Have you costed the higher level in three parts, including the annual running cost?
-- Have you compared that cost, over the life of the contract, with its margin?
-- Have you checked whether the marking scheme gives credit for a higher level?
-- Do you know which services you'd stop if the need for the higher level ended?
+| | Good enough | Not yet |
+|---|---|---|
+| Basis | A floor traced to a named contract, and a pipeline with levels, dates and margin | A competitor's stand |
+| Credit | Marking scheme checked for whether a higher level scores anything | "It's bound to help" |
+| Cost | Three parts, including annual running cost | One-off project cost only |
+| Horizon | Life of the contract that needs the level | The three-year certificate |
+| Route | Certify, CIP or walk away, chosen deliberately | "Every bid says Level 3" |
+| Exit | Known services to stop if the need ends | Costs that never go away |
 
-If yes, you've chosen a level for reasons you can defend. Next: [the handover](17-the-handover.md).
+If the middle column describes you, you've chosen a level for reasons you can defend. Next: [the handover](17-the-handover.md).

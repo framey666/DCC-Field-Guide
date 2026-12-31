@@ -144,27 +144,7 @@ In practice this means you may need to re-scope your Cyber Essentials Plus befor
 
 **8. Write and sign the scope attestation.** An authorised official attests that all essential services and functions are in scope, listing sites, IT, OT, devices, data storage and the scoping diagrams. A misleading attestation can lead to revocation, so make sure whoever signs it has read it.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Business function register | Every function, essential or not, with reasoning | Scope attestation, Chapter 12 |
-| Scope inventory | Sites, IT and OT systems, devices, cloud services and data stores in scope, with owners | Evidence pack (Chapter 8), asset controls 13xx |
-| Third-party register | Every provider and group service the scope relies on, how it's handled, and the evidence expected | Supply chain controls 14xx, Chapter 11 |
-| Scoping diagrams | DCC scope, exclusions, Cyber Essentials overlay | Scope attestation, 1203 network diagrams |
-| Exclusions list | What's out and why | Assessor discussion |
-| Signed scope attestation | IASME's required statement | Submission |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Boundary | Drawn from business functions, with reasoning for each exclusion | Drawn from where the MOD data is |
-| Third parties | Each one named, with a decision and the evidence requested | "IT support is outsourced, so that's theirs" |
-| Group services | Each shared service tested against "can it stop us, can it change us" | "Group stuff is out of scope" |
-| OT | Essential OT in scope, with documented limits and compensating controls | Left out because it's awkward |
-| Cyber Essentials | Scope aligned, or differences documented and justified | Last year's scope, unexamined |
-| Attestation | Signed by someone who's read it and could explain it | Signed by whoever was in the office |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-2-practice).
 
 ## The trap
 
@@ -179,10 +159,6 @@ The third is scoping once. The scope was right on the day it was drawn. Then the
 DCC certifies one legal entity, and its scope is everything that entity needs to keep operating, not just the part that serves defence customers. If the company that will sign the contract relies on a parent's services, those services affect the certificate, and the parent's own certificate doesn't automatically cover the subsidiary.
 
 When a bid asks for your DCC scope, give it plainly: the entity, the sites and the functions covered. "Our defence business unit is certified" invites a question you may not want to answer.
-
-## A note on frameworks
-
-Def Stan 05-138 issue 4 sets the scope, as interpreted by ISN 2026/01 and IASME's Scoping Guide. The asset and supply chain controls (13xx, 14xx) and the network diagram control (1203) are where your scoping work becomes evidence. If you also work to other frameworks, their scopes won't match: an ISO/IEC 27001 statement of scope, a Cyber Essentials boundary and the CUI boundary NIST SP 800-171 assumes are all drawn on different principles. Draw the DCC scope from business-critical operations first, then map the others onto it and record the differences. Map once, comply many.
 
 ## Aces High corner
 
@@ -210,11 +186,14 @@ Dai is in scope. He runs the fetlock line, he can't be patched and he can't take
 
 ## Checkpoint
 
-- Is your scope drawn from business functions, with a reason for every exclusion?
-- Have you listed everyone and everything that can change something in scope, including support providers and group services?
-- Does each third party have a decision (in scope or external supplier) and evidence requested?
-- Is your Cyber Essentials or Cyber Essentials Plus scope aligned with your DCC scope, or are the differences documented?
-- Have you checked the scope with your Certification Body before writing the submission?
-- Has an authorised person signed the scope attestation, having read it?
+| | Good enough | Not yet |
+|---|---|---|
+| Boundary | Drawn from business functions, with reasoning for each exclusion | Drawn from where the MOD data is |
+| Third parties | Everyone who can change something in scope is named, with a decision and the evidence requested | "IT support is outsourced, so that's theirs" |
+| Group services | Each shared service tested against "can it stop us, can it change us" | "Group stuff is out of scope" |
+| OT | Essential OT in scope, with documented limits and compensating controls | Left out because it's awkward |
+| Cyber Essentials | Scope aligned, or differences documented and justified | Last year's scope, unexamined |
+| Certification Body | Has checked the scope before you write the submission | Meets the scope in the submission |
+| Attestation | Signed by someone who's read it and could explain it | Signed by whoever was in the office |
 
-If yes, you know what you're certifying. Next: [building the evidence pack](08-building-the-evidence-pack.md) for everything inside the line.
+If the middle column describes you, you know what you're certifying. Next: [building the evidence pack](08-building-the-evidence-pack.md) for everything inside the line.

@@ -78,28 +78,9 @@ flowchart TD
 
 8. **Re-assess when things change.** A new part, a new drawing, a new way of sending files, a subcontractor bought by someone else. Any of these can change what moves, and so the level. Put it in your change process, not in an annual tidy-up.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Information flow map | Every party that receives MOD information, what they get and how | Step 2, scope ([Chapter 7](07-scoping.md)) |
-| Subcontract register | Each subcontract with its Risk Assessment reference, level, certificate or CIP, and expiry | Contract management, renewal ([Chapter 12](12-keeping-it.md)) |
-| Supplier risk register | Suppliers under 1400 and 1401, risk-tiered, with requirements and review dates | Your own DCC evidence |
-| Flow-down clause set | Standard DEFCON 658, DEFCON 660 and SAL wording for subcontracts | Purchasing |
-| CIP tracker | Each agreed subcontractor CIP, its milestones and status | Customer reporting |
-
 The subcontract register is the one your customer will ask for. The supplier risk register is the one your assessor will ask for. Keep them as two views of one list, so a party that moves from one to the other doesn't fall between them.
 
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Starting point | The information flow | The approved supplier list |
-| Level | One Risk Assessment per subcontract | Your own level, copied to everyone |
-| Data | Each subcontractor gets only what the job needs | Full models sent "in case" |
-| Evidence | Certificate confirmed with the issuing CB, expiry diarised | A logo in an email signature |
-| CIPs | Written, dated, tracked monthly | "They said they're working on it" |
-| People | Freelancers and the parent company on the list | "They're not really a supplier" |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-2-practice).
 
 ## The trap
 
@@ -116,12 +97,6 @@ Your bid will be asked how you manage cyber risk in your supply chain. "All our 
 Watch for subcontractors who are essential to the bid but can't reach the level the Risk Assessment gives them. Find them early. Your options are to send them less, support them through a CIP, or replace them. All three take longer than the bid window if you discover the problem in week five.
 
 And if you're bidding as a subcontractor yourself, read [Chapter 3](03-how-the-level-is-set.md) again. You can ask the prime how they set your level.
-
-## A note on frameworks
-
-Def Stan 05-138 issue 4 is the requirement. The MOD's own [mapping document](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4) maps 1400 to CAF A4.a and to NIST SP 800-171 revision 3 requirements 3.16.3 and 3.17.1 to 3.17.3, and 1401 to 3.1.20 and 3.16.3 (established). The mapping has no CIS column; my own reading is that CIS Control 15, service provider management, covers much the same ground (author's view). If you already run supplier management to either, that process will usually evidence 1400 and 1401 well.
-
-Neither framework will do your DEFCON 658 flow-down for you. That's a contract mechanism specific to UK defence, and no general framework knows about the SCPS tool or DEFCON 660.
 
 ## Aces High corner
 
@@ -159,11 +134,14 @@ The finding nobody expected was that the risk wasn't in the supply chain at all,
 
 ## Checkpoint
 
-- Have you traced MOD information to every party that receives it, starting from the information rather than the supplier list?
-- Is each subcontract's level set by its own Risk Assessment, not copied from yours?
-- Have you reduced what each subcontractor receives before setting requirements?
-- Are certificates confirmed with the issuing CB, with expiry dates diarised?
-- Do your subcontracts carry DEFCON 658, DEFCON 660 and the relevant SAL aspects, and has the Authority been told?
-- Are freelancers, contractors and parent-company services on the list?
+| | Good enough | Not yet |
+|---|---|---|
+| Starting point | The information flow | The approved supplier list |
+| Level | One Risk Assessment per subcontract | Your own level, copied to everyone |
+| Data | Each subcontractor gets only what the job needs, settled before you set requirements | Full models sent "in case" |
+| Terms | DEFCON 658, DEFCON 660 and the relevant SAL aspects in each subcontract, and the Authority told | Your standard purchase order |
+| Evidence | Certificate confirmed with the issuing CB, expiry diarised | A logo in an email signature |
+| CIPs | Written, dated, tracked monthly | "They said they're working on it" |
+| People | Freelancers and the parent company on the list | "They're not really a supplier" |
 
-If yes, your supply chain matches the risk it carries. Next: [keeping it](12-keeping-it.md).
+If the middle column describes you, your supply chain matches the risk it carries. Next: [keeping it](12-keeping-it.md).

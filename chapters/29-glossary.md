@@ -4,7 +4,7 @@
 
 Defence cyber has more acronyms than controls, and it has 148 controls. This page is for the moment you meet one of them cold: in a tender, in a call with your certification body, or halfway through Part 3 with nobody to ask.
 
-Each entry gives a short, plain meaning, the chapter that explains it properly, and a public source. [Chapter 2](02-translating-mod-language.md) is the long version of the MOD terms, with what each one obliges you to do. This page is the quick look-up.
+Each entry gives a short, plain meaning, the chapter that explains it properly, and a public source. Where a MOD term obliges you to do something, the entry says what. [Chapter 2](02-translating-mod-language.md) shows how the main ones fit together.
 
 The definitions are established, from the source linked, unless an entry says otherwise. Where an entry is the author's view or shorthand used in this book, it says so. Sources change. At the time of writing, these are current. Check the source before you rely on one.
 
@@ -63,11 +63,11 @@ This book's name for a one-line-per-contract list of what each contract asks for
 
 ### The Authority
 
-Whoever places the contract and sets its Cyber Risk Profile. For a prime contract that's MOD. For a subcontract it's the prime. If you're a subcontractor, your questions about the level go to your prime. [Chapter 2](02-translating-mod-language.md). Source: [DCPP Industry Buyer and Supplier Guide](https://www.gov.uk/government/publications/dcpp-cyber-security-model-industry-buyer-and-supplier-guide) (2018, legacy but still the clearest on roles).
+Whoever places the contract and sets its Cyber Risk Profile. For a prime contract that's MOD. For a subcontract it's the prime, who runs the Risk Assessment. If you're a subcontractor, your questions about the level go to your prime, not to MOD. [Chapter 2](02-translating-mod-language.md). Source: [DCPP Industry Buyer and Supplier Guide](https://www.gov.uk/government/publications/dcpp-cyber-security-model-industry-buyer-and-supplier-guide), footnote 6 at para 12a (2018, legacy but still the clearest on roles).
 
 ### Business-critical operations
 
-The activities, systems, assets and processes whose loss would materially hurt your ability to operate. You decide what they are and justify it. Under issue 4 they define the scope of your assessment. [Chapter 2](02-translating-mod-language.md), [Chapter 7](07-scoping.md). Source: [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 1.4.
+The activities, systems, assets and processes whose loss would materially hurt your ability to operate. You decide what they are and justify it. Under issue 4 they define the scope of your assessment. [Chapter 7](07-scoping.md). Source: [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 1.4.
 
 ### CAF (Cyber Assessment Framework)
 
@@ -111,7 +111,7 @@ A declaration, from Level 1 up, of any earlier work a CB or assessor did for you
 
 ### Contracting Authority (CA)
 
-The SAL world's name for the Authority. A prime that subcontracts classified work issues its own SAL to you. [Chapter 2](02-translating-mod-language.md). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf).
+The SAL world's name for the Authority. A prime that subcontracts classified work issues its own SAL to you. [Chapter 2](02-translating-mod-language.md). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 2.
 
 ### Control ID
 
@@ -127,19 +127,19 @@ The UK government's baseline technical scheme. Cyber Essentials is self-assessed
 
 ### Cyber Improvement Plan (CIP)
 
-An agreed, dated plan to reach the required DCC level when you don't hold it at contract start. The buyer decides whether to accept it. The MOD's template for CSM v4 records levels and dates, not individual gaps. Older documents call it a Cyber Implementation Plan. [Chapter 2](02-translating-mod-language.md), [Chapter 3](03-how-the-level-is-set.md), [Chapter 16](16-choosing-the-level.md). Source: [Cyber Security Model guidance](https://www.gov.uk/guidance/cyber-security-model), [CIP template](https://www.gov.uk/government/publications/cyber-improvement-plan-cip).
+An agreed, dated plan to reach the required DCC level when you don't hold it at contract start. Propose one if you can't meet the level at contract start. The buyer decides whether to accept it. The MOD's template for CSM v4 records levels and dates, not individual gaps. Older documents call it a Cyber Implementation Plan. [Chapter 2](02-translating-mod-language.md), [Chapter 3](03-how-the-level-is-set.md), [Chapter 16](16-choosing-the-level.md). Source: [Cyber Security Model guidance](https://www.gov.uk/guidance/cyber-security-model), [CIP template](https://www.gov.uk/government/publications/cyber-improvement-plan-cip).
 
 ### Cyber Risk Profile (CRP)
 
-The level of organisational security a contract needs: Level 0, 1, 2 or 3 under issue 4. Set by the buyer's Risk Assessment, not chosen by you. Issue 3 used Very Low to High; those names are legacy and don't convert. [Chapter 3](03-how-the-level-is-set.md). Source: [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), clause 2.
+The level of organisational security a contract needs: Level 0, 1, 2 or 3 under issue 4. Set by the buyer's Risk Assessment, not chosen by you. You meet the controls for that level, evidenced by DCC at that level or higher, or you agree a plan. Issue 3 used Very Low to High; those names are legacy and don't convert. [Chapter 3](03-how-the-level-is-set.md). Source: [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), clause 2.
 
 ### Cyber Security Model (CSM)
 
-MOD's process for deciding how much organisational security a supplier needs for a contract, and checking it. Version 4 has applied since 3 December 2025. [Chapter 2](02-translating-mod-language.md), and [Secure by Design chapter 5](https://framey666.github.io/sbd-minus-smoke-and-mirrors/) for the background. Source: [CSM guidance](https://www.gov.uk/guidance/cyber-security-model); [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf).
+MOD's process for deciding how much organisational security a supplier needs for a contract, and checking it. It asks nothing of you on its own; it's the machinery the other terms sit in. Version 4 has applied since 3 December 2025. [Chapter 2](02-translating-mod-language.md), and [Secure by Design chapter 5](https://framey666.github.io/sbd-minus-smoke-and-mirrors/) for the background. Source: [CSM guidance](https://www.gov.uk/guidance/cyber-security-model); [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf).
 
 ### Data (issue 4 meaning)
 
-Any data you generate, handle, store or process to carry out your Functions, whoever owns it. This replaced issue 3's narrower MODII, and it is most of the reason issue 4 scopes are bigger. [Chapter 2](02-translating-mod-language.md), [Chapter 5](05-issue-3-to-issue-4.md). Source: [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), clause 2.7.
+Any data you generate, handle, store or process to carry out your Functions, whoever owns it. This replaced issue 3's narrower MODII, and it is most of the reason issue 4 scopes are bigger. [Chapter 5](05-issue-3-to-issue-4.md). Source: [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), clause 2.7; [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 2.7.
 
 ### Def Stan 05-138
 
@@ -147,7 +147,7 @@ Defence Standard 05-138, *Cyber Security for Defence Suppliers*. Issue 4 (May 20
 
 ### Defence Cyber Certification (DCC)
 
-Independent certification that an organisation meets the 05-138 issue 4 controls at a given level. Run by IASME for MOD, assessed by licensed CBs, valid for three years with annual attestations. A current certificate at an equal or higher level must be accepted as meeting DEFCON 658. [Chapter 1](01-why-dcc-exists.md), [Chapter 6](06-who-assesses-you.md). Source: [IASME DCC FAQ](https://iasme.co.uk/defence-cyber-certification/?p=89); [ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf).
+Independent certification that an organisation meets the 05-138 issue 4 controls at a given level. Run by IASME for MOD, assessed by licensed CBs, valid for three years with annual attestations. Hold it at the highest level any of your contracts needs ([ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 2.3). A current certificate at an equal or higher level must be accepted as meeting DEFCON 658. [Chapter 1](01-why-dcc-exists.md), [Chapter 6](06-who-assesses-you.md). Source: [IASME DCC FAQ](https://iasme.co.uk/defence-cyber-certification/?p=89); [ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf).
 
 ### DEFCON
 
@@ -155,23 +155,23 @@ A Defence Condition: a numbered standard MOD contract clause. Read the edition q
 
 ### DEFCON 531
 
-Disclosure of information: confidentiality, both ways. [Chapter 2](02-translating-mod-language.md). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 19.
+Disclosure of information: confidentiality, both ways. Keep MOD material confidential, and make sure staff know that before they see it. Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 19.
 
 ### DEFCON 658
 
-The cyber clause. It brings in Def Stan 05-138 and the CSM, requires you to meet the stated Cyber Risk Profile, report cyber incidents, and flow the clause down to your own suppliers. A DCC certificate assures the controls; it doesn't check your flow-down. [Chapter 2](02-translating-mod-language.md), [Chapter 11](11-flowing-down-to-subcontractors.md). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 20.
+The cyber clause. It brings in Def Stan 05-138 and the CSM, requires you to meet the stated Cyber Risk Profile, report cyber incidents, and flow the clause down to your own suppliers. A DCC certificate assures the controls; it doesn't check your flow-down. [Chapter 2](02-translating-mod-language.md), [Chapter 11](11-flowing-down-to-subcontractors.md). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 20; [Buyer and Supplier Guide](https://www.gov.uk/government/publications/dcpp-cyber-security-model-industry-buyer-and-supplier-guide), para 41.
 
 ### DEFCON 659A
 
-Security measures for SECRET and above. Outside this book. Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 21.
+Security measures for SECRET and above. It asks you to comply with the government security standard. Outside this book. Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 21.
 
 ### DEFCON 660
 
-Handling rules for OFFICIAL and OFFICIAL-SENSITIVE material, usually alongside a SAL. [Chapter 2](02-translating-mod-language.md). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 18 and Annex B.
+Handling rules for OFFICIAL and OFFICIAL-SENSITIVE material, usually alongside a SAL. Protect the material as the conditions describe, and flow them down. [Chapter 2](02-translating-mod-language.md). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 18 and Annex B.
 
 ### Delivery Team
 
-The MOD team running a contract. Your first port of call for the RAR, the reasoning behind a level, or SAL questions. [Chapter 2](02-translating-mod-language.md).
+The MOD team running a contract. Your first port of call for the RAR, the reasoning behind a level, or SAL questions. Source: the closing paragraphs of any [ISN](https://www.gov.uk/government/publications/industry-security-notices-isns).
 
 ### Deviation register
 
@@ -189,6 +189,10 @@ This book's name for the list of platforms that have no usable baseline at all, 
 
 The note under each question in IASME's Applicant Guide saying what the assessor will want to see. The best first draft of your evidence list. [Chapter 8](08-building-the-evidence-pack.md). Source: [DCC Applicant Guide](https://iasme.co.uk/defence-cyber-certification/DCC-Applicant-Guide-Levels-0-3.pdf).
 
+### Facility Security Controller
+
+The named security contact at a firm holding Facility Security Clearance, who gets a copy of the SAL. Most small suppliers don't have one, and that's normal (author's view). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf).
+
 ### Flow-down
 
 Passing contract security obligations, including DEFCON 658 and your own SAL, on to your subcontractors at the level their work needs. [Chapter 11](11-flowing-down-to-subcontractors.md). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf).
@@ -199,7 +203,7 @@ Author's view, and this book's term: the one framework you think and register in
 
 ### Functions (issue 4 meaning)
 
-The business activities you need to keep operating, plus those that deliver contracted outputs. With Data, they set the issue 4 scope. [Chapter 2](02-translating-mod-language.md). Source: [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), clause 2.6.
+The business activities you need to keep operating, plus those that deliver contracted outputs. With Data, they set the issue 4 scope. [Chapter 7](07-scoping.md). Source: [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), clause 2.6.
 
 ### Gap register
 
@@ -300,7 +304,7 @@ The second phase of DCC scoring, after the assessor has marked your written answ
 
 ### Risk Assessment (RA)
 
-The buyer's questionnaire about a contract, completed in MOD's online tool. Its answer is the Cyber Risk Profile. You see the result, not the workings. [Chapter 2](02-translating-mod-language.md), [Chapter 3](03-how-the-level-is-set.md). Source: [CSM guidance](https://www.gov.uk/guidance/cyber-security-model).
+The buyer's questionnaire about a contract, completed in MOD's online tool. It asks nothing of you: the buyer completes it. Its answer is the Cyber Risk Profile, and you see the result, not the workings. [Chapter 2](02-translating-mod-language.md), [Chapter 3](03-how-the-level-is-set.md). Source: [CSM guidance](https://www.gov.uk/guidance/cyber-security-model).
 
 ### Risk Assessment Reference (RAR)
 
@@ -320,7 +324,7 @@ The scope is the part of your organisation the DCC assessment covers: under issu
 
 ### SCPS-AT (Supplier Cyber Protection Service Assessment Tool)
 
-MOD's online tool where Risk Assessments and SAQs live. Its predecessor was called Octavian. Register with a role account, not a person who might leave. [Chapter 2](02-translating-mod-language.md). Source: [CSM guidance](https://www.gov.uk/guidance/cyber-security-model).
+MOD's online tool where Risk Assessments and SAQs live. Its predecessor was called Octavian. Register with a role account, not a person who might leave. Source: [CSM guidance](https://www.gov.uk/guidance/cyber-security-model).
 
 ### Security Aspects Letter (SAL)
 
@@ -328,7 +332,7 @@ A letter from the Contracting Authority listing which aspects of a contract are 
 
 ### Security Grading Guide (SGG)
 
-A longer, itemised version of a SAL's classification list, used on bigger programmes. [Chapter 2](02-translating-mod-language.md). Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 13.
+A longer, itemised version of a SAL's classification list, used on bigger programmes. Treat it as you would the SAL. Source: [ISN 2026/04](https://assets.publishing.service.gov.uk/media/6a33e9d900ff27f06e3efa3e/ISN_2026-04_SAL_and_Contractual_Security_Condtions.pdf), para 13.
 
 ### SOC (Security Operations Centre)
 
@@ -336,7 +340,7 @@ A team, in-house or bought in, that monitors for and responds to security events
 
 ### Supplier Assurance Questionnaire (SAQ)
 
-Your self-declared response to a contract's Cyber Risk Profile, completed in SCPS-AT and reviewed on each contract anniversary. At the time of writing it is shrinking into a place to point at your DCC certificate. [Chapter 2](02-translating-mod-language.md), [Chapter 14](14-issue-3-versus-issue-4-in-a-bid.md), and [Secure by Design chapter 5](https://framey666.github.io/sbd-minus-smoke-and-mirrors/). Source: [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), paras 7 and 8.
+Your self-declared response to a contract's Cyber Risk Profile, completed in SCPS-AT and reviewed on each contract anniversary. At the time of writing, MOD's [CSM guidance](https://www.gov.uk/guidance/cyber-security-model) says supplier responses in the tool have been cut right down, because DCC is now the main assurance. The SAQ is shrinking into a place to point at your certificate. [Chapter 2](02-translating-mod-language.md), [Chapter 14](14-issue-3-versus-issue-4-in-a-bid.md), and [Secure by Design chapter 5](https://framey666.github.io/sbd-minus-smoke-and-mirrors/). Source: [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf), paras 7 and 8.
 
 ### Tailoring
 
@@ -344,7 +348,7 @@ Adjusting a control baseline to the system in front of you: removing controls th
 
 ### Whole of organisation
 
-Issue 4's scope: business-critical operations across the supplier as a single legal entity. Group certification only where approved. Issue 3's scope was the systems that touched MODII. [Chapter 2](02-translating-mod-language.md), [Chapter 7](07-scoping.md), [Example D](26-example-d-after-the-takeover.md). Source: [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 1.4.
+Issue 4's scope: business-critical operations across the supplier as a single legal entity. Group certification only where approved. Issue 3's scope was the systems that touched MODII. [Chapter 7](07-scoping.md), [Example D](26-example-d-after-the-takeover.md). Source: [ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A para 1.4.
 
 ## Missing a term?
 

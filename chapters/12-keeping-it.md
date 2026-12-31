@@ -80,29 +80,11 @@ flowchart LR
 
 8. **Treat uplift as renewal, early.** If you need a higher level, whether for a new contract or because you missed it first time, the scope should stay the same and the assessment covers the gap. Plan it the same way as renewal, just sooner.
 
-## What you produce
+If you run an ISO/IEC 27001 management system, its internal audit, management review and change processes are a good home for all of this, as long as its scope matches your DCC scope. It often doesn't ([Chapter 5](05-issue-3-to-issue-4.md)).
 
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Control ownership register | Every control, its owner, the evidence they produce and how often | Business as usual, attestation |
-| Significant change criteria | Your agreed list of what counts, and who decides | Change control, procurement, legal |
-| CB change log | Each discussion with your CB, the outcome and rationale | Attestation, renewal |
-| Pre-attestation check | Dated record of the scope rerun, CE and CE+ check and evidence sample | The attestation itself |
-| Certification calendar | DCC, CE, CE+ and key service renewal dates in one place | Bid team, procurement |
-| Sealed original pack | The assessed submission, evidence and hash, untouched | IASME or MOD moderation, renewal |
+The certification calendar is the cheapest thing you'll produce here and the one most often missing. DCC depends on at least two other certificates with different renewal cycles, and on several service contracts. If their dates live in different people's diaries, one of them will lapse.
 
-The certification calendar is the cheapest thing on that list and the one most often missing. DCC depends on at least two other certificates with different renewal cycles, and on several service contracts. If their dates live in different people's diaries, one of them will lapse.
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Ownership | Controls in job descriptions | Controls in a project plan that's closed |
-| Change | One DCC question in change, procurement and legal checklists | "Security will hear about it eventually" |
-| Significant change | Written criteria agreed with the CB | Decided case by case, after the fact |
-| Attestation | Signed after a dated check | Signed because it's Friday |
-| CE and CE+ | Renewed early, scope checked against DCC | Renewed by whoever was cheapest |
-| Renewal | Started at month 30 | Started when the reminder email arrives |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-2-practice).
 
 ## The trap
 
@@ -119,10 +101,6 @@ A certificate that expires mid-bid, or between bid and award, can cost you the c
 Before you bid for work at a higher level than you hold, check whether an uplift is possible in time, or whether a Cyber Improvement Plan is the honest answer. ISN 2026/01 means a new higher-level contract raises the bar for the whole organisation, not just that contract.
 
 If the business is about to be bought, sold or restructured, tell your security lead before you tell the market. A change of legal entity can change what the certificate covers.
-
-## A note on frameworks
-
-Def Stan 05-138 issue 4 is still the only framework being assessed. If you run an ISO/IEC 27001 management system, its internal audit, management review and change processes are a good home for DCC maintenance, as long as its scope matches your DCC scope, which it often doesn't ([Chapter 5](05-issue-3-to-issue-4.md)). NIST SP 800-171 and CIS Controls don't prescribe a maintenance cycle of their own; the cycle comes from the certification.
 
 ## Aces High corner
 
@@ -154,11 +132,13 @@ There's one more item on Bethan's list, added that morning in pencil. The managi
 
 ## Checkpoint
 
-- Is every control owned as part of someone's job, not a closed project?
-- Have you agreed with your CB what counts as a significant change, and written it down?
-- Does your change, procurement and legal process ask whether a change touches DCC?
-- Are CE and CE+ current, renewed early and scoped to cover your DCC scope?
-- Will the attestation be signed after a dated check, not because it's due?
-- Is the original assessment pack sealed, and is renewal planned to start at month 30?
+| | Good enough | Not yet |
+|---|---|---|
+| Ownership | Controls in job descriptions | Controls in a project plan that's closed |
+| Change | One DCC question in change, procurement and legal checklists | "Security will hear about it eventually" |
+| Significant change | Written criteria agreed with the CB | Decided case by case, after the fact |
+| Attestation | Signed after a dated check | Signed because it's Friday |
+| CE and CE+ | Renewed early, scope checked against DCC | Renewed by whoever was cheapest |
+| Renewal | Original pack sealed; work started at month 30 | Started when the reminder email arrives |
 
-If yes, you're keeping what you earned. That's the end of Part 2. Part 3 is for bid managers, and starts with [the hierarchy of requirements](13-the-hierarchy-of-requirements.md).
+If the middle column describes you, you're keeping what you earned. That's the end of Part 2. Part 3 is for bid managers, and starts with [the hierarchy of requirements](13-the-hierarchy-of-requirements.md).

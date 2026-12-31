@@ -103,26 +103,7 @@ The Scoping Guide lets the assessor take technical limitations into account. It 
 
 Ask the CB for its detailed report either way. IASME's example conflict of interest statement mentions CBs providing "detailed remediation advice for any failed controls" after the assessment. That report is the start of your next plan.
 
-## What you produce
-
-| Artefact | What it is | Feeds |
-|---|---|---|
-| Assessment plan | Rounds, dates, time per objective, site visit details | CB agreement |
-| Owner run sheets | Controls, evidence rows, likely demonstrations, screens | Dry run, practical |
-| Population lists | Complete records from which samples are drawn | Practical |
-| Clarification log | Each question, your response, any resubmitted evidence | Archive |
-| Assessment report | The CB's results and remediation advice | Chapter 10, Chapter 12 |
-
-## Good enough looks like
-
-| | Good enough | Not yet |
-|---|---|---|
-| Time | Agreed per objective, with slack | One afternoon for everything |
-| People | Each owner briefed, with access checked | Security lead driving every screen |
-| Records | Full populations ready for sampling | Three tidy examples |
-| Site | Induction, PPE and escort arranged | "We'll sort it on the day" |
-| Honesty | Discrepancies explained when found | Discovered by the assessor |
-| Afterwards | Report received, gaps owned and dated | Certificate framed, report unread |
+What you should be holding by now is in the [list of artefacts](30-appendix-artefacts.md#part-2-practice).
 
 ## The trap
 
@@ -137,10 +118,6 @@ The third is fixing things live. Something's wrong on screen, and an eager admin
 A DCC certificate is the outcome of an independent assessment that included live demonstration and random sampling, not a form. That's worth saying in a bid. If the result was Level 2 from a hybrid Level 2 and 3 assessment, that's also honest and useful: it tells the buyer you attempted Level 3, and your security lead will know exactly which controls remain.
 
 Don't describe a pending assessment as a certificate. "Assessment booked for March, targeting Level 3" is fine. "Certification in progress" invites a question you'll have to answer.
-
-## A note on frameworks
-
-The assessment scores Def Stan 05-138 issue 4 controls only. If your evidence was built for another framework, the practical session is where it becomes obvious whether you've mapped it properly: the assessor asks about a 05-138 control ID, and your owner needs to know which of their records answers it. An evidence index keyed to 05-138 IDs ([Chapter 8](08-building-the-evidence-pack.md)) is the bridge.
 
 ## Aces High corner
 
@@ -162,11 +139,14 @@ The finding nobody expected wasn't the partial. Everyone suspected Dai would be 
 
 ## Checkpoint
 
-- Have you agreed clarification rounds, practical time per objective and any site visit with your CB?
-- Does every principal owner have a run sheet, working access and a dry run behind them?
-- Are full populations ready for random sampling?
-- For each OT exception, can you answer why, what instead and how you know it works?
-- Will you explain discrepancies honestly when they surface, rather than fix them live?
-- If you're on a hybrid assessment, do you know what a Level 2 outcome would mean for your contracts?
+| | Good enough | Not yet |
+|---|---|---|
+| Time | Clarification rounds and practical time agreed per objective, with slack | One afternoon for everything |
+| People | Each owner has a run sheet, working access and a dry run behind them | Security lead driving every screen |
+| Records | Full populations ready for random sampling | Three tidy examples |
+| Site | Induction, PPE and escort arranged | "We'll sort it on the day" |
+| OT exceptions | For each one: why, what instead, and how you know it works | "It's always been like that" |
+| Honesty | Discrepancies explained when found | Discovered by the assessor, or fixed live |
+| Afterwards | Report received, gaps owned and dated. On a hybrid, you know what a Level 2 outcome means for your contracts | Certificate framed, report unread |
 
-If yes, you're ready for the drive. Next: [the last mile to Level 3](10-the-last-mile-to-level-3.md).
+If the middle column describes you, you're ready for the drive. Next: [the last mile to Level 3](10-the-last-mile-to-level-3.md).
