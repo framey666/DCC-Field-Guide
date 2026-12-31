@@ -15,6 +15,14 @@ Every chapter, worked example and appendix, with the diagrams and the drawings. 
 
 It's set for a small screen, so two things look different. Tables with four or more columns become one entry per row. Wide diagrams are redrawn tall. The words are the same.
 
+## The concise edition
+
+<p><a class="md-button" href="../files/dcc-field-guide-concise.epub" download>Download the concise edition (EPUB)</a></p>
+
+A shorter, separate book, about an hour's read. It takes the author's view from Part 4 and follows one thread: how to carry a control from Def Stan 05-138 and the CAF down to a setting on a machine, and trace it back again. It's opinion, and says so.
+
+## Putting it on your e-reader
+
 | To read it on | Do this |
 |---|---|
 | Kindle | Upload the file to Amazon's [Send to Kindle](https://www.amazon.co.uk/sendtokindle) page |

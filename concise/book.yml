@@ -1,0 +1,21 @@
+# The concise edition, built as an e-book from the chapters in this folder:
+#     python tools/epub/build-epub.py --book concise/book.yml
+# Settings left out here (author, licence line) come from mkdocs.yml.
+site_name: "DCC Field Guide: the concise edition"
+site_description: "The short version of the DCC Field Guide: how to carry a control from Def Stan 05-138 and the CAF down to a setting, and trace it back again. The author's view. Unofficial. Not MOD or IASME endorsed."
+docs_dir: concise
+file_name: dcc-field-guide-concise.epub
+cover: cover-concise.jpg
+
+nav:
+  - Start here: 00-start-here.md
+  - "1. Just enough DCC": 01-just-enough-dcc.md
+  - "2. Reading the standard": 02-reading-the-standard.md
+  - "3. One framework of record": 03-one-framework-of-record.md
+  - "4. Three layers": 04-three-layers.md
+  - "5. Following a control down": 05-following-a-control-down.md
+  - "6. Keeping the thread": 06-keeping-the-thread.md
+  - "7. The trouble with 800-53": 07-the-trouble-with-800-53.md
+  - "8. The product needs a thread too": 08-the-product-needs-a-thread-too.md
+  - "9. Aces High does it": 09-aces-high-does-it.md
+  - "10. Monday morning": 10-monday-morning.md

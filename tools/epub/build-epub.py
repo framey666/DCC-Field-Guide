@@ -2,6 +2,11 @@
 
     npm run epub-pictures                      (draws the pictures first)
     python tools/epub/build-epub.py [output]   (default: site/files/dcc-field-guide.epub)
+    python tools/epub/build-epub.py --book concise/book.yml [output]
+
+The second form builds a separate edition. Its book.yml has its own title, nav
+and chapter folder; anything it leaves out comes from mkdocs.yml. Its links to
+the full book go to the website, and are checked against chapters/.
 
 Chapter order and Part names come from the nav in mkdocs.yml, and the quote
 boxes and titles use the website's own hooks, so there is nothing to keep in
@@ -15,6 +20,7 @@ The build stops on a link, picture or Part it can't resolve. It needs only
 what the website build already installs (Python-Markdown and PyYAML).
 """
 
+import argparse
 import os
 import re
 import subprocess
@@ -150,7 +156,14 @@ def set_pictures(body, name, used):
         img.tail = tail
 
 
-def set_links(body, name, in_book):
+def check_site_link(href, name, site_url):
+    """A link to a page of the website must match a chapter file."""
+    page = href[len(site_url):].partition("#")[0].strip("/")
+    if page and not (ROOT / "chapters" / (page + ".md")).is_file():
+        problems.append("%s: no chapter behind website link %s" % (name, href))
+
+
+def set_links(body, name, in_book, site_url):
     parents = {child: parent for parent in body.iter() for child in parent}
     # Drop the home page's pointer to the downloads.
     for a in list(body.iter("a")):
@@ -165,6 +178,8 @@ def set_links(body, name, in_book):
     for a in body.iter("a"):
         href = a.get("href")
         if href is None or re.match(r"[a-z]+:", href):
+            if href and href.startswith(site_url):
+                check_site_link(href, name, site_url)
             continue
         page, _, anchor = href.partition("#")
         page = page or name
@@ -218,8 +233,18 @@ def notice(config, now):
 
 
 def main():
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "site" / "files" / "dcc-field-guide.epub"
+    global DOCS
+    options = argparse.ArgumentParser()
+    options.add_argument("--book", help="settings for a separate edition, such as concise/book.yml")
+    options.add_argument("output", nargs="?")
+    options = options.parse_args()
     config = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
+    if options.book:
+        config.update(yaml.safe_load((ROOT / options.book).read_text(encoding="utf-8")))
+        DOCS = ROOT / config["docs_dir"]
+    out = ROOT / "site" / "files" / config.get("file_name", "dcc-field-guide.epub")
+    if options.output:
+        out = Path(options.output)
     epoch = os.environ.get("SOURCE_DATE_EPOCH")
     now = datetime.fromtimestamp(int(epoch), timezone.utc) if epoch else datetime.now(timezone.utc)
 
@@ -248,7 +273,7 @@ def main():
                 title = "Start here"
             unroll_wide_tables(body)
             set_pictures(body, name, used)
-            set_links(body, name, in_book)
+            set_links(body, name, in_book, config["site_url"])
             for el in body.iter():
                 for attribute in ("markdown", "loading", "align", "style"):
                     el.attrib.pop(attribute, None)
@@ -296,7 +321,9 @@ def main():
     pages.insert(1, ("nav", "Contents", page_xml("Contents", contents, "frontmatter")))
 
     # The older contents format, for readers that still want it.
-    uid = "urn:uuid:%s" % uuid.uuid5(uuid.NAMESPACE_URL, config["site_url"])
+    # Each edition needs its own, or an e-reader treats one as an update of the other.
+    edition = config["site_url"] + ("#" + config["docs_dir"] if options.book else "")
+    uid = "urn:uuid:%s" % uuid.uuid5(uuid.NAMESPACE_URL, edition)
     count = iter(range(1, 10000))
 
     def point(href, title, children):
@@ -370,7 +397,7 @@ def main():
         book.writestr("OEBPS/content.opf", opf)
         book.writestr("OEBPS/toc.ncx", ncx)
         book.write(HERE / "epub.css", "OEBPS/epub.css")
-        book.write(HERE / "cover.jpg", "OEBPS/images/cover.jpg")
+        book.write(HERE / config.get("cover", "cover.jpg"), "OEBPS/images/cover.jpg")
         for file in sorted(used):
             book.write(PICTURES / file, "OEBPS/images/" + file)
         for slug, _, xml in pages:

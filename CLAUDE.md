@@ -27,4 +27,5 @@ Read STYLE.md before drafting any chapter.
 ## Layout
 - `outline.md`: current outline and open questions.
 - `chapters/NN-slug.md`: one file per chapter.
+- `concise/`: the concise edition, a separate short e-book on carrying a control from 05-138 and the CAF down to a setting. Not part of the website.
 - Diagrams as Mermaid inside the chapter file.

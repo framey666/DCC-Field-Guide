@@ -1,12 +1,12 @@
 // Draws the e-book's pictures as PNG files, for tools/epub/build-epub.py.
 //
 // E-readers are fussy about SVG, so the e-book uses PNG. Two kinds:
-//   - every Mermaid diagram in the chapters. Ones that come out wide are
+//   - every Mermaid diagram in the chapters and in the concise edition. Ones that come out wide are
 //     redrawn top to bottom, so the labels can be read on a small screen;
 //   - the line drawings in chapters/assets/art/ that the book uses.
 //
-// The cover (tools/epub/cover.jpg) is committed, so it looks the same whatever
-// fonts the build machine has. To redraw it after editing cover.html:
+// The covers (cover.jpg and cover-concise.jpg) are committed, so they look the same whatever
+// fonts the build machine has. To redraw them after editing cover.html:
 //     npm run epub-pictures -- --cover
 //
 // Run with:  npm ci && npm run epub-pictures
@@ -50,13 +50,17 @@ try {
     const art = await readFile(path.join(DOCS, "assets", "art", "cover.svg"), "utf8");
     await page.$eval("#art", (el, svg) => (el.innerHTML = svg), art);
     await page.screenshot({ path: "tools/epub/cover.jpg", type: "jpeg", quality: 88 });
-    console.log("drew tools/epub/cover.jpg");
+    // The concise edition: same cover, its own label and subtitle.
+    await page.$eval("h1", (el) => el.insertAdjacentHTML("beforebegin", '<p class="edition">The concise edition</p>'));
+    await page.$eval(".sub", (el) => (el.innerHTML = "From Def Stan 05-138 to a setting<br>on a machine, and back again"));
+    await page.screenshot({ path: "tools/epub/cover-concise.jpg", type: "jpeg", quality: 88 });
+    console.log("drew tools/epub/cover.jpg and cover-concise.jpg");
   }
 
   await rm(OUT, { recursive: true, force: true });
   await mkdir(OUT, { recursive: true });
 
-  const diagrams = await findDiagrams();
+  const diagrams = await findDiagrams([DOCS, "concise"]);
   let turned = 0;
   for (const [id, d] of diagrams) {
     let drawn = await drawDiagram(d.source);
