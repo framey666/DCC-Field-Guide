@@ -41,6 +41,8 @@ For the organisation, the requirement is handed to you: it's a row in 05-138. Fo
 
 Start from the threat and you'll have a short list with a reason beside each line. Start from a catalogue and you'll have the last chapter again.
 
+If the requirements are hard to pin down, SABSA has a tool for it. Its Business Attributes Profile, described in the same [white paper](https://sabsa.org/white-paper-requests/) as two-way traceability, turns what the business cares about into named attributes with measures and targets. (Established.) I think it's more useful here than for DCC, because here nobody has written the requirements for you. Borrow the idea for the product, and trace from there.
+
 ## Where the strands touch
 
 List the systems both depend on: build servers, code repositories, signing keys, support tools. They sit inside your DCC scope, and they decide whether the product can be trusted. DCC will ask whether the build server is patched. It won't ask who can sign a release.

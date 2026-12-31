@@ -4,7 +4,7 @@
 
 Six months after the project ends, an engineer finds a setting that's breaking a printer. They ask what it's for. If nobody can say, one of two things happens. They leave it, and the printer stays broken. Or they turn it off, and you find out at the next assessment.
 
-Building the trace is the interesting part. Keeping it is the part that pays. This chapter is my method, and you can do it in a spreadsheet or something grander.
+Building the trace is the interesting part. Keeping it is the part that pays. This chapter is how I'd do it. The lists are mine, the central idea is borrowed and credited below, and you can do it in a spreadsheet or something grander.
 
 ## Four questions it has to answer
 
@@ -55,6 +55,10 @@ Do this before every assessment, and once in between.
 **Upwards.** Take a sample of real settings from real machines. Can you get from each one to a control? A setting with no parent is either answering a threat nobody wrote down or isn't needed. Find out which, then write it down or take it out. No requirement, no threat, no control.
 
 The second walk is the one people skip. It's also the only one that starts from what's on the machine, not from what you believe is there.
+
+I didn't invent this. Security architects will recognise it from SABSA®, the enterprise security architecture method by John Sherwood, Andrew Clark and David Lynas. Its [white paper](https://sabsa.org/white-paper-requests/) (W100) calls it two-way traceability. Going down tests completeness: has every business requirement been met? Coming back up tests justification: is every component needed? (Established.) What I've changed is the top. SABSA starts from what the business needs. Here the contract has already handed you the requirement, as a level and a list of controls.
+
+You don't need the rest of SABSA to use the idea, and I wouldn't ask an 80-person supplier to take on the whole method for DCC.
 
 ## What breaks it
 
