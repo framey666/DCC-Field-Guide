@@ -45,6 +45,9 @@ jobs:
       - run: npm run epub-pictures
       - run: python tools/epub/build-epub.py
       - run: python -m epubcheck site/files/dcc-field-guide.epub
+      # The concise edition, from concise/.
+      - run: python tools/epub/build-epub.py --book concise/book.yml
+      - run: python -m epubcheck site/files/dcc-field-guide-concise.epub
       - if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-pages-artifact@v3
         with:

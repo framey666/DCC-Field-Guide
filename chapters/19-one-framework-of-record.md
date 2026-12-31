@@ -17,7 +17,7 @@ This chapter argues for one framework of record, with everything else mapped to 
 | [ISN 2026/02](https://assets.publishing.service.gov.uk/media/69cba72ba60a12ca3913c610/ISN_2026-02_Use_of_Defence_Cyber_Certification__DCC__as_assurance_of_control_requirements_under_DEFCON_658.pdf) | DCC certification at the required level satisfies the 05-138 requirement under DEFCON 658 | Established |
 | [IASME DCC FAQ](https://iasme.co.uk/defence-cyber-certification/?p=89) | No other certification gives direct compliance with the 05-138 controls | Established |
 | [MOD mapping document](https://www.gov.uk/government/publications/mapping-document-cyber-security-for-defence-suppliers-def-stan-05-138-issue-4) (v1) | Maps 05-138 issue 4 to CAF v3.1 (46 controls mapped), NIST SP 800-171 Rev 3 (124), 800-172 (15), NIST CSF 2.0 (105) and 1.1 (99), Cyber Essentials (29), ISO/IEC 27001:2022 (94), ISO 22301 (11) and ISO/IEC 27701 (2). Says organisations "must not assume" a mapped requirement fully satisfies a 05-138 control | Established. Counts are the author's, from the spreadsheet |
-| Same | Has no column for CIS Controls. Lists 146 of the 148 controls, omitting 0001 and 0002 (Cyber Essentials and CE Plus). Marks 2300 as Level 3 only, where the standard has it at Level 1 only | Established, by comparison with [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), Table 1 |
+| Same | Has no column for CIS Controls. Lists all 148 controls, but numbers Cyber Essentials and CE Plus 1 and 2, where the standard has 0001 and 0002. Marks 2300 as Level 3 only, where the standard has it at Level 1 only | Established, by comparison with [Def Stan 05-138 issue 4](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4), Table 1 |
 
 The first two rows are why 05-138 is the obvious record: it's the only framework that's certified for defence, and the MOD has already mapped it to most of the others. The last row is why the record has to be the standard itself, not a convenient spreadsheet about it.
 
@@ -107,7 +107,7 @@ flowchart LR
 
 ## The trap
 
-The first trap is the convenient spreadsheet. The mapping document is easier to filter than the PDF, so people build their register from it. It's a good mapping, but it isn't the standard, and in at least two places it differs from it.
+The first trap is the convenient spreadsheet. The mapping document is easier to filter than the PDF, so people build their register from it. It's a good mapping, but it isn't the standard. It has one control at the wrong level, and two IDs written differently, which is enough to lose them if you join on the ID.
 
 The second is adopting by accident. A bid says "we follow NIST". A contract incorporates the bid. Now you've arguably adopted something you never mapped ([Chapter 13](13-the-hierarchy-of-requirements.md)).
 
@@ -131,11 +131,11 @@ After the Mk 3 bid work ([Chapter 15](15-measurable-not-bland.md)), Gethin, the 
 
 He imports the mapping by control ID. Then, because Bethan has made reconciliation a habit, he counts controls per level in the merged sheet, using the level flags from the mapping. He gets 99, 137 and 143. The register says 101, 139 and 144.
 
-It takes him an hour to find why. The mapping leaves out 0001 and 0002, Cyber Essentials and CE Plus, presumably because they're certificates rather than mappable controls. Cyber Essentials applies from Level 0 and CE Plus from Level 2, so that's one missing at Level 1 and two at Levels 2 and 3. And it marks 2300, the data security principle, as Level 3 only. The standard has it at Level 1 only. That's a second one missing at Level 1, and one extra at Level 3.
+It takes him an hour to find why. Two of the rows never arrived. The register has Cyber Essentials and CE Plus as 0001 and 0002. The mapping has them as 1 and 2, so when he matched on control ID they matched nothing and dropped out without a word. Cyber Essentials applies from Level 0 and CE Plus from Level 2, so that's one missing at Level 1 and two at Levels 2 and 3. And the mapping marks 2300, the data security principle, as Level 3 only. The standard has it at Level 1 only. That's a second one missing at Level 1, and one extra at Level 3.
 
-The finding nobody expected was that the MOD's own mapping disagrees with the MOD's own standard. Not by much. But if Aces High had built its register from the mapping, as it nearly did, it would have been missing the two certificates that DCC depends on ([Chapter 12](12-keeping-it.md)) and carrying a control at the wrong level.
+The finding nobody expected was which two rows had gone. Out of 148, the merge had quietly dropped the two certificates that DCC depends on ([Chapter 12](12-keeping-it.md)), for want of some zeros. The wrong level was the MOD's slip. The missing rows were Aces High's own, and without the count nobody would have noticed either.
 
-Rhys keeps the levels from the standard, the mapping columns from the mapping, and a note on the register explaining the three differences. Five of the six old spreadsheets are archived. The sixth, it turns out, belonged to a contract that ended in 2023.
+Rhys keeps the levels from the standard, the mapping columns from the mapping, and a note on the register explaining the three differences. Control IDs are now stored as text. Five of the six old spreadsheets are archived. The sixth, it turns out, belonged to a contract that ended in 2023.
 
 ## Checkpoint
 

@@ -63,9 +63,12 @@ async function markdownFiles(dir) {
 }
 
 // Every diagram in the chapters: fingerprint -> { source, where }.
-export async function findDiagrams() {
+// The e-book script also passes the concise edition's folder.
+export async function findDiagrams(dirs = [DOCS]) {
   const diagrams = new Map(); // fingerprint -> { source, where }
-  for (const file of await markdownFiles(DOCS)) {
+  const files = [];
+  for (const dir of dirs) files.push(...(await markdownFiles(dir)));
+  for (const file of files) {
     const text = (await readFile(file, "utf8")).replace(/\r\n/g, "\n");
     for (const match of text.matchAll(FENCE)) {
       const id = fingerprint(match[1]);
